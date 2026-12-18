@@ -1,0 +1,194 @@
+﻿follow-up started 2026-12-18T10:03:19.5583091-06:00
+
+==================== Per-core Processor Information: 8 samples x 1 s (% Processor Time, % Processor Performance, % Processor Utility, Processor Frequency) ====================
+
+Inst     Time Perf Util FreqMHz Priv IntPerSec DPC PerfMax
+----     ---- ---- ---- ------- ---- --------- --- -------
+0,0      54.8 30.5 18.5    3701   23    1554.3 2.9    33.2
+0,1      19.3 30.2  7.2    2425  9.2    1100.5 1.2    33.1
+0,2      58.5 30.4 19.2    2325 29.6    1303.4 0.6    33.3
+0,3      17.4 30.2  5.2    2350  6.3     428.9 0.2    33.8
+0,4      54.3 30.4 17.6    2375 21.7     947.8   0    32.9
+0,5      19.3 30.2  5.9  2337.5  6.5     439.5   0    33.6
+0,6      49.7 30.3 15.6  2487.5 17.1      1020   0      33
+0,7        13 30.5  4.7    2425  4.4     349.4   0    34.2
+0,8      45.1 30.4 14.5    2350 17.5    1505.6 2.7    33.4
+0,9      36.8 30.3 11.7  2412.5  7.1     422.4   0    32.6
+0,10     56.3 30.3 17.6    2425  9.6     719.4 0.4      33
+0,11     25.6 30.4  8.2    2625  5.4     403.1 0.2    33.6
+0,12     56.8 30.3 17.7  2487.5 19.4       990   0    33.3
+0,13       13 30.3  4.6    2200    6     401.8   0      33
+0,14     50.6 30.3 16.1    2350 19.6     965.6 0.2    33.1
+0,15     18.3 30.3    6    2475  6.3     398.9   0    33.4
+0,16     52.1 30.6 16.1  2387.5 18.6     977.9 0.2    33.5
+0,17     21.1   30    7  2437.5    6     443.8 0.2    32.5
+0,18     59.5 30.6 18.7  2512.5 13.6     892.6 0.6    33.1
+0,19       18 30.1  5.5  2487.5  9.6     496.6 0.2    33.3
+_total     37 30.4 11.9  2478.8 12.8     15762 0.5    33.2
+0,_total   37 30.4 11.9  2478.8 12.8   15761.6 0.5    33.2
+
+
+
+Effective MHz while busy ~= Perf% x 3696 nominal / 100
+
+
+==================== Process(*) % Processor Time: 5 samples x 2 s averaged (SilentlyContinue; includes protected/service processes) ====================
+samples: 5
+
+
+Instance                   AvgPctOneCore AvgPctAllCores
+--------                   ------------- --------------
+_total                            1436.7          71.84
+idle                              1285.2          64.26
+updater                             99.7           4.98
+msmpeng                             52.7           2.64
+libhwinfo                           29.4           1.47
+searchfilterhost                    24.7           1.23
+tt rgb plus                           23           1.15
+system                              17.6           0.88
+searchindexer                       12.5           0.63
+razer synapse service               11.1           0.56
+searchprotocolhost                  10.8           0.54
+powershell                           8.6           0.43
+claude                               6.8           0.34
+wmiprvse                             5.2           0.26
+gamemanagerservice                   3.7           0.19
+cefsharp.browsersubprocess           3.7           0.19
+svchost                              1.8           0.09
+services                             1.4           0.07
+jetbrainsd                           0.9           0.05
+csrss                                0.8           0.04
+jetbrains-toolbox                    0.8           0.04
+lsass                                0.6           0.03
+onedrive.sync.service                0.6           0.03
+nvdisplay.container                  0.6           0.03
+vshelper                             0.5           0.02
+
+
+
+
+==================== Kernel-Processor-Power events (System log): IDs 37 (firmware-limited speed), 55 (capabilities), 26/35/34 ====================
+total events returned: 360; oldest: 06/11/2025 15:57:52; newest: 12/15/2026 13:45:41
+
+
+Name Count
+---- -----
+55     360
+
+
+
+ID 37 count: 0
+
+
+
+
+TimeCreated : 12/15/2026 1:45:41 PM
+Msg         : Processor 19 in group 0 exposes the following power management capabilities: Idle state type: ACPI Idle (C) States (2 state(s)) Performance state type: ACPI Performance (P) / Throttle (T) States Nominal Frequency (MHz): 3701 Maximum performance percentage: 100 Minimum performance percentage: 21 Minimum 
+              throttle percentage: 21
+
+TimeCreated : 12/15/2026 1:45:41 PM
+Msg         : Processor 17 in group 0 exposes the following power management capabilities: Idle state type: ACPI Idle (C) States (2 state(s)) Performance state type: ACPI Performance (P) / Throttle (T) States Nominal Frequency (MHz): 3701 Maximum performance percentage: 100 Minimum performance percentage: 21 Minimum 
+              throttle percentage: 21
+
+
+
+
+
+
+==================== Thermal events: Kernel-Power 86/125 / ACPI thermal (System log, last 400) ====================
+
+TimeCreated             Id Msg                                                                                                                                                                                                                                                       
+-----------             -- ---                                                                                                                                                                                                                                                       
+12/15/2026 1:45:38 PM  125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+12/15/2026 1:38:52 PM  125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+12/15/2026 12:33:38 PM 125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+12/15/2026 9:20:47 AM  125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+12/15/2026 9:15:09 AM  125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+1/30/2026 1:17:03 PM   125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+1/30/2026 12:26:05 PM  125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+1/29/2026 1:13:11 PM   125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+1/29/2026 1:11:18 PM   125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+1/29/2026 12:14:41 PM  125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+
+
+
+
+==================== Disk to drive letter mapping (Get-PhysicalDisk / Get-Disk / Get-Partition, read-only) ====================
+
+DeviceId FriendlyName                           MediaType BusType SizeGB HealthStatus OperationalStatus
+-------- ------------                           --------- ------- ------ ------------ -----------------
+1        Seagate FireCuda 520 SSD ZP2000GM30002 SSD       NVMe      1863 Healthy      OK               
+0        ST2000DM008-2FR102                     HDD       SATA      1863 Healthy      OK               
+
+
+
+
+DiskNumber PartitionNumber DriveLetter SizeGB
+---------- --------------- ----------- ------
+         0               2           D   1863
+         1               4           C   1861
+
+
+
+
+DriveLetter FileSystemLabel FileSystem SizeGB FreeGB FreePct
+----------- --------------- ---------- ------ ------ -------
+          C Windows         NTFS         1861   1377      74
+          D Hard Drive      NTFS         1863   1853    99.5
+
+
+
+
+==================== Parent process of CefSharp / LibHWInfo / TT RGB Plus (Win32_Process) ====================
+
+Name                              ProcessId ParentProcessId Parent                    Path                                                                                          
+----                              --------- --------------- ------                    ----                                                                                          
+RazerCentralService.exe                4792            1536 services.exe                                                                                                            
+GameManagerService.exe                 4908            1536 services.exe                                                                                                            
+Razer Synapse Service.exe              9900            1536 services.exe                                                                                                            
+Razer Synapse Service Process.exe     11136            9900 Razer Synapse Service.exe C:\Program Files (x86)\Razer\Synapse3\Service\..\UserProcess\Razer Synapse Service Process.exe
+Razer Synapse 3.exe                   10800           11380 explorer.exe              C:\Program Files (x86)\Razer\Synapse3\WPFUI\Framework\Razer Synapse 3 Host\Razer Synapse 3.exe
+Razer Central.exe                      9888            4792 RazerCentralService.exe   C:\Program Files (x86)\Razer\Razer Services\Razer Central\Razer Central.exe                   
+CefSharp.BrowserSubprocess.exe        14668            9888 Razer Central.exe         C:\Program Files (x86)\Razer\Razer Services\Razer Central\CefSharp.BrowserSubprocess.exe      
+CefSharp.BrowserSubprocess.exe        11876            9888 Razer Central.exe         C:\Program Files (x86)\Razer\Razer Services\Razer Central\CefSharp.BrowserSubprocess.exe      
+CefSharp.BrowserSubprocess.exe        28108            9888 Razer Central.exe         C:\Program Files (x86)\Razer\Razer Services\Razer Central\CefSharp.BrowserSubprocess.exe      
+CefSharp.BrowserSubprocess.exe        28316            9888 Razer Central.exe         C:\Program Files (x86)\Razer\Razer Services\Razer Central\CefSharp.BrowserSubprocess.exe      
+CefSharp.BrowserSubprocess.exe        28324            9888 Razer Central.exe         C:\Program Files (x86)\Razer\Razer Services\Razer Central\CefSharp.BrowserSubprocess.exe      
+TT RGB Plus.exe                        5924           11380 explorer.exe                                                                                                            
+LibHWInfo.exe                         29236            5924 TT RGB Plus.exe                                                                                                         
+
+
+
+
+==================== Memory: Win32_PerfFormattedData_PerfOS_Memory snapshot (CIM, non-admin check) ====================
+
+
+AvailableMBytes            : 20541
+CommittedBytes             : 14299693056
+CommitLimit                : 36422311936
+PercentCommittedBytesInUse : 39
+PoolNonpagedBytes          : 680443904
+PoolPagedBytes             : 928833536
+PoolNonpagedAllocs         : 0
+PagesPersec                : 0
+PageFaultsPersec           : 31391
+CacheBytes                 : 494649344
+SystemCodeTotalBytes       : 8192
+SystemDriverTotalBytes     : 105566208
+
+
+
+
+
+==================== Memory compression process + system info ====================
+
+  Id WS_MB
+  -- -----
+3024     6
+
+
+
+Get-MMAgent ERROR (expected non-admin?): Access is denied. 
+
+
+follow-up done 2026-12-18T10:03:53.8855061-06:00

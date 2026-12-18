@@ -1,0 +1,168 @@
+﻿follow-up 2 started 2026-12-18T10:05:28.6386783-06:00
+
+==================== Kernel-Processor-Power ID 55 history: distinct capability strings per boot (processor number stripped) ====================
+
+
+Events    : 360
+FirstSeen : 2025-06-11 15:57
+LastSeen  : 2026-12-15 13:45
+Caps      : Processor N exposes the following power management capabilities: Idle state type: ACPI Idle (C) States (2 state(s)) Performance state type: ACPI Performance (P) / Throttle (T) States Nominal Frequency (MHz): 3701 Maximum performance percentage: 100 Minimum performance percentage: 21 Minimum throttle 
+            percentage: 21
+
+
+
+
+Boots with ID 55: 2026-12-15 13:45, 2026-12-15 13:38, 2026-12-15 12:33, 2026-12-15 09:20, 2026-12-15 09:15, 2026-01-30 13:17, 2026-01-30 12:26, 2026-01-29 13:13, 2026-01-29 13:11, 2026-01-29 12:14, 2026-01-29 12:12, 2025-09-28 04:56, 2025-09-28 04:54, 2025-07-08 16:45, 2025-06-13 06:31, 2025-06-12 15:50, 2025-06-11 16:01, 2025-06-11 15:57
+
+
+==================== Processes of interest: updater, vmmem*, vmwp, wsl*, docker, vshelper (Get-Process + Win32_Process) ====================
+
+Name           ProcessId ParentProcessId Parent       Created               KernelSec UserSec Path                             Cmd                               
+----           --------- --------------- ------       -------               --------- ------- ----                             ---                               
+Secure System        288               4 System       12/15/2026 1:45:33 PM         0       0                                  <null>                            
+Registry             328               4 System       12/15/2026 1:45:33 PM      14.8       0                                  <null>                            
+LsaIso.exe          1568            1412 wininit.exe  12/15/2026 1:45:46 PM         1     0.1                                  <null>                            
+wslservice.exe      4956            1536 services.exe 12/15/2026 1:45:50 PM       0.3     0.4                                  <null>                            
+vmcompute.exe      19240            1536 services.exe 12/15/2026 3:05:26 PM       0.3     0.1                                  <null>                            
+updater.exe        18092            3096 svchost.exe  12/18/2026 9:40:20 AM       8.5  1458.5                                  <null>                            
+VSHelper.exe       26344            4924 VSSrv.exe    12/18/2026 9:40:23 AM       0.4     1.2 C:\WINDOWS\system32\VSHelper.exe "C:\WINDOWS\system32\VSHelper.exe"
+
+
+
+
+
+Id          : 18092
+ProcessName : updater
+CPU         : 
+StartTime   : 
+Path        : 
+Company     : 
+Description : 
+
+
+
+
+
+==================== Services matching updater (Get-CimInstance Win32_Service) ====================
+
+Name                                        State   StartMode ProcessId PathName                                                                                                                   
+----                                        -----   --------- --------- --------                                                                                                                   
+DropboxUpdaterInternalService136.0.7068.317 Stopped Auto              0 "C:\Program Files\Dropbox\DropboxUpdater\136.0.7068.317\updater.exe" --system --windows-service --service=update-internal  
+DropboxUpdaterService136.0.7068.317         Stopped Auto              0 "C:\Program Files\Dropbox\DropboxUpdater\136.0.7068.317\updater.exe" --system --windows-service --service=update           
+GoogleUpdaterInternalService160.0.8193.0    Stopped Auto              0 "C:\Program Files (x86)\Google\GoogleUpdater\160.0.8193.0\updater.exe" --system --windows-service --service=update-internal
+GoogleUpdaterService160.0.8193.0            Stopped Auto              0 "C:\Program Files (x86)\Google\GoogleUpdater\160.0.8193.0\updater.exe" --system --windows-service --service=update         
+HvHost                                      Running Manual         1032 C:\WINDOWS\system32\svchost.exe -k LocalSystemNetworkRestricted -p                                                         
+vmcompute                                   Running Manual        19240 C:\WINDOWS\system32\vmcompute.exe                                                                                          
+WSLService                                  Running Auto           4956 "C:\Program Files\WSL\wslservice.exe"                                                                                      
+
+
+
+
+==================== Hyper-V hypervisor counters (non-admin test) ====================
+
+CounterSetName                           
+--------------                           
+Hyper-V Hypervisor Virtual Processor     
+Hyper-V Hypervisor Partition             
+Hyper-V Hypervisor Root Virtual Processor
+Hyper-V Hypervisor Root Partition        
+Hyper-V Hypervisor                       
+Hyper-V Hypervisor Logical Processor     
+
+
+
+
+Path                                                                           Avg
+----                                                                           ---
+\\THISPC\hyper-v hypervisor logical processor(_total)\% total run time      34.73
+\\THISPC\hyper-v hypervisor logical processor(_total)\% hypervisor run time   1.6
+\\THISPC\hyper-v hypervisor logical processor(_total)\% guest run time      33.13
+\\THISPC\hyper-v hypervisor logical processor(_total)\% idle time           65.29
+\\THISPC\hyper-v hypervisor root virtual processor(_total)\% total run time 34.55
+\\THISPC\hyper-v hypervisor root virtual processor(_total)\% guest run time  33.2
+\\THISPC\hyper-v hypervisor\virtual processors                                 20
+\\THISPC\hyper-v hypervisor\partitions                                          1
+
+
+
+
+==================== Device Guard / VBS status (Win32_DeviceGuard, root\Microsoft\Windows\DeviceGuard) ====================
+
+
+VirtualizationBasedSecurityStatus : 2
+SecurityServicesConfigured        : {0}
+SecurityServicesRunning           : {0}
+VirtualMachineIsolation           : False
+RequiredSecurityProperties        : {0}
+
+
+
+
+
+==================== Optional features (Hyper-V / VMP / WSL) - read-only (may need admin) ====================
+Get-WindowsOptionalFeature ERROR: The requested operation requires elevation.
+
+
+
+Name                                    InstallState
+----                                    ------------
+VirtualMachinePlatform                             1
+HypervisorPlatform                                 2
+Microsoft-Windows-Subsystem-Linux                  1
+Microsoft-Hyper-V-All                              2
+Microsoft-Hyper-V                                  2
+Microsoft-Hyper-V-Tools-All                        2
+Microsoft-Hyper-V-Management-PowerShell            2
+Microsoft-Hyper-V-Hypervisor                       2
+Microsoft-Hyper-V-Services                         2
+Microsoft-Hyper-V-Management-Clients               2
+Containers-DisposableClientVM                      2
+Containers-Server-For-Application-Guard            2
+Containers                                         2
+Containers-HNS                                     2
+Containers-SDN                                     2
+
+
+
+(InstallState 1=Enabled 2=Disabled)
+
+
+==================== HWiNFO shared memory (Global\HWiNFO_SENS_SM2) read-only open test ====================
+HWiNFO_SENS_SM2 not available: Exception calling "OpenExisting" with "2" argument(s): "Unable to find the specified file."
+
+
+==================== Short re-check: % Processor Performance per core while idle-ish, 5 x 1 s (min/avg/max), plus total Processor Frequency ====================
+
+Path                                                      Min  Avg  Max
+----                                                      ---  ---  ---
+\processor information(0,0)\% processor performance      24.3 29.4 35.3
+\processor information(0,1)\% processor performance      24.3 29.1 35.5
+\processor information(0,10)\% processor performance     24.3 29.2 35.6
+\processor information(0,11)\% processor performance     24.3 30.3 35.2
+\processor information(0,12)\% processor performance     24.3 29.4 35.2
+\processor information(0,13)\% processor performance     24.4 29.7 36.1
+\processor information(0,14)\% processor performance     24.3 29.4 35.1
+\processor information(0,15)\% processor performance     24.3 30.1 36.2
+\processor information(0,16)\% processor performance     24.3 29.4 35.3
+\processor information(0,17)\% processor performance     24.3 29.2 35.5
+\processor information(0,18)\% processor performance     24.3 29.4   35
+\processor information(0,19)\% processor performance     24.3 29.6   36
+\processor information(0,2)\% processor performance      24.3 29.5 35.5
+\processor information(0,3)\% processor performance      24.3 29.2 35.2
+\processor information(0,4)\% processor performance      24.3 29.3 35.6
+\processor information(0,5)\% processor performance      24.3 29.5 35.8
+\processor information(0,6)\% processor performance      24.3 29.1 35.9
+\processor information(0,7)\% processor performance      24.3 29.8 36.1
+\processor information(0,8)\% processor performance      24.3 29.4   36
+\processor information(0,9)\% processor performance      24.3 29.4 35.2
+\processor information(0,_total)\% processor performance 24.3 29.4 35.5
+\processor information(_total)\% processor performance   24.3 29.4 35.5
+\processor information(_total)\processor frequency       2690 2917 3100
+\processor information(_total)\% processor time          26.3   34   40
+
+
+
+Across all logical CPUs x samples: max % Processor Performance = 36.2 (=> ~1339 MHz)
+
+
+follow-up 2 done 2026-12-18T10:05:51.4430941-06:00

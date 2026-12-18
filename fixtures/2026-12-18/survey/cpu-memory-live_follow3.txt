@@ -1,0 +1,106 @@
+﻿follow-up 3 started 2026-12-18T10:07:29.6119546-06:00
+
+==================== updater.exe PID 18092 - CPU time growth (Win32_Process user/kernel time, two reads 5 s apart) ====================
+Created 12/18/2026 09:40:20; age 1635 s; total user 1576.2 s, kernel 9.8 s => lifetime avg 97 % of one core
+
+Last 5 s: user +5.16 s, kernel +0.02 s => 103.4 % of one core; WorkingSet MB 5.1; threads 2; handles 119
+
+
+==================== Scheduled tasks whose action runs updater.exe (Get-ScheduledTask / Get-ScheduledTaskInfo, read-only) ====================
+matching tasks: 3
+
+
+
+Task       : \OneDrive Reporting Task-S-1-5-21-0-0-0-1002
+State      : Ready
+Exec       : %localappdata%\Microsoft\OneDrive\OneDriveStandaloneUpdater.exe /reporting
+Triggers   : TimeTrigger
+RunAs      : USER
+LastRun    : 12/18/2026 9:46:19 AM
+LastResult : 0x0
+NextRun    : 12/18/2026 10:32:52 AM
+
+
+
+
+
+
+Task       : \OneDrive Standalone Update Task-S-1-5-21-0-0-0-1002
+State      : Ready
+Exec       : %localappdata%\Microsoft\OneDrive\OneDriveStandaloneUpdater.exe 
+Triggers   : TimeTrigger
+RunAs      : USER
+LastRun    : 12/18/2026 9:46:19 AM
+LastResult : 0x8004EE04
+NextRun    : 12/19/2026 10:12:08 AM
+
+
+
+
+
+
+Task       : \Microsoft\Windows\DirectX\DirectXDatabaseUpdater
+State      : Ready
+Exec       : %windir%\system32\directxdatabaseupdater.exe 
+Triggers   : LogonTrigger,Trigger
+RunAs      : SYSTEM
+LastRun    : 12/15/2026 9:33:21 AM
+LastResult : 0x0
+NextRun    : 
+
+
+
+
+
+Image Name                     PID Session Name        Session#    Mem Usage Status          User Name                                              CPU Time Window Title                                                            
+========================= ======== ================ =========== ============ =============== ================================================== ============ ========================================================================
+updater.exe                  18092 Services                   0      5,260 K Unknown         N/A                                                     0:26:30 N/A                                                                     
+
+
+==================== Timer resolution (NtQueryTimerResolution via P/Invoke, read-only; units 100 ns) ====================
+NTSTATUS=0  coarsest(min)=15.625 ms  finest(max)=0.5 ms  CURRENT=1 ms
+
+
+==================== C: NVMe vs D: HDD latency split, 15 x 2 s ====================
+
+Path                                              Min      Avg      Max
+----                                              ---      ---      ---
+\physicaldisk(_total)\% idle time              81.216  93.0104   97.875
+\physicaldisk(_total)\avg. disk queue length   0.0405   0.2108   0.6513
+\physicaldisk(_total)\avg. disk sec/read       0.0002   0.0007   0.0033
+\physicaldisk(_total)\avg. disk sec/write      0.0001   0.0012   0.0075
+\physicaldisk(_total)\disk reads/sec           1.9927 211.2307 661.2687
+\physicaldisk(_total)\disk writes/sec         36.6964 257.1409 902.7237
+\physicaldisk(0 d:)\% idle time              100.0141 100.0235 100.0486
+\physicaldisk(0 d:)\avg. disk queue length          0        0        0
+\physicaldisk(0 d:)\avg. disk sec/read              0        0        0
+\physicaldisk(0 d:)\avg. disk sec/write             0        0        0
+\physicaldisk(0 d:)\disk reads/sec                  0        0        0
+\physicaldisk(0 d:)\disk writes/sec                 0        0        0
+\physicaldisk(1 c:)\% idle time               62.4056  85.9974  95.7281
+\physicaldisk(1 c:)\avg. disk queue length     0.0405   0.2108   0.6513
+\physicaldisk(1 c:)\avg. disk sec/read         0.0002   0.0007   0.0033
+\physicaldisk(1 c:)\avg. disk sec/write        0.0001   0.0012   0.0075
+\physicaldisk(1 c:)\disk reads/sec             1.9927 211.2307 661.2687
+\physicaldisk(1 c:)\disk writes/sec           36.6964 257.1409 902.7237
+
+
+
+
+==================== Startup/sign-in context: earliest user-session process start times today (explorer/dwm/winlogon/csrss) ====================
+
+Name            ProcessId SessionId CreationDate          
+----            --------- --------- ------------          
+csrss.exe            1320         0 12/15/2026 1:45:44 PM 
+fontdrvhost.exe      1760         0 12/15/2026 1:45:48 PM 
+csrss.exe           17668         2 12/15/2026 11:13:42 PM
+winlogon.exe        15524         2 12/15/2026 11:13:42 PM
+fontdrvhost.exe     26504         2 12/15/2026 11:13:43 PM
+dwm.exe              9536         2 12/15/2026 11:13:43 PM
+sihost.exe          10796         2 12/18/2026 9:40:23 AM 
+explorer.exe        11380         2 12/18/2026 9:40:23 AM 
+
+
+
+
+follow-up 3 done 2026-12-18T10:08:14.3152735-06:00

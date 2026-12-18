@@ -1,0 +1,34 @@
+﻿[
+    {
+        "HotFixID":  "KB5143579",
+        "Description":  "Security Update",
+        "InstalledOn":  {
+                            "value":  "\/Date(1797314400000)\/",
+                            "DateTime":  "Tuesday, December 15, 2026 12:00:00 AM"
+                        }
+    },
+    {
+        "HotFixID":  "KB5135565",
+        "Description":  "Security Update",
+        "InstalledOn":  {
+                            "value":  "\/Date(1797314400000)\/",
+                            "DateTime":  "Tuesday, December 15, 2026 12:00:00 AM"
+                        }
+    },
+    {
+        "HotFixID":  "KB5137282",
+        "Description":  "Update",
+        "InstalledOn":  {
+                            "value":  "\/Date(1797314400000)\/",
+                            "DateTime":  "Tuesday, December 15, 2026 12:00:00 AM"
+                        }
+    },
+    {
+        "HotFixID":  "KB5054156",
+        "Description":  "Update",
+        "InstalledOn":  {
+                            "value":  "\/Date(1769752800000)\/",
+                            "DateTime":  "Friday, January 30, 2026 12:00:00 AM"
+                        }
+    }
+]

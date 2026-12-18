@@ -1,0 +1,23 @@
+\Processor Information(_Total)\% Processor Time
+\Processor Information(_Total)\% Processor Utility
+\Processor Information(_Total)\% Processor Performance
+\Processor Information(_Total)\Processor Frequency
+\Processor Information(_Total)\% of Maximum Frequency
+\Processor Information(_Total)\% Performance Limit
+\Processor Information(_Total)\Performance Limit Flags
+\Processor Information(_Total)\% DPC Time
+\Processor Information(_Total)\% Interrupt Time
+\Processor Information(_Total)\DPC Rate
+\Processor Information(*)\% Processor Performance
+\System\Processor Queue Length
+\System\Context Switches/sec
+\Memory\Available MBytes
+\Memory\% Committed Bytes In Use
+\Memory\Committed Bytes
+\Memory\Commit Limit
+\Memory\Pages/sec
+\Memory\Pool Nonpaged Bytes
+\PhysicalDisk(*)\Avg. Disk sec/Transfer
+\PhysicalDisk(*)\Disk Transfers/sec
+\PhysicalDisk(*)\Current Disk Queue Length
+\Thermal Zone Information(*)\Temperature

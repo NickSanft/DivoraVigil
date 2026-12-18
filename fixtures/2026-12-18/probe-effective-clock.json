@@ -1,0 +1,22 @@
+﻿[
+    {
+        "Run":  1,
+        "EstimatedMHz":  2647
+    },
+    {
+        "Run":  2,
+        "EstimatedMHz":  3323
+    },
+    {
+        "Run":  3,
+        "EstimatedMHz":  3203
+    },
+    {
+        "Run":  4,
+        "EstimatedMHz":  3260
+    },
+    {
+        "Run":  5,
+        "EstimatedMHz":  3478
+    }
+]

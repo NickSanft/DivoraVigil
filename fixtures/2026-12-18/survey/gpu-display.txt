@@ -1,0 +1,1893 @@
+﻿=== GPU/DISPLAY SURVEY 2026-12-18T09:57:48.9991818-06:00 ===
+
+=== nvidia-smi -q (full) ===
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Fri Dec 18 09:57:49 2026
+Driver Version                                         : 621.47 [Deprecated; will be removed in CUDA 14.0. Use KMD Version instead]
+CUDA Version                                           : 13.5 [Deprecated; will be removed in CUDA 14.0. Use CUDA UMD Version instead]
+KMD Version                                            : 621.47
+CUDA UMD Version                                       : 13.5
+
+Attached GPUs                                          : 1
+GPU 00000000:01:00.0
+    Product Name                                       : NVIDIA GeForce RTX 3080
+    Product Brand                                      : GeForce
+    Product Architecture                               : Ampere
+    Display Mode                                       : Requested functionality has been deprecated
+    Display Attached                                   : Yes
+    Display Active                                     : Enabled
+    Persistence Mode                                   : N/A
+    Addressing Mode                                    : N/A
+    MIG Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    Accounting Mode                                    : Disabled
+    Accounting Mode Buffer Size                        : 4000
+    Driver Model
+        Current                                        : WDDM
+        Pending                                        : WDDM
+    Serial Number                                      : N/A
+    GPU UUID                                           : GPU-00000000-0000-0000-0000-000000000000
+    GPU PDI                                            : 0x0000000000000000
+    Minor Number                                       : N/A
+    VBIOS Version                                      : 94.02.42.00.fb
+    MultiGPU Board                                     : No
+    Board ID                                           : 0x100
+    Board Part Number                                  : N/A
+    GPU Part Number                                    : 2206-200-A1
+    FRU Part Number                                    : N/A
+    Platform Info
+        Chassis Serial Number                          : N/A
+        Slot Number                                    : N/A
+        Tray Index                                     : N/A
+        Host ID                                        : N/A
+        Peer Type                                      : N/A
+        Module Id                                      : 1
+        GPU Fabric GUID                                : N/A
+    Inforom Version
+        Image Version                                  : G001.0000.03.03
+        OEM Object                                     : 2.0
+        ECC Object                                     : N/A
+        Power Management Object                        : N/A
+    Inforom BBX Object Flush
+        Latest Timestamp                               : N/A
+        Latest Duration                                : N/A
+    Inforom Time Data
+        Time Run                                       : N/A
+    GPU Uptime                                         : 245523 seconds
+    GPU Operation Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    GPU C2C Mode                                       : N/A
+    GPU Virtualization Mode
+        Virtualization Mode                            : None
+        Host VGPU Mode                                 : N/A
+        vGPU Heterogeneous Mode                        : N/A
+    GPU Recovery Action                                : None
+    GSP Firmware Version                               : N/A
+    IBMNPU
+        Relaxed Ordering Mode                          : N/A
+    PCI
+        Bus                                            : 0x01
+        Device                                         : 0x00
+        Domain                                         : 0x0000
+        Device Id                                      : 0x220610DE
+        Bus Id                                         : 00000000:01:00.0
+        CXL Device                                     : No
+        Sub System Id                                  : 0x38921462
+        GPU Link Info
+            PCIe Generation
+                Max                                    : 3
+                Current                                : 1
+                Device Current                         : 1
+                Device Max                             : 4
+                Host Max                               : 3
+            Link Width
+                Max                                    : 16x
+                Current                                : 8x
+        Bridge Chip
+            Type                                       : N/A
+            Firmware                                   : N/A
+        Replays Since Reset                            : 0
+        Replay Number Rollovers                        : 0
+        Tx Throughput                                  : 341 KB/s
+        Rx Throughput                                  : 1269 KB/s
+        Atomic Caps Outbound                           : N/A
+        Atomic Caps Inbound                            : N/A
+    Fan Speed                                          : 0 %
+    Performance State                                  : P8
+    Clocks Event Reasons
+        Idle                                           : Active
+        Applications Clocks Setting                    : Not Active
+        SW Power Cap                                   : Not Active
+        HW Slowdown                                    : Not Active
+            HW Thermal Slowdown                        : Not Active
+            HW Power Brake Slowdown                    : Not Active
+        Sync Boost                                     : Not Active
+        SW Thermal Slowdown                            : Not Active
+        Display Clock Setting                          : Not Active
+        Board Limit                                    : Not Active
+        Reliability                                    : Not Active
+    Clocks Event Reasons Counters
+        SW Power Capping                               : 333099107 us
+        Sync Boost                                     : 0 us
+        SW Thermal Slowdown                            : 0 us
+        HW Thermal Slowdown                            : 0 us
+        HW Power Braking                               : 0 us
+    Sparse Operation Mode                              : N/A
+    FB Memory Usage
+        Total                                          : 10240 MiB
+        Reserved                                       : 187 MiB
+        Used                                           : 1230 MiB
+        Free                                           : 8824 MiB
+    BAR1 Memory Usage
+        Total                                          : 256 MiB
+        Used                                           : 227 MiB
+        Free                                           : 29 MiB
+    Conf Compute Protected Memory Usage
+        Total                                          : N/A
+        Used                                           : N/A
+        Free                                           : N/A
+    Compute Mode                                       : Default
+    Utilization
+        GPU                                            : 2 %
+        Memory                                         : 9 %
+        Encoder                                        : 0 %
+        Decoder                                        : 0 %
+        JPEG                                           : 0 %
+        OFA                                            : 0 %
+    Encoder Stats
+        Active Sessions                                : 0
+        Average FPS                                    : 0
+        Average Latency                                : 0
+    FBC Stats
+        Active Sessions                                : 0
+        Average FPS                                    : 0
+        Average Latency                                : 0
+    DRAM Encryption Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    ECC Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    ECC Errors
+        Volatile
+            SRAM Correctable                           : N/A
+            SRAM Uncorrectable Parity                  : N/A
+            SRAM Uncorrectable SEC-DED                 : N/A
+            DRAM Correctable                           : N/A
+            DRAM Uncorrectable                         : N/A
+        Aggregate
+            SRAM Correctable                           : N/A
+            SRAM Uncorrectable Parity                  : N/A
+            SRAM Uncorrectable SEC-DED                 : N/A
+            DRAM Correctable                           : N/A
+            DRAM Uncorrectable                         : N/A
+            SRAM Threshold Exceeded                    : N/A
+        Aggregate Uncorrectable SRAM Sources
+            SRAM L2                                    : N/A
+            SRAM SM                                    : N/A
+            SRAM Microcontroller                       : N/A
+            SRAM PCIE                                  : N/A
+            SRAM Other                                 : N/A
+        Channel Repair Pending                         : No
+        TPC Repair Pending                             : No
+        Unrepairable Memory                            : N/A
+    Retired Pages
+        Single Bit ECC                                 : N/A
+        Double Bit ECC                                 : N/A
+        Pending Page Blacklist                         : N/A
+    Remapped Rows                                      : N/A
+    Remapped Banks                                     : N/A
+    Temperature
+        GPU Current Temp                               : 24.41 C
+        GPU Current Max Temp                           : N/A
+        GPU Current T.Limit Temp                       : N/A
+        GPU Shutdown Temp                              : 98 C
+        GPU Slowdown Temp                              : 95 C
+        GPU Max Operating Temp                         : 93 C
+        GPU Target Temperature Specification           : 83 C
+        Memory Current Temp                            : N/A
+        Memory Max Operating Temp                      : N/A
+    GPU Power Readings
+        Average Power Draw                             : 17.62 W
+        Instantaneous Power Draw                       : 18.47 W
+        GPU Ceiling Power Limit
+            Current Power Limit                        : 340.00 W
+            Requested Power Limit                      : 340.00 W
+            Default Power Limit                        : 340.00 W
+        GPU Base Power
+            Current Base Power                         : N/A
+            Requested Base Power                       : N/A
+            Default Base Power                         : N/A
+        Min Power Limit                                : 100.00 W
+        Max Power Limit                                : 350.00 W
+    GPU Memory Power Readings 
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+    Module Power Readings
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+        Current Power Limit                            : N/A
+        Requested Power Limit                          : N/A
+        Default Power Limit                            : N/A
+        Min Power Limit                                : N/A
+        Max Power Limit                                : N/A
+    Power Smoothing                                    : N/A
+    Workload Power Profiles
+        Requested Profiles                             : N/A
+        Enforced Profiles                              : N/A
+    EDPp Multiplier                                    : N/A
+    Clocks
+        Graphics                                       : 210 MHz
+        SM                                             : 210 MHz
+        Memory                                         : 405 MHz
+        Video                                          : 555 MHz
+    Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Default Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Deferred Clocks
+        Memory                                         : N/A
+    Max Clocks
+        Graphics                                       : 2130 MHz
+        SM                                             : 2130 MHz
+        Memory                                         : 9501 MHz
+        Video                                          : 1950 MHz
+    Max Customer Boost Clocks
+        Graphics                                       : N/A
+    Clock Policy
+        Auto Boost                                     : N/A
+        Auto Boost Default                             : N/A
+    DLA Clocks
+        Engine                                         : N/A
+        Max Engine                                     : N/A
+    Fabric
+        State                                          : N/A
+        Status                                         : N/A
+        CliqueId                                       : N/A
+        ClusterUUID                                    : N/A
+        Health
+            Summary                                    : N/A
+            Bandwidth                                  : N/A
+            Route Recovery in progress                 : N/A
+            Route Unhealthy                            : N/A
+            Access Timeout Recovery                    : N/A
+            Access Capacity                            : N/A
+            Incorrect Configuration                    : N/A
+            Partition Assigned                         : N/A
+            Global Fabric Manager State                : N/A
+        Cliques                                        : 
+    Processes
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 2900
+            Type                          : C+G
+            Name                          : C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 3660
+            Type                          : C+G
+            Name                          : C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 8484
+            Type                          : C+G
+            Name                          : C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 9888
+            Type                          : C+G
+            Name                          : C:\Program Files (x86)\Razer\Razer Services\Razer Central\Razer Central.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 10800
+            Type                          : C+G
+            Name                          : C:\Program Files (x86)\Razer\Synapse3\WPFUI\Framework\Razer Synapse 3 Host\Razer Synapse 3.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 11380
+            Type                          : C+G
+            Name                          : C:\Windows\explorer.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 12360
+            Type                          : C+G
+            Name                          : C:\Program Files\Google\Chrome\Application\chrome.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 13704
+            Type                          : C+G
+            Name                          : C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 14912
+            Type                          : C+G
+            Name                          : C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\CrossDeviceResume.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 18668
+            Type                          : C+G
+            Name                          : C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.55\msedgewebview2.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 19324
+            Type                          : C+G
+            Name                          : C:\Program Files\WindowsApps\Claude_19.28495.1.0_x64__pzs8sxrjxfjjc\app\claude.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 20428
+            Type                          : C+G
+            Name                          : C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 21116
+            Type                          : C+G
+            Name                          : C:\Windows\System32\ShellHost.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 21716
+            Type                          : C+G
+            Name                          : C:\Users\USER\AppData\Local\GitHubDesktop\app-3.3.6\GitHubDesktop.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 27624
+            Type                          : C+G
+            Name                          : C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 28124
+            Type                          : C+G
+            Name                          : C:\Program Files\WindowsApps\Microsoft.YourPhone_1.25112.36.0_x64__8wekyb3d8bbwe\PhoneExperienceHost.exe
+            Used GPU Memory               : Not available in WDDM driver model
+        GPU instance ID                   : N/A
+        Compute instance ID               : N/A
+        Process ID                        : 28768
+            Type                          : C+G
+            Name                          : C:\Program Files\Google\Chrome\Application\chrome.exe
+            Used GPU Memory               : Not available in WDDM driver model
+    Capabilities
+        EGM                                            : disabled
+
+
+
+=== nvidia-smi --query-gpu (csv) ===
+query: timestamp,name,driver_version,vbios_version,temperature.gpu,fan.speed,power.draw,power.limit,power.default_limit,power.max_limit,enforced.power.limit,clocks.gr,clocks.max.gr,clocks.mem,clocks.max.mem,clocks.sm,clocks.max.sm,utilization.gpu,utilization.memory,memory.used,memory.total,pstate,pcie.link.gen.current,pcie.link.gen.max,pcie.link.gen.gpumax,pcie.link.gen.hostmax,pcie.link.width.current,pcie.link.width.max,clocks_event_reasons.active,clocks_event_reasons.gpu_idle,clocks_event_reasons.sw_power_cap,clocks_event_reasons.hw_slowdown,clocks_event_reasons.hw_thermal_slowdown,clocks_event_reasons.hw_power_brake_slowdown,clocks_event_reasons.sw_thermal_slowdown,clocks_event_reasons.sync_boost,display_active,display_mode
+timestamp, name, driver_version, vbios_version, temperature.gpu, fan.speed [%], power.draw [W], power.limit [W], power.default_limit [W], power.max_limit [W], enforced.power.limit [W], clocks.current.graphics [MHz], clocks.max.graphics [MHz], clocks.current.memory [MHz], clocks.max.memory [MHz], clocks.current.sm [MHz], clocks.max.sm [MHz], utilization.gpu [%], utilization.memory [%], memory.used [MiB], memory.total [MiB], pstate, pcie.link.gen.current, pcie.link.gen.max, pcie.link.gen.gpumax, pcie.link.gen.hostmax, pcie.link.width.current, pcie.link.width.max, clocks_event_reasons.active, clocks_event_reasons.gpu_idle, clocks_event_reasons.sw_power_cap, clocks_event_reasons.hw_slowdown, clocks_event_reasons.hw_thermal_slowdown, clocks_event_reasons.hw_power_brake_slowdown, clocks_event_reasons.sw_thermal_slowdown, clocks_event_reasons.sync_boost, display_active, display_mode
+2026/12/18 09:58:07.165, NVIDIA GeForce RTX 3080, 621.47, 94.02.42.00.fb, 24.28, 0 %, 17.48 W, 340.00 W, 340.00 W, 350.00 W, 340.00 W, 210 MHz, 2130 MHz, 405 MHz, 9501 MHz, 210 MHz, 2130 MHz, 3 %, 19 %, 1203 MiB, 10240 MiB, P8, 1, 3, 4, 3, 8, 16, 0x0000000000000001, Active, Not Active, Not Active, Not Active, Not Active, Not Active, Not Active, Enabled, [Requested functionality has been deprecated]
+
+
+=== nvidia-smi --query-gpu clocks_throttle_reasons (legacy names) ===
+clocks_event_reasons.active, clocks_event_reasons.hw_slowdown
+0x0000000000000001, Not Active
+
+
+=== nvidia-smi dmon -s pucvmet -d 1 -c 30 ===
+# gpu    pwr  gtemp  mtemp     sm    mem    enc    dec    jpg    ofa   mclk   pclk  pviol  tviol     fb   bar1   ccpm  sbecc  dbecc    pci  rxpci  txpci 
+# Idx      W      C      C      %      %      %      %      %      %    MHz    MHz      %   bool     MB     MB     MB   errs   errs   errs   MB/s   MB/s 
+    0     17     24      -      2     23      0      0      0      0    405    210      0      0   1202    227      -      -      -      0      1      0 
+    0     17     24      -      9     19      0      0      0      0    405    210      0      0   1202    227      -      -      -      0      3      0 
+    0     17     24      -      2     16      0      0      0      0    405    210      0      0   1202    227      -      -      -      0      5      0 
+    0     17     24      -      2     16      0      0      0      0    405    210      0      0   1202    227      -      -      -      0      1      0 
+    0     16     24      -      2     21      0      0      0      0    405    210      0      0   1202    227      -      -      -      0      1      0 
+    0     16     24      -      2     19      0      0      0      0    405    210      0      0   1202    227      -      -      -      0      0      0 
+    0     16     24      -      2     32      0      0      0      0    405    210      0      0   1202    227      -      -      -      0      1      0 
+    0     17     24      -      2     13      0      0      0      0    405    210      0      0   1200    227      -      -      -      0      0      0 
+    0     17     24      -      2     22      0      0      0      0    405    210      0      0   1199    227      -      -      -      0      1      0 
+    0     17     24      -      9     18      0      0      0      0    405    210      0      0   1206    227      -      -      -      0     15      1 
+    0     17     24      -      2     18      0      0      0      0    405    210      0      0   1223    227      -      -      -      0      1      0 
+    0     17     24      -      2     23      0      0      0      0    405    210      0      0   1223    227      -      -      -      0     10      6 
+    0     16     24      -      3     20      0      0      0      0    405    210      0      0   1223    227      -      -      -      0      1      0 
+    0     17     24      -      3     18      0      0      0      0    405    210      0      0   1223    227      -      -      -      0      2      0 
+    0     17     24      -      3     15      0      0      0      0    405    210      0      0   1196    227      -      -      -      0      1      0 
+    0     17     24      -      3     24      0      0      0      0    405    210      0      0   1201    227      -      -      -      0      1      0 
+    0     17     24      -      4     24      0      0      0      0    405    210      0      0   1198    227      -      -      -      0      1      0 
+    0     16     24      -      3     31      0      0      0      0    405    210      0      0   1198    227      -      -      -      0      1      0 
+    0     17     24      -      2     21      0      0      0      0    405    210      0      0   1198    227      -      -      -      0      4      1 
+    0     16     24      -      3     16      0      0      0      0    405    210      0      0   1198    227      -      -      -      0      1      0 
+    0     16     24      -      3     27      0      0      0      0    405    210      0      0   1198    227      -      -      -      0      0      0 
+    0     17     24      -      3     31      0      0      0      0    405    210      0      0   1190    227      -      -      -      0      2      0 
+    0     17     24      -      4     24      0      0      0      0    405    210      0      0   1190    227      -      -      -      0      1      0 
+    0     16     24      -      9     27      0      0      0      0    405    210      0      0   1199    227      -      -      -      0      1      0 
+    0     18     24      -      2     17      0      0      0      0    405    210      0      0   1282    227      -      -      -      0      1      0 
+    0     17     24      -      2     22      0      0      0      0    405    210      0      0   1259    227      -      -      -      0     16      8 
+    0     16     24      -      1     31      0      0      0      0    405    210      0      0   1259    227      -      -      -      0      1      0 
+    0     16     24      -      2     28      0      0      0      0    405    210      0      0   1259    227      -      -      -      0      1      0 
+    0     16     24      -      2     24      0      0      0      0    405    210      0      0   1251    227      -      -      -      0     37      0 
+    0     16     24      -      2     28      0      0      0      0    405    210      0      0   1183    227      -      -      -      0      2      0 
+
+
+=== PDH \GPU Engine(*)\Utilization Percentage (3 samples x 2s), aggregated per pid+engtype, nonzero ===
+instances total: 371
+
+  pid proc   eng   avg  max
+  --- ----   ---   ---  ---
+19324 claude 3d   0.53 0.64
+    4 System copy 0.03 0.06
+19324 claude copy 0.01 0.01
+
+
+
+
+=== PDH \GPU Adapter Memory(*)\Dedicated Usage / Shared Usage ===
+
+Path                                                                              MB
+----                                                                              --
+\\THISPC\gpu adapter memory(luid_0x00000000_0x0000e822_phys_0)\dedicated usage 1188
+\\THISPC\gpu adapter memory(luid_0x00000000_0x0001122c_phys_0)\dedicated usage    0
+\\THISPC\gpu adapter memory(luid_0x00000000_0x0000e822_phys_0)\shared usage    93.8
+\\THISPC\gpu adapter memory(luid_0x00000000_0x0001122c_phys_0)\shared usage       0
+
+
+
+
+=== PDH \GPU Process Memory(*)\Dedicated Usage top 15 ===
+
+  pid proc                       MB
+  --- ----                       --
+ 9536 dwm                     979.2
+12360 chrome                  204.2
+19324 claude                  196.9
+11380 explorer                174.3
+18668 msedgewebview2           78.9
+21716 GitHubDesktop            49.8
+17668 csrss                    40.5
+13704 StartMenuExperienceHost  17.2
+ 2900 SearchHost               16.6
+20428 LockApp                  15.8
+ 8484 TextInputHost            13.6
+ 3660 ShellExperienceHost      13.3
+27624 msedge                    9.5
+14912 CrossDeviceResume         8.9
+21116 ShellHost                 8.9
+
+
+
+
+=== PDH counter sets GPU* list ===
+
+
+CounterSetName : GPU Local Adapter Memory
+Counters       : \GPU Local Adapter Memory(*)\Local Usage
+
+CounterSetName : GPU Engine
+Counters       : \GPU Engine(*)\Utilization Percentage; \GPU Engine(*)\Running Time
+
+CounterSetName : GPU Adapter Memory
+Counters       : \GPU Adapter Memory(*)\Shared Usage; \GPU Adapter Memory(*)\Dedicated Usage; \GPU Adapter Memory(*)\Total Committed
+
+CounterSetName : GPU Process Memory
+Counters       : \GPU Process Memory(*)\Shared Usage; \GPU Process Memory(*)\Dedicated Usage; \GPU Process Memory(*)\Non Local Usage; \GPU Process Memory(*)\Local Usage; \GPU Process Memory(*)\Total Committed
+
+CounterSetName : GPU Non Local Adapter Memory
+Counters       : \GPU Non Local Adapter Memory(*)\Non Local Usage
+
+
+
+
+
+=== Win32_VideoController (all) ===
+
+
+Name                        : NVIDIA GeForce RTX 3080
+Status                      : OK
+ConfigManagerErrorCode      : 0
+Availability                : 3
+DriverVersion               : 32.0.16.2147
+DriverDate                  : 11/27/2026 6:00:00 PM
+PNPDeviceID                 : PCI\VEN_10DE&DEV_2206&SUBSYS_38921462&REV_A1\4&2980A2F1&0&0008
+AdapterRAM                  : 4293918720
+VideoProcessor              : NVIDIA GeForce RTX 3080
+CurrentHorizontalResolution : 3840
+CurrentVerticalResolution   : 2160
+CurrentRefreshRate          : 119
+MaxRefreshRate              : 143
+MinRefreshRate              : 23
+CurrentBitsPerPixel         : 32
+VideoModeDescription        : 3840 x 2160 x 4294967296 colors
+InstalledDisplayDrivers     : C:\WINDOWS\System32\DriverStore\FileRepository\nvmdi.inf_amd64_76ea542a708ef59e\nvldumdx.dll,C:\WINDOWS\System32\DriverStore\FileRepository\nvmdi.inf_amd64_76ea542a708ef59e\nvldumdx.dll,C:\WINDOWS\System32\DriverStore\FileRepository\nvmdi.inf_amd64_76ea542a708ef59e\nvld
+                              umdx.dll,C:\WINDOWS\System32\DriverStore\FileRepository\nvmdi.inf_amd64_76ea542a708ef59e\nvldumdx.dll
+InfFilename                 : oem11.inf
+InfSection                  : Section018
+
+
+
+
+
+=== Get-PnpDevice -Class Display (incl. non-present) ===
+
+Status Present FriendlyName            InstanceId                                                          Problem
+------ ------- ------------            ----------                                                          -------
+OK        True NVIDIA GeForce RTX 3080 PCI\VEN_10DE&DEV_2206&SUBSYS_38921462&REV_A1\4&2980A2F1&0&0008 CM_PROB_NONE
+
+
+
+
+=== Get-PnpDevice -Class Monitor (incl. non-present) ===
+
+Status  Present FriendlyName                InstanceId                              
+------  ------- ------------                ----------                              
+Unknown   False Generic Monitor             DISPLAY\DEFAULT_MONITOR\1&8713BCA&0&UID0
+OK         True Generic Monitor (XB273K GP) DISPLAY\ACR071C\5&3213522C&0&UID4353    
+Unknown   False Generic Monitor (XB273K GP) DISPLAY\ACR071C\5&3213522C&0&UID4355    
+
+
+
+
+=== root\wmi WmiMonitorID ===
+
+
+Instance : DISPLAY\ACR071C\5&3213522c&0&UID4353_0
+Active   : True
+Mfr      : ACR
+Product  : 071C
+Name     : XB273K GP
+Serial   : (redacted len 10)
+Week     : 26
+Year     : 2019
+
+
+
+
+
+=== root\wmi WmiMonitorConnectionParams ===
+
+
+InstanceName          : DISPLAY\ACR071C\5&3213522c&0&UID4353_0
+Active                : True
+VideoOutputTechnology : 10
+
+
+
+
+
+=== root\wmi WmiMonitorBasicDisplayParams ===
+
+
+InstanceName           : DISPLAY\ACR071C\5&3213522c&0&UID4353_0
+Active                 : True
+MaxHorizontalImageSize : 60
+MaxVerticalImageSize   : 34
+VideoInputType         : 1
+
+
+
+
+
+=== root\wmi WmiMonitorListedSupportedSourceModes (EDID modes, refresh computed) ===
+Instance: DISPLAY\ACR071C\5&3213522c&0&UID4353_0  PreferredModeIndex: 5  NumModes: 14
+
+idx    H    V PixelClockHz RefreshHz VRefNum VRefDen Origin
+---    -    - ------------ --------- ------- ------- ------
+  0 1024  768     65000000        60   60004    1000      2
+  1  800  600     49500000        75      75       1      2
+  2  800  600     40000000     60.32   60317    1000      2
+  3  800  600     36000000     56.25     255       4      2
+  4  640  480     25175000     59.83    5994     100      2
+  5 3840 2160    533250000        60  266625    4444      2
+  6 3840 2160    262920000        30      30       1      2
+  7 1280  960    102103680        60      60       1      2
+  8 1280 1024    108883199        60      60       1      2
+  9 1280  720     74480640        60      60       1      2
+ 10 1280  800     83462400        60      60       1      2
+ 11 1440  900    106471680        60      60       1      2
+ 12 1680 1050    147136320        60      60       1      2
+ 13 1920 1080    172798080        60      60       1      2
+
+
+
+
+=== user32 EnumDisplayDevices/EnumDisplaySettings (current mode + modes at current res) ===
+ADAPTER \\.\DISPLAY1 [NVIDIA GeForce RTX 3080] flags=0x5 CURRENT 3840x2160 @119Hz 32bpp pos=0,0
+  refresh rates available at current resolution: 023,024,025,029,030,050,059,060,075,100,119,120
+  monitor: Generic PnP Monitor MONITOR\ACR071C\{4d36e96e-e325-11ce-bfc1-08002be10318}\0000
+
+
+=== REG HKLM:\SYSTEM\CurrentControlSet\Control\GraphicsDrivers ===
+PlatformSupportMiracast = 1
+DxgKrnlVersion = 69639
+MinDxgKrnlVersion = 20499
+
+
+=== REG HKLM:\SYSTEM\CurrentControlSet\Control\GraphicsDrivers\Scheduler ===
+NOT READABLE/ABSENT: Cannot find path 'HKLM:\SYSTEM\CurrentControlSet\Control\GraphicsDrivers\Scheduler' because it does not exist.
+
+=== REG HKLM:\SOFTWARE\Microsoft\Windows\Dwm ===
+GradientWhitePixelGPUBlacklist = 10DE:0245 10DE:009d 10DE:029e 10DE:029d 10DE:029f 10DE:029c 10DE:029b 10DE:029a 10DE:01de 10DE:01dc 10DE:01d7 10DE:01da 10DE:01db 10DE:039e 10DE:039c 10DE:039a 10DE:019e 10DE:019d 10DE:040f 10DE:040a 10DE:040e 10DE:040d 10DE:040c 10DE:040b 10DE:042f 10DE:042d 10DE:042a 10DE:042b 10DE:0429 10DE:061a 10DE:0619 10DE:061b 10DE:061d 10DE:061c 10DE:061e 10DE:061f 10DE:0638 10DE:063a 10DE:0658 10DE:0659 10DE:065a 10DE:065c 10DE:06fd 10DE:06f8 10DE:06fa 10DE:06f9 10DE:06fb 10DE:06ea 10DE:06eb 10DE:06dd 10DE:06d9 10DE:06d8 10DE:06dc 10DE:109b 10DE:06da 10DE:109a 10DE:0e3a 10DE:0e3b 10DE:0dd8 10DE:0dda 10DE:0df8 10DE:0dfa 10DE:0df9 10DE:1057 10DE:11bb 10DE:11b4 10DE:11ba 10DE:11be 10DE:11b6 10DE:11bd 10DE:11b7 10DE:11bc 10DE:11b8 10DE:11fa 10DE:11fc 10DE:0fff 10DE:0ffe 10DE:0ff9 10DE:0ff3 10DE:0ffa 10DE:0ffc 10DE:0ff6 10DE:0ffb 10DE:0ff8 10DE:103c 10DE:103a 10DE:12ba 10DE:12b9 10DE:13bc 10DE:13ba 10DE:13bb 10DE:13b3 10DE:13b1 10DE:13b6 10DE:13b0 10DE:13b2 10DE:13b4 10DE:137a 10DE:137b 10DE:17f1 10DE:17f0 10DE:13f1 10DE:13f0 10DE:13fa 10DE:13f9 10DE:13f8 10DE:13fb 10DE:1430 10DE:1436 10DE:15f0 10DE:1b30 10DE:1bb1 10DE:1bb0 10DE:1bb8 10DE:1bb7 10DE:1bb6 10DE:1c30 10DE:1cb1 10DE:1cb3 10DE:1cb2 10DE:05f9 10DE:05ff 10DE:05fe 10DE:05fd 10DE:05ed 10DE:05f8 10DE:0cbc 10DE:0a38 10DE:0a3c 10DE:0a78 10DE:0a7c 10DE:05be 10DE:0103 10DE:0113 10DE:0153 10DE:017a 10DE:017c 10DE:0178 10DE:017b 10DE:018a 10DE:018c 10DE:018b 10DE:0188 10DE:0203 10DE:025b 10DE:0259 10DE:0258 10DE:0289 10DE:0288 10DE:028c 10DE:0309 10DE:0308 10DE:031c 10DE:032b 10DE:032a 10DE:0338 10DE:033f 10DE:034c 10DE:034e 10DE:00fc 10DE:00fd 10DE:00fe 10DE:00f8 10DE:004e 10DE:00ce 10DE:00cc 10DE:00cd 10DE:014a 10DE:014e 10DE:014d 10DE:0165
+OneCoreNoBootDWM = 0
+ShaderLinkingGPUBlacklist = 8086:08C* 8086:0BE* 8086:258* 8086:259* 8086:277* 8086:278* 8086:279* 8086:27A* 8086:29B* 8086:29C* 8086:29D* 8086:2E5* 8086:410* 8086:810* 8086:A00* 8086:A01*
+DwmInitSessionActivityId_00000001 = 00000000-0000-0000-0000-000000000001
+DwmInitSessionActivityId_00000002 = 00000000-0000-0000-0000-000000000002
+
+
+=== REG HKCU:\System\GameConfigStore ===
+GameDVR_Enabled = 1
+GameDVR_FSEBehaviorMode = 0
+Win32_AutoGameModeDefaultProfile = byte[40]
+Win32_GameModeRelatedProcesses = byte[624]
+GameDVR_HonorUserFSEBehaviorMode = 0
+GameDVR_DXGIHonorFSEWindowsCompatible = 0
+GameDVR_EFSEFeatureFlags = 0
+
+
+=== REG HKCU:\Software\Microsoft\Windows\CurrentVersion\GameDVR ===
+KGLToGCSUpdatedRevision = 2691
+KGLRevision = 2691
+LastGameActivity = byte[8]
+
+
+=== REG HKCU:\Software\Microsoft\GameBar ===
+GamepadDoublePressIntervalMs = 1
+
+
+=== REG HKCU:\Software\Microsoft\DirectX\UserGpuPreferences ===
+NOT READABLE/ABSENT: Cannot find path 'HKCU:\Software\Microsoft\DirectX\UserGpuPreferences' because it does not exist.
+
+=== REG HKCU:\Software\Microsoft\DirectX\GraphicsSettings ===
+NOT READABLE/ABSENT: Cannot find path 'HKCU:\Software\Microsoft\DirectX\GraphicsSettings' because it does not exist.
+
+=== REG HKLM:\SOFTWARE\Policies\Microsoft\Windows\GameDVR ===
+NOT READABLE/ABSENT: Cannot find path 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\GameDVR' because it does not exist.
+
+=== D3DKMTQueryAdapterInfo KMTQAITYPE_WDDM_2_7_CAPS (HAGS actual state, no admin) ===
+LUID=0x00000000_0x0000E822 WDDM_2_7_CAPS raw=0xB HwSchSupported=1 HwSchEnabled=1 HwSchEnabledByDefault=0 IndependentVidPnVSyncControl=1
+
+=== Overlay/companion processes running ===
+
+ProcessName                      Id WS_MB CPU_s Path                                                                                          
+-----------                      -- ----- ----- ----                                                                                          
+gamingservices                 3752  47.5     0                                                                                               
+gamingservicesnet              8844  11.6     0                                                                                               
+LibHWInfo                     29236  86.1 141.1                                                                                               
+logi_lamparray_service.AMD64   4876  15.2     0                                                                                               
+msiexec                        8736  34.6     0                                                                                               
+nvcontainer                    4776  46.2     0                                                                                               
+nvcontainer                    4520  99.5  29.3 C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe                               
+nvcontainer                    3640  45.1     0                                                                                               
+NVDisplay.Container           21108 176.2     0                                                                                               
+NVDisplay.Container            2472  61.7     0                                                                                               
+Razer Central                  9888 160.1  17.8 C:\Program Files (x86)\Razer\Razer Services\Razer Central\Razer Central.exe                   
+Razer Synapse 3               10800 190.7  15.8 C:\Program Files (x86)\Razer\Synapse3\WPFUI\Framework\Razer Synapse 3 Host\Razer Synapse 3.exe
+Razer Synapse Service          9900 248.3     0                                                                                               
+Razer Synapse Service Process 11136  66.6   8.3 C:\Program Files (x86)\Razer\Synapse3\Service\..\UserProcess\Razer Synapse Service Process.exe
+RazerCentralService            4792  99.4     0                                                                                               
+
+
+
+
+=== Win32_Process detail for LibHWInfo / nvcontainer / NVDisplay.Container / msiexec ===
+
+
+Name      : NVDisplay.Container.exe
+PID       : 2472
+ParentPID : 1536
+Parent    : services.exe
+Created   : 12/15/2026 1:45:48 PM
+Exe       : 
+Cmd       : 
+
+Name      : nvcontainer.exe
+PID       : 4776
+ParentPID : 1536
+Parent    : services.exe
+Created   : 12/15/2026 1:45:50 PM
+Exe       : 
+Cmd       : 
+
+Name      : nvcontainer.exe
+PID       : 3640
+ParentPID : 4776
+Parent    : nvcontainer.exe
+Created   : 12/15/2026 11:13:53 PM
+Exe       : 
+Cmd       : 
+
+Name      : NVDisplay.Container.exe
+PID       : 21108
+ParentPID : 2472
+Parent    : NVDisplay.Container.exe
+Created   : 12/15/2026 11:13:53 PM
+Exe       : 
+Cmd       : 
+
+Name      : nvcontainer.exe
+PID       : 4520
+ParentPID : 4776
+Parent    : nvcontainer.exe
+Created   : 12/18/2026 9:40:23 AM
+Exe       : C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+Cmd       : "C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe" -f "C:\ProgramData\NVIDIA Corporation\NVIDIA App\NvContainer\NvContainerUser%d.log" -d "C:\Program Files\NVIDIA Corporation\NvContainer\plugins\User" -r -l 3 -p 30000   -c
+
+Name      : LibHWInfo.exe
+PID       : 29236
+ParentPID : 5924
+Parent    : TT RGB Plus.exe
+Created   : 12/18/2026 9:53:48 AM
+Exe       : 
+Cmd       : 
+
+Name      : msiexec.exe
+PID       : 8736
+ParentPID : 1536
+Parent    : services.exe
+Created   : 12/18/2026 9:55:08 AM
+Exe       : 
+Cmd       : 
+
+
+
+
+
+=== Services matching NV/Razer/HWInfo ===
+
+Name                           State   StartMode PathName                                                                                                                                                                                                                                                                               
+----                           -----   --------- --------                                                                                                                                                                                                                                                                               
+InventorySvc                   Running Auto      C:\WINDOWS\system32\svchost.exe -k InvSvcGroup -p                                                                                                                                                                                                                                      
+MSiSCSI                        Stopped Manual    C:\WINDOWS\system32\svchost.exe -k netsvcs -p                                                                                                                                                                                                                                          
+msiserver                      Running Manual    C:\WINDOWS\system32\msiexec.exe /V                                                                                                                                                                                                                                                     
+nvagent                        Running Manual    C:\WINDOWS\system32\svchost.exe -k NetSvcs                                                                                                                                                                                                                                             
+NvContainerLocalSystem         Running Auto      "C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe" -s NvContainerLocalSystem -a -f "C:\ProgramData\NVIDIA Corporation\NVIDIA app\NvContainer\NvContainerLocalSystem.log" -l 3 -d "C:\Program Files\NVIDIA Corporation\NvContainer\plugins\LocalSystem" -r -p 30000  -ert
+NVDisplay.ContainerLocalSystem Running Auto      C:\WINDOWS\System32\DriverStore\FileRepository\nvmdi.inf_amd64_76ea542a708ef59e\Display.NvContainer\NVDisplay.Container.exe -arg <ExeDir>\arguments.txt                                                                                                                                
+Razer Chroma SDK Server        Running Auto      "C:\Program Files (x86)\Razer Chroma SDK\bin\RzSDKServer.exe"                                                                                                                                                                                                                          
+Razer Chroma SDK Service       Running Auto      "C:\Program Files (x86)\Razer Chroma SDK\bin\RzSDKService.exe"                                                                                                                                                                                                                         
+Razer Chroma Stream Server     Running Auto      "C:\Program Files (x86)\Razer Chroma SDK\bin\RzChromaStreamServer.exe"                                                                                                                                                                                                                 
+Razer Game Manager Service     Running Auto      "C:\Program Files (x86)\Razer\Razer Services\GMS\GameManagerService.exe"                                                                                                                                                                                                               
+Razer Synapse Service          Running Auto      "C:\Program Files (x86)\Razer\Synapse3\Service\Razer Synapse Service.exe"                                                                                                                                                                                                              
+SessionEnv                     Stopped Manual    C:\WINDOWS\System32\svchost.exe -k SessionEnvSvc -p                                                                                                                                                                                                                                    
+
+
+
+
+=== CPU rate of LibHWInfo / TT RGB Plus over 10 s ===
+
+   Id Name        Start                 CPUtotal_s PctOfOneCore_10s WS_MB Threads Handles
+   -- ----        -----                 ---------- ---------------- ----- ------- -------
+29236 LibHWInfo   12/18/2026 9:53:48 AM        154             29.7  86.1      25     395
+ 5924 TT RGB Plus 12/18/2026 9:53:41 AM      103.2             19.4 134.7      79    1159
+
+
+
+
+
+ProcessId       : 5924
+ParentProcessId : 11380
+CreationDate    : 12/18/2026 9:53:41 AM
+ExecutablePath  : 
+
+
+
+
+
+=== Installed GPU/overlay/companion software (Uninstall keys HKLM/HKLM WOW64/HKCU) ===
+
+DisplayName                             DisplayVersion     Publisher          InstallDate
+-----------                             --------------     ---------          -----------
+CPUID HWMonitor 1.45                    1.45               CPUID, Inc.        20211230   
+Discord                                 0.0.309            Discord Inc.       20215531   
+Epic Games Launcher                     1.2.11.0           Epic Games, Inc.   20210331   
+Epic Games Launcher Prerequisites (x64) 1.0.0.0            Epic Games, Inc.   20210331   
+Go Programming Language amd64 go1.21.1  1.21.1             https://go.dev     20230910   
+NVIDIA AIUser Container                 1.48               NVIDIA Corporation 20260129   
+NVIDIA App 11.0.6.383                   11.0.6.383         NVIDIA Corporation 20260129   
+NVIDIA Backend                          11.0.6.383         NVIDIA Corporation 20260129   
+NVIDIA Container                        1.48               NVIDIA Corporation 20260129   
+NVIDIA FrameView SDK 1.5.11821.36727370 1.5.11821.36727370 NVIDIA Corporation 20260129   
+NVIDIA Graphics Driver 621.47           621.47             NVIDIA Corporation 20261215   
+NVIDIA HD Audio Driver 1.4.6.6          1.4.6.6            NVIDIA Corporation 20261215   
+NVIDIA Install Application              2.1002.474.0       NVIDIA Corporation 20261215   
+NVIDIA LocalSystem Container            1.48               NVIDIA Corporation 20260129   
+NVIDIA MessageBus 3 for NvApp           3.20               NVIDIA Corporation 20260129   
+NVIDIA NvDLISR                          1.0                NVIDIA Corporation 20260129   
+NVIDIA PhysX System Software 9.26.0904  9.26.0904          NVIDIA Corporation 20261215   
+NVIDIA Session Container                1.48               NVIDIA Corporation 20260129   
+NVIDIA ShadowPlay 11.0.6.0              11.0.6.0           NVIDIA Corporation 20260129   
+NVIDIA Telemetry Client                 19.5.6.0           NVIDIA Corporation 20260129   
+NVIDIA User Container                   1.48               NVIDIA Corporation 20260129   
+NVIDIA Virtual Audio 4.65.0.12          4.65.0.12          NVIDIA Corporation 20260129   
+NVIDIA Watchdog Plugin for NvContainer  1.48               NVIDIA Corporation 20260129   
+Razer Synapse                           3.10.0730.071519   Razer Inc.                    
+Steam                                   2.10.91.91         Valve Corporation             
+Thermaltake Tool 1.1.1                  1.1.1              Thermaltake, Inc.             
+TT RGB Plus                             1.4.4              Thermaltake, Inc.             
+
+
+
+
+=== Appx: Xbox Game Bar / NVIDIA Control Panel ===
+
+Name                              Version          
+----                              -------          
+Microsoft.Xbox.TCUI               1.24.10001.0     
+Microsoft.XboxGameOverlay         1.54.4001.0      
+Microsoft.XboxApp                 48.104.4001.0    
+Microsoft.XboxIdentityProvider    12.115.1001.0    
+Microsoft.XboxGameCallableUI      1000.25128.1000.0
+Microsoft.XboxSpeechToTextOverlay 1.97.17002.0     
+NVIDIACorp.NVIDIAControlPanel     8.1.969.0        
+Microsoft.GamingServices          33.108.12001.0   
+Microsoft.XboxGamingOverlay       7.325.11061.0    
+Microsoft.GamingApp               2512.1001.36.0   
+
+
+
+
+=== System log GPU events, last 90 days (since 09/19/2026 10:02:58) ===
+query note: There is not an event provider on the localhost computer that matches "dxgkrnl".
+Total: 0
+
+
+--- latest 25 events detail ---
+
+
+=== System log GPU events, last 90 days, per provider (retry) ===
+Display : No events were found that match the specified selection criteria.
+nvlddmkm : No events were found that match the specified selection criteria.
+Microsoft-Windows-Dxgkrnl : The specified providers do not write events to any of the specified logs.
+Microsoft-Windows-Kernel-PnP : 0 events
+
+
+--- latest 30 events detail ---
+
+
+=== System log coverage ===
+
+LogName     RecordCount FileSize MaximumSizeInBytes  LogMode
+-------     ----------- -------- ------------------  -------
+System             9742  5312512           20971520 Circular
+Application       18811  8458240           20971520 Circular
+
+
+
+System oldest event: 06/11/2025 15:58:32
+Application oldest event: 06/11/2025 15:57:56
+
+=== Application log WER 1001 LiveKernelEvent / BlueScreen / nvidia-related (90 d) ===
+WER 1001 total: 114
+
+EventName               P1                Count Latest                
+---------               --                ----- ------                
+BEX64                   nvcontainer.exe      88 12/15/2026 4:28:26 PM 
+LiveKernelEvent         117                  18 12/18/2026 9:46:19 AM 
+WindowsWcpOtherFailure3 10.0.26100.7295:1     3 12/15/2026 9:50:00 AM 
+crashpad_log            setup.exe             2 12/15/2026 8:50:36 PM 
+RADAR_PRE_LEAK_64       setup.exe             1 12/15/2026 7:46:22 PM 
+APPCRASH                LibHWInfo.exe         1 12/15/2026 10:01:58 AM
+RADAR_PRE_LEAK_64       TiWorker.exe          1 12/15/2026 11:10:02 AM
+
+
+
+--- GPU-relevant WER entries ---
+
+Time                   EventName       P1  P2              
+----                   ---------       --  --              
+12/18/2026 9:46:19 AM  LiveKernelEvent 117 ffffd70bb88ac010
+12/18/2026 9:40:35 AM  LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 10:12:01 PM LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 6:30:23 PM  LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 2:17:25 PM  LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 1:48:49 PM  LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 1:46:02 PM  LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 1:42:33 PM  LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 1:39:42 PM  LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 12:36:56 PM LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 12:34:18 PM LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 10:56:40 AM LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 9:49:58 AM  LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 9:41:54 AM  LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 9:37:35 AM  LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 9:32:38 AM  LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 9:23:57 AM  LiveKernelEvent 117 ffffd70bb88ac010
+12/15/2026 9:18:20 AM  LiveKernelEvent 117 ffffd70bb88ac010
+
+
+
+
+=== WER 1001 LiveKernelEvent full messages (latest 3 + oldest 1) ===
+----- 12/18/2026 09:46:19 -----
+Fault bucket , type 0
+Event Name: LiveKernelEvent
+Response: Not available
+Cab Id: 0
+
+Problem signature:
+P1: 117
+P2: ffffd70bb88ac010
+P3: fffff80723df63e0
+P4: 0
+P5: ffffd70bb85ea080
+P6: 10_0_26100
+P7: 0_0
+P8: 256_1
+P9: 
+P10: 
+
+Attached files:
+\\?\C:\WINDOWS\LiveKernelReports\WATCHDOG\WATCHDOG-20250928-0456.dmp
+\\?\C:\WINDOWS\SystemTemp\WER-51296-0.sysdata.xml
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.0474d0b1-900f-44b1-bc03-7f6d549b5651.tmp.WERInternalMetadata.xml
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.bde41dc1-2573-4995-b41f-5ccdc2a2b0df.tmp.csv
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.b9e5f16e-a4c7-43a6-8e19-f697aa7769a3.tmp.txt
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.dd96bf32-1f28-4086-8439-a079e2b8b3c3.tmp.xml
+
+These files may be available here:
+\\?\C:\ProgramData\Microsoft\Windows\WER\ReportQueue\Kernel_117_2ae68141b01fe2e9643262ac5a45f21ee7904e78_00000000_00000000-0000-0000-0000-00000000WER1
+
+Analysis symbol: 
+Rechecking for solution: 0
+Report Id: 00000000-0000-0000-0000-00000000WER1
+Report Status: 2051
+Hashed bucket: 
+Cab Guid: 0
+----- 12/18/2026 09:40:35 -----
+Fault bucket , type 0
+Event Name: LiveKernelEvent
+Response: Not available
+Cab Id: 0
+
+Problem signature:
+P1: 117
+P2: ffffd70bb88ac010
+P3: fffff80723df63e0
+P4: 0
+P5: ffffd70bb85ea080
+P6: 10_0_26100
+P7: 0_0
+P8: 256_1
+P9: 
+P10: 
+
+Attached files:
+\\?\C:\WINDOWS\LiveKernelReports\WATCHDOG\WATCHDOG-20250928-0456.dmp
+\\?\C:\WINDOWS\SystemTemp\WER-51296-0.sysdata.xml
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.0474d0b1-900f-44b1-bc03-7f6d549b5651.tmp.WERInternalMetadata.xml
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.bde41dc1-2573-4995-b41f-5ccdc2a2b0df.tmp.csv
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.b9e5f16e-a4c7-43a6-8e19-f697aa7769a3.tmp.txt
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.dd96bf32-1f28-4086-8439-a079e2b8b3c3.tmp.xml
+
+These files may be available here:
+\\?\C:\ProgramData\Microsoft\Windows\WER\ReportQueue\Kernel_117_2ae68141b01fe2e9643262ac5a45f21ee7904e78_00000000_00000000-0000-0000-0000-00000000WER1
+
+Analysis symbol: 
+Rechecking for solution: 0
+Report Id: 00000000-0000-0000-0000-00000000WER1
+Report Status: 2051
+Hashed bucket: 
+Cab Guid: 0
+----- 12/15/2026 22:12:01 -----
+Fault bucket , type 0
+Event Name: LiveKernelEvent
+Response: Not available
+Cab Id: 0
+
+Problem signature:
+P1: 117
+P2: ffffd70bb88ac010
+P3: fffff80723df63e0
+P4: 0
+P5: ffffd70bb85ea080
+P6: 10_0_26100
+P7: 0_0
+P8: 256_1
+P9: 
+P10: 
+
+Attached files:
+\\?\C:\WINDOWS\LiveKernelReports\WATCHDOG\WATCHDOG-20250928-0456.dmp
+\\?\C:\WINDOWS\SystemTemp\WER-51296-0.sysdata.xml
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.0474d0b1-900f-44b1-bc03-7f6d549b5651.tmp.WERInternalMetadata.xml
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.bde41dc1-2573-4995-b41f-5ccdc2a2b0df.tmp.csv
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.b9e5f16e-a4c7-43a6-8e19-f697aa7769a3.tmp.txt
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.dd96bf32-1f28-4086-8439-a079e2b8b3c3.tmp.xml
+
+These files may be available here:
+\\?\C:\ProgramData\Microsoft\Windows\WER\ReportQueue\Kernel_117_2ae68141b01fe2e9643262ac5a45f21ee7904e78_00000000_00000000-0000-0000-0000-00000000WER1
+
+Analysis symbol: 
+Rechecking for solution: 0
+Report Id: 00000000-0000-0000-0000-00000000WER1
+Report Status: 2051
+Hashed bucket: 
+Cab Guid: 0
+----- 12/15/2026 09:18:20 -----
+Fault bucket , type 0
+Event Name: LiveKernelEvent
+Response: Not available
+Cab Id: 0
+
+Problem signature:
+P1: 117
+P2: ffffd70bb88ac010
+P3: fffff80723df63e0
+P4: 0
+P5: ffffd70bb85ea080
+P6: 10_0_26100
+P7: 0_0
+P8: 256_1
+P9: 
+P10: 
+
+Attached files:
+\\?\C:\WINDOWS\LiveKernelReports\WATCHDOG\WATCHDOG-20250928-0456.dmp
+\\?\C:\WINDOWS\SystemTemp\WER-51296-0.sysdata.xml
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.0474d0b1-900f-44b1-bc03-7f6d549b5651.tmp.WERInternalMetadata.xml
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.bde41dc1-2573-4995-b41f-5ccdc2a2b0df.tmp.csv
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.b9e5f16e-a4c7-43a6-8e19-f697aa7769a3.tmp.txt
+\\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.dd96bf32-1f28-4086-8439-a079e2b8b3c3.tmp.xml
+
+These files may be available here:
+\\?\C:\ProgramData\Microsoft\Windows\WER\ReportQueue\Kernel_117_2ae68141b01fe2e9643262ac5a45f21ee7904e78_00000000_00000000-0000-0000-0000-00000000WER1
+
+Analysis symbol: 
+Rechecking for solution: 0
+Report Id: 00000000-0000-0000-0000-00000000WER1
+Report Status: 2051
+Hashed bucket: 
+Cab Guid: 0
+
+
+=== WER 1001 de-duplicated by Report Id (GPU/NVIDIA relevant) ===
+
+EventName               P1                P2                              P4              P5               P7               P8               Repeats First                  Last                   Status   
+---------               --                --                              --              --               --               --               ------- -----                  ----                   ------   
+LiveKernelEvent         117               ffffd70bb88ac010                0               ffffd70bb85ea080 0_0              256_1                 18 12/15/2026 9:18:20 AM  12/18/2026 9:46:19 AM  2051     
+WindowsWcpOtherFailure3 10.0.26100.7295:1 wcp\componentstore\scavenge.cpp 1832            c015001b         P8:              P9:                    3 12/15/2026 9:49:58 AM  12/15/2026 9:50:00 AM  268435456
+APPCRASH                LibHWInfo.exe     0.0.0.0                         nvml.dll        8.17.15.9186     c0000005         00000000000ed340       1 12/15/2026 10:01:58 AM 12/15/2026 10:01:58 AM 268435456
+RADAR_PRE_LEAK_64       TiWorker.exe      10.0.26100.7295                 P5:             P6:              P8:              P9:                    1 12/15/2026 11:10:02 AM 12/15/2026 11:10:02 AM 268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 12:35:28 PM 12/15/2026 12:35:28 PM 268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 1:59:40 PM  12/15/2026 1:59:40 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:01:19 PM  12/15/2026 2:01:19 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:03:08 PM  12/15/2026 2:03:08 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:04:38 PM  12/15/2026 2:04:38 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:06:09 PM  12/15/2026 2:06:09 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:07:13 PM  12/15/2026 2:07:13 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:08:12 PM  12/15/2026 2:08:12 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:09:10 PM  12/15/2026 2:09:10 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:10:06 PM  12/15/2026 2:10:06 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:10:59 PM  12/15/2026 2:10:59 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:11:55 PM  12/15/2026 2:11:55 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:12:50 PM  12/15/2026 2:12:50 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:13:46 PM  12/15/2026 2:13:46 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:14:42 PM  12/15/2026 2:14:42 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:15:36 PM  12/15/2026 2:15:36 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:16:32 PM  12/15/2026 2:16:32 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:17:29 PM  12/15/2026 2:17:29 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:18:24 PM  12/15/2026 2:18:24 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:19:17 PM  12/15/2026 2:19:17 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:20:12 PM  12/15/2026 2:20:12 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:21:07 PM  12/15/2026 2:21:07 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:22:00 PM  12/15/2026 2:22:00 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:22:54 PM  12/15/2026 2:22:54 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:23:48 PM  12/15/2026 2:23:48 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:24:42 PM  12/15/2026 2:24:42 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:25:36 PM  12/15/2026 2:25:36 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:26:31 PM  12/15/2026 2:26:31 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:27:26 PM  12/15/2026 2:27:26 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:28:20 PM  12/15/2026 2:28:20 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:29:14 PM  12/15/2026 2:29:14 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:30:07 PM  12/15/2026 2:30:07 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:31:02 PM  12/15/2026 2:31:02 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:31:56 PM  12/15/2026 2:31:56 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:32:50 PM  12/15/2026 2:32:50 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:33:46 PM  12/15/2026 2:33:46 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:34:42 PM  12/15/2026 2:34:42 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:35:41 PM  12/15/2026 2:35:41 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:36:42 PM  12/15/2026 2:36:42 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:37:46 PM  12/15/2026 2:37:46 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:38:55 PM  12/15/2026 2:38:55 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:40:00 PM  12/15/2026 2:40:00 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:41:07 PM  12/15/2026 2:41:07 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:42:21 PM  12/15/2026 2:42:21 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:43:41 PM  12/15/2026 2:43:41 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:44:56 PM  12/15/2026 2:44:56 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:46:06 PM  12/15/2026 2:46:06 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:48:05 PM  12/15/2026 2:48:05 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:52:35 PM  12/15/2026 2:52:35 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 2:58:09 PM  12/15/2026 2:58:09 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:01:51 PM  12/15/2026 3:01:51 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:05:18 PM  12/15/2026 3:05:18 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:08:55 PM  12/15/2026 3:08:55 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:12:12 PM  12/15/2026 3:12:12 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:15:23 PM  12/15/2026 3:15:23 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:18:31 PM  12/15/2026 3:18:31 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:21:11 PM  12/15/2026 3:21:11 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:23:45 PM  12/15/2026 3:23:45 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:26:22 PM  12/15/2026 3:26:22 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:28:52 PM  12/15/2026 3:28:52 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:31:26 PM  12/15/2026 3:31:26 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:33:59 PM  12/15/2026 3:33:59 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:36:31 PM  12/15/2026 3:36:31 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:39:05 PM  12/15/2026 3:39:05 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:41:32 PM  12/15/2026 3:41:32 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:44:02 PM  12/15/2026 3:44:02 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:46:34 PM  12/15/2026 3:46:34 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:49:08 PM  12/15/2026 3:49:08 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:51:29 PM  12/15/2026 3:51:29 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:53:54 PM  12/15/2026 3:53:54 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:56:17 PM  12/15/2026 3:56:17 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 3:58:40 PM  12/15/2026 3:58:40 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:01:06 PM  12/15/2026 4:01:06 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:03:28 PM  12/15/2026 4:03:28 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:05:42 PM  12/15/2026 4:05:42 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:09:12 PM  12/15/2026 4:09:12 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:12:16 PM  12/15/2026 4:12:16 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:14:52 PM  12/15/2026 4:14:52 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:17:29 PM  12/15/2026 4:17:29 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:19:43 PM  12/15/2026 4:19:43 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:21:28 PM  12/15/2026 4:21:28 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:22:49 PM  12/15/2026 4:22:49 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:23:49 PM  12/15/2026 4:23:49 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:24:47 PM  12/15/2026 4:24:47 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:25:41 PM  12/15/2026 4:25:41 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:26:36 PM  12/15/2026 4:26:36 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:27:30 PM  12/15/2026 4:27:30 PM  268435456
+BEX64                   nvcontainer.exe   1.48.3660.2504                  nvcontainer.exe 1.48.3660.2504   00000000000d9d05 c0000409               1 12/15/2026 4:28:26 PM  12/15/2026 4:28:26 PM  268435456
+RADAR_PRE_LEAK_64       setup.exe         159.0.4402.55                   P5:             P6:              P8:              P9:                    1 12/15/2026 7:46:22 PM  12/15/2026 7:46:22 PM  268435456
+crashpad_log            setup.exe         159.0.4402.55                   0x3f            P6:              P8:              P9:                    2 12/15/2026 8:50:36 PM  12/15/2026 8:50:36 PM  268697600
+
+
+
+unique reports: 94 of 114 events
+
+EventName       ReportId                             Dump                                                                                          
+---------       --------                             ----                                                                                          
+LiveKernelEvent 00000000-0000-0000-0000-00000000WER1 \\?\C:\WINDOWS\LiveKernelReports\WATCHDOG\WATCHDOG-20250928-0456.dmp                          
+APPCRASH        WER-REPORT-ID-1 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.d82ca41f-d429-475f-951f-4d67aae9e7b1.tmp.dmp
+BEX64           37610b82-fd9d-4fff-8a67-3164dbfe40e1 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.fc6c0b0e-9005-470f-8d3c-123f9c73173f.tmp.dmp
+BEX64           a076e3d4-bdc5-4bc9-bf0b-a33b4dac00d0 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.31288588-fb94-461e-82a8-a91c868d47aa.tmp.dmp
+BEX64           9660fbc1-be93-46d8-83e0-faadc88decf2 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.df64f4f5-4ea0-458c-bd83-1255c26f40e5.tmp.dmp
+BEX64           353fbc8e-6927-44dc-b9e2-65b28ab7ba5d \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.5e431f3d-143a-4876-bbab-51f09484f808.tmp.dmp
+BEX64           6f087de7-7c8c-412e-befb-4a570e597137 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.6c7d1cba-3a56-4045-a22d-254046530d84.tmp.dmp
+BEX64           4f39e453-60a5-45bc-9e9a-d6aaedfa2a94 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.1043a4d1-11c7-4877-83f2-9f7661be428a.tmp.dmp
+BEX64           7cde651d-e202-4e9f-a7b9-2fdb46754eac \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.dc970567-8f37-4b7c-aaa8-dbf3442f02ad.tmp.dmp
+BEX64           d038de7c-1da6-4057-bd6f-8f13cf75916b \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.12e8b964-e71b-4f54-afcc-1352482e5e93.tmp.dmp
+BEX64           1ebf76fa-93ee-4440-aa87-e0c468509e42 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.513962b1-9fe8-4fe6-9766-207c4a1dee8a.tmp.dmp
+BEX64           d6adb57e-fbd7-40b2-ad9e-c3116ab34dde \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.babd8b70-0cdd-458b-ab23-18f45465ae1f.tmp.dmp
+BEX64           643b48ec-37c6-467d-b9d2-562d3c6e819e \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.a554e97b-265e-4740-b573-50e21e0f5989.tmp.dmp
+BEX64           e0a4a050-86bc-4dbd-87a8-06416632e30f \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.99116e8c-8139-479e-a962-813ae16a110b.tmp.dmp
+BEX64           b1d4ff17-820d-471c-9ec6-fcb2895af887 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.ffc91b23-53f1-498b-a268-bf65d48477d6.tmp.dmp
+BEX64           820f5089-aa3a-43d8-b9da-37c7690a9a2c \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.f3f3f4de-3675-4f5b-bcae-2cb3cd94436c.tmp.dmp
+BEX64           e80c03a5-ec35-48f7-be1e-6f05affd5e22 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.0e73c6b4-7d08-414d-b08a-05676254ff82.tmp.dmp
+BEX64           88145cb3-3259-4596-b6cf-b3ba13a71c8e \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.ac920fd8-360e-4925-8741-1cbd163a3e5a.tmp.dmp
+BEX64           79829b55-9b46-4707-afa0-ea9b1eaed5ae \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.a4f1d409-7e9f-47e3-a024-9bc55d7ebb23.tmp.dmp
+BEX64           a450a017-0672-433f-993c-b12a37deb9a5 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.9f3fbd22-da44-4671-99a2-dddb76c17660.tmp.dmp
+BEX64           77ebb96c-e1c5-4374-8365-f65cb3d94610 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.6518a958-3646-418c-ba6b-71ec69eb76e3.tmp.dmp
+BEX64           bac9c4e6-11bc-4c3a-b3da-4c6de1fc35a2 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.e0d091f6-a64a-4dbf-b661-43b55d1bffb4.tmp.dmp
+BEX64           1f464f32-459c-47d3-a934-45155d1fa6ae \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.7053d4d7-16a0-4308-a9c5-bae9a7c11c60.tmp.dmp
+BEX64           f11b0941-3ccd-4fac-91f7-9560b7bfc07a \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.063949df-068c-48e1-8b3f-0e36b05df0bc.tmp.dmp
+BEX64           e5a68c82-562a-4134-aca5-03fbc8a2edc2 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.8f9227b8-8a26-4311-9ceb-58aa08f33412.tmp.dmp
+BEX64           ff009522-98e2-4478-9b66-9c251e6679c8 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.e813c541-260d-4269-ac79-a5bc54ddd850.tmp.dmp
+BEX64           75a96de6-4f16-486b-bac5-e259454486ce \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.304633ce-a9c2-4130-a78b-f1e54d7c3319.tmp.dmp
+BEX64           a2d59bfe-7445-4822-b1e7-cc719dbd66b6 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.8d7e3971-3ac8-4ec7-b7b7-1ba25129041c.tmp.dmp
+BEX64           d6689c7c-6e8e-4891-93ab-655dcfd0786c \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.2dddf9a1-efef-4407-a323-8067647f2d32.tmp.dmp
+BEX64           3dc2f5ef-6c9b-41ea-ac4b-25e8b8a6e437 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.056e5050-7d1a-437e-a737-bb702684255d.tmp.dmp
+BEX64           0bafaaf7-f9a5-42d9-ac8f-3faec2655ab8 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.6739b7d8-dc1a-479c-9702-e287c56e1fa2.tmp.dmp
+BEX64           659b754b-483b-4fbb-a620-323f38d08b9e \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.5db6710f-b7af-462d-8a49-3d103feeceb2.tmp.dmp
+BEX64           64a6c231-ff6d-46f4-a56f-6bc922d43a7d \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.332f7ba3-5880-4f20-a5f5-c0fe15c67e2c.tmp.dmp
+BEX64           47af5d91-f85a-4cc4-90d0-216b31ae4458 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.eae60c20-94db-4761-a96f-126ed94b04c6.tmp.dmp
+BEX64           9d75d1dd-338e-4f14-a7eb-ba4914ff783a \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.5f740850-4893-49ef-aa2b-461523c3330a.tmp.dmp
+BEX64           3a5e2dc7-5153-48d4-9cbf-51676c8e3f33 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.95ce51cb-e7d7-4160-861a-57a4a6051b80.tmp.dmp
+BEX64           20a45bd3-f3ab-4d79-8f74-621db26aca72 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.74df3d65-871b-444e-ab9f-882f62ae168c.tmp.dmp
+BEX64           d429a2f6-db7f-4dfc-9827-1e24344c52dc \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.51224464-50e3-464f-8428-1e768245abe3.tmp.dmp
+BEX64           171492b3-2c65-4a93-a053-b63bc0022dc6 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.a438186e-cadb-480d-a24f-997b442b59a4.tmp.dmp
+BEX64           9b4c52f0-7131-4c66-858f-97e6d13a863a \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.9b0eb08e-e7d9-490f-878c-2bde306e1fe6.tmp.dmp
+BEX64           22b0282f-fbd8-4665-bd75-ee01fa5e23f3 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.edd96604-1bb5-43d3-b8fa-235cc8552e93.tmp.dmp
+BEX64           43d4c13c-bcd5-47fe-9ce7-9f3e86031942 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.7daf54f4-45b8-434b-89ce-45b5f1453534.tmp.dmp
+BEX64           770fa44d-d0df-44b9-9e27-50d96d4e74f5 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.9ab7c896-472e-4240-bd0f-00b124b90f3d.tmp.dmp
+BEX64           9341b1c6-0274-4ed1-9992-2983b0fd4e5c \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.3aca7196-d673-418c-8d1f-10c8b12dc0b5.tmp.dmp
+BEX64           dcc2de4e-7cd9-45a3-b8d2-b565ab567ff8 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.fc4754d8-767c-49e6-9ae3-431ef2146dc5.tmp.dmp
+BEX64           a50f33d0-fe99-4fe3-8051-17b2e0900687 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.fb6d0334-ef4e-4611-9141-d459c24415d9.tmp.dmp
+BEX64           eb050026-34a9-4c7b-be0d-3516d3a54191 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.82c20388-ef78-4989-8d7f-57d552d8dd7d.tmp.dmp
+BEX64           62bd75b3-295b-408e-b789-5849c767be4b \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.44f7df5c-4003-40ca-9dbb-5c2ffb5aa177.tmp.dmp
+BEX64           4ed1d7f5-8e95-4955-88a8-9396400ab96d \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.7afdd97b-84f2-4d84-b8a8-574e185c5573.tmp.dmp
+BEX64           c9ca2ca3-77c6-49c0-a312-eefafd19b036 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.5ac833c8-14df-4a05-b73e-ea6d1abdcad3.tmp.dmp
+BEX64           f98d5a93-b4c7-461b-9596-b11308e08810 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.137eda89-682e-41af-9dd4-96637e8437d1.tmp.dmp
+BEX64           78ad0d3a-d5cf-4bea-9928-8f09bb31ec78 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.3ad81898-13af-4b64-bf2f-650b673ee8b1.tmp.dmp
+BEX64           4d35ad0d-6744-4403-a843-e22bdbd860a3 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.76f5b479-5fea-4d92-ba3f-ec98cbfdbbdc.tmp.dmp
+BEX64           e6d5858d-50a6-45f1-875a-b09bc9810409 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.ef7e2a0b-ad00-4e3f-ae54-08a850b5c002.tmp.dmp
+BEX64           22a18d61-40bc-4e6d-8cde-2aa22a27d112 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.01a9359c-60f9-4422-90a5-d1381bca5f35.tmp.dmp
+BEX64           8b6da1be-6843-45be-a4c0-7d9e9c66ab71 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.450eed2c-1712-4837-9801-c0c89fc88ff2.tmp.dmp
+BEX64           33dec336-535d-477f-bfae-ff8ccf0d4dc1 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.3da4cf99-5cf0-4dad-8be5-43e716ff35a7.tmp.dmp
+BEX64           31f1a34f-f71d-4d3b-8844-7fc8d2b6369b \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.8eddc310-e7e7-4ea4-9d0b-0d4ceae54d9b.tmp.dmp
+BEX64           0e06f89b-ccbd-4ab9-bce5-e233d3797d41 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.79f0e7d0-48c7-4c94-a8ec-65cab78ce2bc.tmp.dmp
+BEX64           4f0cbcc6-c026-49cb-aaeb-3383def00f19 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.dfd8d4fd-69a6-4a6a-8950-90009fde297d.tmp.dmp
+BEX64           335157c7-42cb-483e-9a6d-c55f8aa42f06 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.7c25f83e-77c2-46cb-aef6-cd3edae8c9b1.tmp.dmp
+BEX64           54659f69-86b1-4326-9580-1f735e8821c3 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.c08539fa-b597-425c-920f-0c1d0256ad53.tmp.dmp
+BEX64           4d32e8f8-1c4a-4ee7-baec-cdc29ec0fef9 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.405dcf32-f084-492b-8bec-176c57b57cf1.tmp.dmp
+BEX64           4b68c2fe-e0f6-489b-8efb-fe7dd0f88846 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.faed8524-b1d1-464f-b1bf-8eb51858f427.tmp.dmp
+BEX64           43d26369-ac09-4953-98ca-613019360a0d \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.bde05394-7c3c-4ee4-8514-c9720a28d12f.tmp.dmp
+BEX64           b0b80dc7-abde-41e3-9a40-ddafb65a515f \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.6a9eb4ee-ac1f-497c-ac2f-93e41a0982fc.tmp.dmp
+BEX64           c13b6696-c834-481d-acc7-d4f6f8a1de3a \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.e10f1505-535e-48c5-b802-c84ecc1a641e.tmp.dmp
+BEX64           9a8f64ba-4145-498a-902f-1a8522a11e89 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.49629d3c-f652-4646-8943-269797200c04.tmp.dmp
+BEX64           1fd69728-928e-4233-ac33-009d510c9555 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.b8f21e7c-73b7-45a7-97ac-7a880ebd0872.tmp.dmp
+BEX64           f0b8ef4e-2550-4873-8812-76444d82dd91 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.96fe81d7-e62c-416c-9c84-c87db7d4662c.tmp.dmp
+BEX64           1d4946ae-64f8-4f9e-80d1-86d81266ebe9 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.5fcbb375-d61a-43eb-8e3b-d6c0df9d49d3.tmp.dmp
+BEX64           1eed8a12-c480-4839-b25b-38ba3d1ff84b \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.6dd3529a-7dd6-41ba-842e-52dad4efec41.tmp.dmp
+BEX64           7c7933ff-c789-4e3a-b338-bfdfb7754076 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.f2db7e43-08f7-49cc-832a-58155f9939d6.tmp.dmp
+BEX64           e928b9cb-2edd-422f-8ac3-1d5c53457036 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.92daec08-030e-48f6-82c5-ffc15c86b850.tmp.dmp
+BEX64           3a0cfdd3-d68d-4a5c-872c-bae4c0e9e7fd \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.a4582ca1-e3ff-4dd5-9e4f-19690c873b88.tmp.dmp
+BEX64           3d7d687e-d086-4d3c-bbc0-836e6c9692f2 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.a6c4e4c2-4d6b-487c-9576-4e437a480c87.tmp.dmp
+BEX64           913aa52b-0891-4d06-b211-95f2ebd8088c \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.3c287241-93c6-4c82-8bdf-f222a4f7a34a.tmp.dmp
+BEX64           f382e941-6e3e-4b1d-91ed-eed2af2c5679 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.1be594b9-3a75-4fd4-8086-67f422cdc624.tmp.dmp
+BEX64           0e949026-e126-42be-9813-e55a72533913 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.4a65ca68-95a9-4425-a719-f45aedc9a74e.tmp.dmp
+BEX64           e31561c6-fa7b-4629-950e-cef60d9acf25 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.f98b9858-cc31-4186-a167-e5cdebc485eb.tmp.dmp
+BEX64           4ceb7aa6-ff79-4329-b973-5b92438bc1e5 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.bb2e2850-43bd-49c3-b00b-c7516460e791.tmp.dmp
+BEX64           2e582849-7cb8-4e9c-9e60-7e40b1f57b63 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.7faabf28-9823-4c91-bb76-b474702f2010.tmp.dmp
+BEX64           6faf0331-cd76-4330-b9f7-29328c2c5bcd \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.0d145793-efdb-4aa5-a4d4-85260448bfc7.tmp.dmp
+BEX64           645429dc-71c2-417e-9015-a13fcaa62b14 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.7ef4c594-1134-4e34-82b5-125b74829333.tmp.dmp
+BEX64           4003e058-e5ca-4994-9ea6-caa196a09e07 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.be62e332-ae77-40d0-8ab0-bbe625a1a013.tmp.dmp
+BEX64           849e06a1-ba1e-4506-b725-782e3978fa74 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.aff4b426-4ba6-450a-9c22-7c19595c6458.tmp.dmp
+BEX64           09eef8f8-03d5-4dcd-b1af-308f4ea46817 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.3aa083c4-da6c-4428-afbc-d04ed991dada.tmp.dmp
+BEX64           42c560d2-232f-412e-bae7-df5f08cfc498 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.60f5589a-6d8b-466b-b82e-0d0a2112b8f3.tmp.dmp
+BEX64           5ccdf879-964f-4fa9-b848-a2b6ea88a09f \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.6e9f32a3-8745-4f71-a0a1-632bcd59eb94.tmp.dmp
+BEX64           WER-REPORT-ID-2 \\?\C:\ProgramData\Microsoft\Windows\WER\Temp\WER.c430b1aa-c433-4fc1-a86f-24d88d72eb36.tmp.dmp
+
+
+
+
+=== BEX64 nvcontainer.exe summary ===
+events: 88 unique ReportIds: 88 first: 12/15/2026 12:35:28 last: 12/15/2026 16:28:26
+
+Name             Count
+----             -----
+2026-12-15 16:00    16
+2026-12-15 15:00    22
+2026-12-15 14:00    48
+2026-12-15 13:00     1
+2026-12-15 12:00     1
+
+
+
+
+Count Name                                                                 
+----- ----                                                                 
+   88 1.48.3660.2504 mod=nvcontainer.exe off=00000000000d9d05 code=c0000409
+
+
+
+
+=== Application Error 1000 for nv*/LibHWInfo/TT RGB (90 d) ===
+Application Error 1000 total: 89
+
+Count Name                                                                   
+----- ----                                                                   
+   88 nvcontainer.exe | module=nvcontainer.exe 1.48.3660.2504 | code=c0000409
+    1 LibHWInfo.exe | module=nvml.dll 8.17.15.9186 | code=c0000005           
+
+
+
+
+=== System log ALL-TIME (since log start) Display/nvlddmkm ===
+Display : No events were found that match the specified selection criteria.
+nvlddmkm id=153 count=6 first=09/28/2025 04:55:12 latest=09/28/2025 04:57:06
+
+
+=== System log events on 2025-09-28 around 04:56 (TDR dump time) ===
+9/28/2025 5:04:53 AM | Service Control Manager | 7040 | The start type of the Background Intelligent Transfer Service service was changed from auto start to demand start.
+9/28/2025 5:04:29 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\Microsoft.Office.ActionsServer_8wekyb3d8bbwe\Settings\settings.dat was cleared updating 1 keys and creating 1 modified pages.
+9/28/2025 5:04:29 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.Office.ActionsServer_16.0.19127.20264_neutral__8wekyb3d8bbwe\ActivationStore.dat was cleared updating 0
+9/28/2025 5:04:29 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\Microsoft.OfficePushNotificationUtility_8wekyb3d8bbwe\Settings\settings.dat was cleared updating 1 keys and creating 1 modified pa
+9/28/2025 5:04:28 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.OfficePushNotificationUtility_16.0.19127.20264_neutral__8wekyb3d8bbwe\ActivationStore.dat was cleared u
+9/28/2025 5:04:28 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\Microsoft.MicrosoftEdge.Stable_8wekyb3d8bbwe\Settings\settings.dat was cleared updating 1 keys and creating 1 modified pages.
+9/28/2025 5:02:01 AM | Microsoft-Windows-DistributedCOM | 10016 | The application-specific permission settings do not grant Local Activation permission for the COM Server application with CLSID {2593F8B9-4EAF-457C-B68A-50F6B8EA6B54} and APPID {15C20B67-12E7-4BB6-92B
+9/28/2025 5:01:13 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\DropboxInc.Dropbox_wkt425jdc3sga\SystemAppData\Helium\UserClasses.dat was cleared updating 1 keys and creating 1 modified pages.
+9/28/2025 5:01:13 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\DropboxInc.Dropbox_wkt425jdc3sga\SystemAppData\Helium\User.dat was cleared updating 1 keys and creating 1 modified pages.
+9/28/2025 5:01:12 AM | Microsoft-Windows-TPM-WMI | 1796 | The Secure Boot update failed to update -2147020471 with error %2. For more information, please see https://go.microsoft.com/fwlink/?linkid=2169931
+9/28/2025 5:01:12 AM | Microsoft-Windows-TPM-WMI | 1796 | The Secure Boot update failed to update -2147020471 with error %2. For more information, please see https://go.microsoft.com/fwlink/?linkid=2169931
+9/28/2025 5:01:04 AM | Microsoft-Windows-DistributedCOM | 10016 | The application-specific permission settings do not grant Local Activation permission for the COM Server application with CLSID {2593F8B9-4EAF-457C-B68A-50F6B8EA6B54} and APPID {15C20B67-12E7-4BB6-92B
+9/28/2025 5:00:41 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\microsoft.windowscommunicationsapps_8wekyb3d8bbwe\Settings\settings.dat was cleared updating 16 keys and creating 1 modified pages
+9/28/2025 5:00:38 AM | Service Control Manager | 7045 | A service was installed in the system. Service Name: Google Updater Service (GoogleUpdaterService142.0.7416.0) Service File Name: "C:\Program Files (x86)\Google\GoogleUpdater\142.0.7416.0\updater.exe"
+9/28/2025 5:00:11 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\Microsoft.Windows.ContentDeliveryManager_cw5n1h2txyewy\Settings\settings.dat was cleared updating 393 keys and creating 33 modifie
+9/28/2025 4:59:45 AM | Microsoft-Windows-DistributedCOM | 10016 | The application-specific permission settings do not grant Local Activation permission for the COM Server application with CLSID {2593F8B9-4EAF-457C-B68A-50F6B8EA6B54} and APPID {15C20B67-12E7-4BB6-92B
+9/28/2025 4:59:34 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\SystemAppData\Helium\UserClasses.dat was cleared updating 1 keys and creating 1 modified p
+9/28/2025 4:59:34 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\SystemAppData\Helium\User.dat was cleared updating 4 keys and creating 1 modified pages.
+9/28/2025 4:59:33 AM | Microsoft-Windows-DistributedCOM | 10016 | The application-specific permission settings do not grant Local Activation permission for the COM Server application with CLSID {2593F8B9-4EAF-457C-B68A-50F6B8EA6B54} and APPID {15C20B67-12E7-4BB6-92B
+9/28/2025 4:59:30 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\DropboxInc.Dropbox_wkt425jdc3sga\Settings\settings.dat was cleared updating 1 keys and creating 1 modified pages.
+9/28/2025 4:59:27 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\Microsoft.WindowsNotepad_8wekyb3d8bbwe\SystemAppData\Helium\UserClasses.dat was cleared updating 1 keys and creating 1 modified pa
+9/28/2025 4:59:27 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\Microsoft.WindowsNotepad_8wekyb3d8bbwe\SystemAppData\Helium\User.dat was cleared updating 5 keys and creating 1 modified pages.
+9/28/2025 4:59:24 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\Microsoft.YourPhone_8wekyb3d8bbwe\SystemAppData\Helium\User.dat was cleared updating 1 keys and creating 1 modified pages.
+9/28/2025 4:59:24 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\Settings\settings.dat was cleared updating 2 keys and creating 1 modified pages.
+9/28/2025 4:59:23 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\Microsoft.WindowsStore_8wekyb3d8bbwe\Settings\settings.dat was cleared updating 7 keys and creating 2 modified pages.
+9/28/2025 4:59:22 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\Microsoft.YourPhone_8wekyb3d8bbwe\Settings\settings.dat was cleared updating 49 keys and creating 6 modified pages.
+9/28/2025 4:59:02 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\Settings\settings.dat was cleared updating 11 keys and creating 1 modified
+9/28/2025 4:59:01 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\Settings\settings.dat was cleared updating 6 keys and creating 1 modified page
+9/28/2025 4:59:01 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\Users\USER2\AppData\Local\Packages\Microsoft.AAD.BrokerPlugin_cw5n1h2txyewy\Settings\settings.dat was cleared updating 5 keys and creating 1 modified pages.
+9/28/2025 4:59:01 AM | Microsoft-Windows-Kernel-General | 16 | The access history in hive \??\C:\ProgramData\Packages\Microsoft.WidgetsPlatformRuntime_8wekyb3d8bbwe\S-1-5-21-0-0-0-1007\SystemAppData\Helium\Cache\89bc9879cd777c28_COM15.dat
+
+
+=== System log BugCheck 1001 / Kernel-Power 41 (90 d) ===
+Microsoft-Windows-WER-SystemErrorReporting 1001: No events were found that match the specified selection criteria.
+12/15/2026 9:20:47 AM | Microsoft-Windows-Kernel-Power | 41 | The system has rebooted without cleanly shutting down first. This error could be caused if the system stopped responding, crashed, or lost power unexpectedly.
+12/15/2026 9:15:09 AM | Microsoft-Windows-Kernel-Power | 41 | The system has rebooted without cleanly shutting down first. This error could be caused if the system stopped responding, crashed, or lost power unexpectedly.
+
+
+=== Kernel-Power 41 event data (90 d) ===
+
+
+Time                         : 12/15/2026 9:20:47 AM
+BugcheckCode                 : 0
+P1                           : 0x0
+SleepInProgress              : 6
+PowerButtonTimestamp         : 134418216073815451
+LongPowerButtonPressDetected : false
+CsEntryScenario              : 0
+
+Time                         : 12/15/2026 9:15:09 AM
+BugcheckCode                 : 0
+P1                           : 0x0
+SleepInProgress              : 0
+PowerButtonTimestamp         : 0
+LongPowerButtonPressDetected : false
+CsEntryScenario              : 0
+
+
+
+
+
+=== System events 12/15/2026 09:00-09:25 (context around unexpected reboots), Error/Critical/Warning ===
+12/15/2026 9:15:04 AM | Microsoft-Windows-Hyper-V-Hypervisor | 167 | The hypervisor did not enable mitigations for side channel vulnerabilities for virtual machines because HyperThreading is enabled. To enable mitigations for virtual machines, disable HyperThreading.
+12/15/2026 9:15:09 AM | Microsoft-Windows-Kernel-Power | 41 | The system has rebooted without cleanly shutting down first. This error could be caused if the system stopped responding, crashed, or lost power unexpectedly.
+12/15/2026 9:15:18 AM | e1i68x64 | 27 | Intel(R) Gigabit CT Desktop Adapter Network link is disconnected. 
+12/15/2026 9:15:18 AM | e1dexpress | 27 | Intel(R) Ethernet Connection (11) I219-V Network link is disconnected. 
+12/15/2026 9:15:21 AM | EventLog | 6008 | The previous system shutdown at 3:17:14 PM on ‎1/‎30/‎2026 was unexpected.
+12/15/2026 9:17:08 AM | Microsoft-Windows-Bits-Client | 16385 | While canceling job "PreSignInSettingsConfigJSON", BITS was unable to remove some temporary files. To recover disk space, delete the files listed below. The job ID was {86c01809-7732-4893-9729-8565e39
+12/15/2026 9:17:28 AM | Microsoft-Windows-Time-Service | 134 | NtpClient was unable to set a manual peer to use as a time source because of DNS resolution error on 'time.windows.com,0x9'. NtpClient will try again in 15 minutes and double the reattempt interval th
+12/15/2026 9:17:29 AM | Microsoft-Windows-DistributedCOM | 10016 | The application-specific permission settings do not grant Local Launch permission for the COM Server application with CLSID Windows.SecurityCenter.WscDataProtection and APPID Unavailable to the user N
+12/15/2026 9:17:30 AM | Microsoft-Windows-Time-Service | 134 | NtpClient was unable to set a manual peer to use as a time source because of DNS resolution error on 'time.windows.com,0x9'. NtpClient will try again in 15 minutes and double the reattempt interval th
+12/15/2026 9:20:44 AM | Microsoft-Windows-Kernel-Boot | 29 | Windows failed fast startup with error status 0xC000007B.
+12/15/2026 9:20:44 AM | Microsoft-Windows-Hyper-V-Hypervisor | 167 | The hypervisor did not enable mitigations for side channel vulnerabilities for virtual machines because HyperThreading is enabled. To enable mitigations for virtual machines, disable HyperThreading.
+12/15/2026 9:20:47 AM | Microsoft-Windows-Kernel-Power | 41 | The system has rebooted without cleanly shutting down first. This error could be caused if the system stopped responding, crashed, or lost power unexpectedly.
+12/15/2026 9:20:56 AM | EventLog | 6008 | The previous system shutdown at 9:15:21 AM on ‎12/‎15/‎2026 was unexpected.
+12/15/2026 9:20:57 AM | e1i68x64 | 27 | Intel(R) Gigabit CT Desktop Adapter Network link is disconnected. 
+12/15/2026 9:20:57 AM | e1dexpress | 27 | Intel(R) Ethernet Connection (11) I219-V Network link is disconnected. 
+12/15/2026 9:23:03 AM | Microsoft-Windows-Time-Service | 134 | NtpClient was unable to set a manual peer to use as a time source because of DNS resolution error on 'time.windows.com,0x9'. NtpClient will try again in 15 minutes and double the reattempt interval th
+12/15/2026 9:23:03 AM | Microsoft-Windows-DistributedCOM | 10016 | The application-specific permission settings do not grant Local Launch permission for the COM Server application with CLSID Windows.SecurityCenter.WscDataProtection and APPID Unavailable to the user N
+12/15/2026 9:23:04 AM | Microsoft-Windows-Time-Service | 134 | NtpClient was unable to set a manual peer to use as a time source because of DNS resolution error on 'time.windows.com,0x9'. NtpClient will try again in 15 minutes and double the reattempt interval th
+
+
+=== PCIe topology: GPU and add-in devices -> parent root port (Get-PnpDeviceProperty, no admin) ===
+
+Device                                                         Class       Location                         ParentName                                Parent                Path                          
+------                                                         -----       --------                         ----------                                ------                ----                          
+Intel(R) Host Bridge/DRAM Registers - 9B33                     System      PCI bus 0, device 0, function 0  PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(0000)          
+Intel(R) PCIe Controller (x16) - 1901                          System      PCI bus 0, device 1, function 0  PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(0100)          
+NVIDIA GeForce RTX 3080                                        Display     PCI bus 1, device 0, function 0  Intel(R) PCIe Controller (x16) - 1901     PCI\VEN_8086&DEV_1901 PCIROOT(0)#PCI(0100)#PCI(0000)
+High Definition Audio Controller                               System      PCI bus 1, device 0, function 1  Intel(R) PCIe Controller (x16) - 1901     PCI\VEN_8086&DEV_1901 PCIROOT(0)#PCI(0100)#PCI(0001)
+Intel(R) PCIe Controller (x8) - 1905                           System      PCI bus 0, device 1, function 1  PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(0101)          
+Renesas USB 3.0 eXtensible Host Controller - 1.0 (Microsoft)   USB         PCI bus 2, device 0, function 0  Intel(R) PCIe Controller (x8) - 1905      PCI\VEN_8086&DEV_1905 PCIROOT(0)#PCI(0101)#PCI(0000)
+Intel(R) Gaussian Mixture Model - 1911                         System      PCI bus 0, device 8, function 0  PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(0800)          
+Intel(R) Thermal Subsystem - 06F9                              System      PCI bus 0, device 18, function 0 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1200)          
+Intel(R) USB 3.1 eXtensible Host Controller - 1.10 (Microsoft) USB         PCI bus 0, device 20, function 0 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1400)          
+Intel(R) Shared SRAM - 06EF                                    System      PCI bus 0, device 20, function 2 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1402)          
+Intel(R) Wi-Fi 6 AX201 160MHz                                  Net         PCI bus 0, device 20, function 3 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1403)          
+Intel(R) Management Engine Interface #1                        System      PCI bus 0, device 22, function 0 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1600)          
+Standard SATA AHCI Controller                                  HDC         PCI bus 0, device 23, function 0 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1700)          
+Intel(R) PCI Express Root Port #17 - 06C0                      System      PCI bus 0, device 27, function 0 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1B00)          
+Intel(R) PCI Express Root Port #21 - 06AC                      System      PCI bus 0, device 27, function 4 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1B04)          
+Intel(R) Gigabit CT Desktop Adapter                            Net         PCI bus 4, device 0, function 0  Intel(R) PCI Express Root Port #21 - 06AC PCI\VEN_8086&DEV_06AC PCIROOT(0)#PCI(1B04)#PCI(0000)
+Intel(R) PCI Express Root Port #1 - 06B8                       System      PCI bus 0, device 28, function 0 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1C00)          
+ASMedia USB 3.20 eXtensible Host Controller - 1.10 (Microsoft) USB         PCI bus 5, device 0, function 0  Intel(R) PCI Express Root Port #1 - 06B8  PCI\VEN_8086&DEV_06B8 PCIROOT(0)#PCI(1C00)#PCI(0000)
+Intel(R) PCI Express Root Port #6 - 06BD                       System      PCI bus 0, device 28, function 5 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1C05)          
+Realtek PCIe 2.5GbE Family Controller                          Net         PCI bus 6, device 0, function 0  Intel(R) PCI Express Root Port #6 - 06BD  PCI\VEN_8086&DEV_06BD PCIROOT(0)#PCI(1C05)#PCI(0000)
+Intel(R) PCI Express Root Port #7 - 06BE                       System      PCI bus 0, device 28, function 6 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1C06)          
+Sound Blaster Audio Controller                                 MEDIA       PCI bus 7, device 0, function 0  Intel(R) PCI Express Root Port #7 - 06BE  PCI\VEN_8086&DEV_06BE PCIROOT(0)#PCI(1C06)#PCI(0000)
+Intel(R) PCI Express Root Port #9 - 06B0                       System      PCI bus 0, device 29, function 0 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1D00)          
+Standard NVM Express Controller                                SCSIAdapter PCI bus 8, device 0, function 0  Intel(R) PCI Express Root Port #9 - 06B0  PCI\VEN_8086&DEV_06B0 PCIROOT(0)#PCI(1D00)#PCI(0000)
+Intel(R) LPC Controller (Z490) - 0685                          System      PCI bus 0, device 31, function 0 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1F00)          
+High Definition Audio Controller                               System      PCI bus 0, device 31, function 3 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1F03)          
+Intel(R) SMBus - 06A3                                          System      PCI bus 0, device 31, function 4 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1F04)          
+Intel(R) SPI (flash) Controller - 06A4                         System      PCI bus 0, device 31, function 5 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1F05)          
+Intel(R) Ethernet Connection (11) I219-V                       Net         PCI bus 0, device 31, function 6 PCI Express Root Complex                  ACPI\PNP0A08\0        PCIROOT(0)#PCI(1F06)          
+
+
+
+
+=== DEVPKEY_PciDevice_* link speed/width (vendor-neutral, no admin) ===
+
+Device                                                         CurrentLinkSpeed MaxLinkSpeed CurrentLinkWidth MaxLinkWidth ExpressSpecVersion AERCapabilityPresent ResizableBarSupport
+------                                                         ---------------- ------------ ---------------- ------------ ------------------ -------------------- -------------------
+Renesas USB 3.0 eXtensible Host Controller - 1.0 (Microsoft)                                                                                                                          
+NVIDIA GeForce RTX 3080                                                                                                                                                               
+Standard NVM Express Controller                                                                                                                                                       
+Intel(R) PCIe Controller (x8) - 1905                                                                                                                                                  
+Intel(R) Gigabit CT Desktop Adapter                                                                                                                                                   
+Sound Blaster Audio Controller                                                                                                                                                        
+ASMedia USB 3.20 eXtensible Host Controller - 1.10 (Microsoft)                                                                                                                        
+Realtek PCIe 2.5GbE Family Controller                                                                                                                                                 
+Intel(R) PCI Express Root Port #21 - 06AC                                                                                                                                             
+Intel(R) PCI Express Root Port #9 - 06B0                                                                                                                                              
+Intel(R) PCIe Controller (x16) - 1901                                                                                                                                                 
+
+
+
+(LinkSpeed codes: 1=2.5GT/s Gen1, 2=5GT/s Gen2, 3=8GT/s Gen3, 4=16GT/s Gen4)
+
+=== PCI property GUID {3AB22E31-8264-4B4E-9AF5-A8D2D8E33E62} (pid 9=CurLinkSpeed,10=MaxLinkSpeed,11=CurLinkWidth,12=MaxLinkWidth) ===
+
+
+Device                       : Renesas USB 3.0 eXtensible Host Controller - 1.0 (Microsoft)
+DeviceType                   : 5
+CurrentSpeedAndMode          : 0
+BaseClass                    : 12
+SubClass                     : 3
+ProgIf                       : 48
+CurrentPayloadSize           : 0
+MaxPayloadSize               : 0
+MaxReadRequestSize           : 2
+CurrentLinkSpeed             : 2
+CurrentLinkWidth             : 1
+MaxLinkSpeed                 : 2
+MaxLinkWidth                 : 1
+ExpressSpecVersion           : 2
+InterruptSupport             : 7
+InterruptMessageMaximum      : 8
+BarTypes                     : 256
+AERCapabilityPresent         : True
+S0WakeupSupported            : False
+RequiresReservedMemoryRegion : False
+SupportedLinkSubState        : 0
+
+Device                       : NVIDIA GeForce RTX 3080
+DeviceType                   : 5
+CurrentSpeedAndMode          : 0
+BaseClass                    : 3
+SubClass                     : 0
+ProgIf                       : 0
+CurrentPayloadSize           : 1
+MaxPayloadSize               : 1
+MaxReadRequestSize           : 2
+CurrentLinkSpeed             : 3
+CurrentLinkWidth             : 8
+MaxLinkSpeed                 : 4
+MaxLinkWidth                 : 16
+ExpressSpecVersion           : 2
+InterruptSupport             : 3
+InterruptMessageMaximum      : 1
+BarTypes                     : 131329
+AERCapabilityPresent         : True
+S0WakeupSupported            : False
+RequiresReservedMemoryRegion : False
+SupportedLinkSubState        : 0
+OnPostPath                   : True
+D3ColdSupport                : 1036
+
+Device                       : Standard NVM Express Controller
+DeviceType                   : 5
+CurrentSpeedAndMode          : 0
+BaseClass                    : 1
+SubClass                     : 8
+ProgIf                       : 2
+CurrentPayloadSize           : 1
+MaxPayloadSize               : 1
+MaxReadRequestSize           : 2
+CurrentLinkSpeed             : 3
+CurrentLinkWidth             : 4
+MaxLinkSpeed                 : 4
+MaxLinkWidth                 : 4
+ExpressSpecVersion           : 2
+InterruptSupport             : 7
+InterruptMessageMaximum      : 9
+BarTypes                     : 256
+AERCapabilityPresent         : True
+S0WakeupSupported            : False
+RequiresReservedMemoryRegion : False
+SupportedLinkSubState        : 0
+
+Device                       : Intel(R) PCIe Controller (x8) - 1905
+DeviceType                   : 13
+BaseClass                    : 6
+SubClass                     : 4
+ProgIf                       : 0
+RequiresReservedMemoryRegion : False
+SupportedLinkSubState        : 0
+D3ColdSupport                : 1028
+
+Device                       : Intel(R) Gigabit CT Desktop Adapter
+DeviceType                   : 5
+CurrentSpeedAndMode          : 0
+BaseClass                    : 2
+SubClass                     : 0
+ProgIf                       : 0
+CurrentPayloadSize           : 1
+MaxPayloadSize               : 1
+MaxReadRequestSize           : 2
+CurrentLinkSpeed             : 1
+CurrentLinkWidth             : 1
+MaxLinkSpeed                 : 1
+MaxLinkWidth                 : 1
+ExpressSpecVersion           : 2
+InterruptSupport             : 7
+InterruptMessageMaximum      : 5
+BarTypes                     : 769
+AERCapabilityPresent         : True
+S0WakeupSupported            : False
+RequiresReservedMemoryRegion : False
+SupportedLinkSubState        : 0
+
+Device                       : Sound Blaster Audio Controller
+DeviceType                   : 5
+CurrentSpeedAndMode          : 0
+BaseClass                    : 4
+SubClass                     : 3
+ProgIf                       : 0
+CurrentPayloadSize           : 0
+MaxPayloadSize               : 0
+MaxReadRequestSize           : 2
+CurrentLinkSpeed             : 1
+CurrentLinkWidth             : 1
+MaxLinkSpeed                 : 1
+MaxLinkWidth                 : 1
+ExpressSpecVersion           : 2
+InterruptSupport             : 3
+InterruptMessageMaximum      : 1
+BarTypes                     : 512
+AERCapabilityPresent         : True
+S0WakeupSupported            : False
+RequiresReservedMemoryRegion : False
+SupportedLinkSubState        : 0
+
+Device                       : Intel(R) PCI Express Root Port #21 - 06AC
+DeviceType                   : 13
+BaseClass                    : 6
+SubClass                     : 4
+ProgIf                       : 0
+RequiresReservedMemoryRegion : False
+SupportedLinkSubState        : 0
+
+Device                       : Intel(R) PCI Express Root Port #9 - 06B0
+DeviceType                   : 13
+BaseClass                    : 6
+SubClass                     : 4
+ProgIf                       : 0
+RequiresReservedMemoryRegion : False
+SupportedLinkSubState        : 0
+
+Device                       : Intel(R) PCIe Controller (x16) - 1901
+DeviceType                   : 13
+BaseClass                    : 6
+SubClass                     : 4
+ProgIf                       : 0
+RequiresReservedMemoryRegion : False
+SupportedLinkSubState        : 0
+OnPostPath                   : True
+
+
+
+
+
+=== LiveKernelReports / WER ReportQueue readability ===
+C:\Windows\LiveKernelReports : FAILED Access to the path 'C:\Windows\LiveKernelReports' is denied.
+C:\Windows\LiveKernelReports\WATCHDOG : FAILED Access is denied
+C:\ProgramData\Microsoft\Windows\WER\ReportQueue : OK, 2 items
+
+Name                                                                                              Length LastWriteTime        
+----                                                                                              ------ -------------        
+Kernel_117_2ae68141b01fe2e9643262ac5a45f21ee7904e78_00000000_00000000-0000-0000-0000-00000000WER1        12/18/2026 9:46:19 AM
+aab2ee69-90d0-4a2a-a46b-b9005af98861                                                              0      1/29/2026 1:42:28 PM 
+
+
+
+C:\ProgramData\Microsoft\Windows\WER\ReportArchive : OK, 364 items
+
+Name                                                                                                            Length LastWriteTime        
+----                                                                                                            ------ -------------        
+NonCritical_setup.exe_1bb6521e24bb8c1c5e874c234a624426d2fd7_00000000_2e256877-6073-47f2-b3ce-56631b6b92dd              12/15/2026 8:50:36 PM
+AppCrash_nvcontainer.exe_adc7cf6671a615d36754f29ac693147fd9f05e20_0248a3ee_WER-REPORT-ID-3        12/15/2026 4:28:26 PM
+AppCrash_nvcontainer.exe_adc7cf6671a615d36754f29ac693147fd9f05e20_0248a3ee_WER-REPORT-ID-4        12/15/2026 4:27:30 PM
+AppCrash_nvcontainer.exe_adc7cf6671a615d36754f29ac693147fd9f05e20_0248a3ee_WER-REPORT-ID-5        12/15/2026 4:26:36 PM
+AppCrash_nvcontainer.exe_adc7cf6671a615d36754f29ac693147fd9f05e20_0248a3ee_WER-REPORT-ID-6        12/15/2026 4:25:41 PM
+AppCrash_nvcontainer.exe_adc7cf6671a615d36754f29ac693147fd9f05e20_0248a3ee_WER-REPORT-ID-7        12/15/2026 4:24:47 PM
+AppCrash_nvcontainer.exe_adc7cf6671a615d36754f29ac693147fd9f05e20_0248a3ee_d9b56011-23d1-48aa-a4a2-904331a98aa4        12/15/2026 4:23:49 PM
+AppCrash_nvcontainer.exe_adc7cf6671a615d36754f29ac693147fd9f05e20_0248a3ee_706e15a9-254e-45b7-b984-9084d721416a        12/15/2026 4:22:49 PM
+AppCrash_nvcontainer.exe_adc7cf6671a615d36754f29ac693147fd9f05e20_0248a3ee_bcab84f8-e771-4cdd-b972-a7f347ec1ebd        12/15/2026 4:21:28 PM
+AppCrash_nvcontainer.exe_adc7cf6671a615d36754f29ac693147fd9f05e20_0248a3ee_82b5b21c-a77d-4675-b5f4-5a6dc3a09a22        12/15/2026 4:19:43 PM
+
+
+
+
+=== Report.wer from latest nvcontainer AppCrash (selected keys) ===
+EventType=BEX64
+EventTime=134418473027000175
+NsAppName=nvcontainer.exe
+OriginalFilename=NvContainer.exe
+TargetAppId=W:0006b94e9fde0bab1ff61d45debc8647832500000900!0000de6b5eba9be8923e9693c76de211a2a69d288faa!nvcontainer.exe
+TargetAppVer=2025//09//26:11:42:25!1a5aaa!nvcontainer.exe
+IsFatal=1
+Sig[0].Name=Application Name
+Sig[0].Value=nvcontainer.exe
+Sig[1].Name=Application Version
+Sig[1].Value=1.48.3660.2504
+Sig[2].Name=Application Timestamp
+Sig[2].Value=68d67c21
+Sig[3].Name=Fault Module Name
+Sig[3].Value=nvcontainer.exe
+Sig[4].Name=Fault Module Version
+Sig[4].Value=1.48.3660.2504
+Sig[5].Name=Fault Module Timestamp
+Sig[5].Value=68d67c21
+Sig[6].Name=Exception Offset
+Sig[6].Value=00000000000d9d05
+Sig[7].Name=Exception Code
+Sig[7].Value=c0000409
+Sig[8].Name=Exception Data
+Sig[8].Value=0000000000000007
+DynamicSig[1].Name=OS Version
+DynamicSig[1].Value=10.0.26200.2.0.0.256.48
+DynamicSig[2].Name=Locale ID
+DynamicSig[2].Value=1033
+DynamicSig[22].Name=Additional Information 1
+DynamicSig[22].Value=bbee
+DynamicSig[23].Name=Additional Information 2
+DynamicSig[23].Value=bbeee3ceec67c896f5979e06b584f5f2
+DynamicSig[24].Name=Additional Information 3
+DynamicSig[24].Value=253f
+DynamicSig[25].Name=Additional Information 4
+DynamicSig[25].Value=253fb8e6410755111bb2402cd127a8a7
+UI[2]=C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+LoadedModule[0]=C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+LoadedModule[41]=C:\Program Files\NVIDIA Corporation\NvContainer\plugins\User\NvBackend\NvBackend64.dll
+
+nvcontainer AppCrash archive folders: 232; earliest 01/29/2026 13:26:51 latest 12/15/2026 16:28:26
+
+=== nvcontainer AppCrash archive folders by day; and all GPU-related WER archive names ===
+
+Name       Count
+----       -----
+2026-12-15    88
+2026-01-30   141
+2026-01-29     3
+
+
+
+
+Count Name                         Latest                
+----- ----                         ------                
+  232 AppCrash_nvcontainer.exe     12/15/2026 4:28:26 PM 
+   92 NonCritical_Update;MoUpdateO 8/22/2025 5:45:46 PM  
+   16 NonCritical_Update;ScanForUp 7/8/2025 4:45:46 PM   
+    3 Critical_10.0.26100.4060     6/11/2025 6:40:20 PM  
+    3 Critical_10.0.26100.4193     7/8/2025 4:16:08 PM   
+    3 Critical_10.0.26100.4651     8/12/2025 6:04:41 PM  
+    2 NonCritical_80004004         1/29/2026 12:47:13 PM 
+    2 Critical_10.0.26100.7295     12/15/2026 9:50:00 AM 
+    2 AppCrash_Microsoft.Window    1/29/2026 1:28:58 PM  
+    2 Critical_10.0.26100.4933     1/29/2026 12:32:34 PM 
+    1 NonCritical_setup.exe        12/15/2026 8:50:36 PM 
+    1 AppCrash_LibHWInfo.exe       12/15/2026 10:01:58 AM
+    1 AppCrash_RzDiagnostic        1/29/2026 12:19:01 PM 
+    1 AppHang_OneDrive.Sync.Se     1/29/2026 12:37:11 PM 
+    1 AppHang_windows.immersiv     1/29/2026 1:35:29 PM  
+    1 AppCrash_Microsoft.YourPh    6/11/2025 4:06:26 PM  
+
+
+
+
+=== Thermaltake install: bundled nvml.dll / LibHWInfo ===
+
+
+DisplayName     : Thermaltake Tool 1.1.1
+InstallLocation : 
+DisplayIcon     : C:\Program Files\Tt\Tool\LibHWInfo.exe
+
+DisplayName     : TT RGB Plus
+InstallLocation : 
+DisplayIcon     : C:\Program Files\Tt\TT RGB Plus\ThermaltakeUpdate.exe
+
+
+
+
+root: C:\Program Files\Tt\Tool
+
+FullName                                          Ver                                      Length   LastWriteTime        
+--------                                          ---                                      ------   -------------        
+C:\Program Files\Tt\Tool\iconengines                                                                3/31/2021 6:18:40 PM 
+C:\Program Files\Tt\Tool\imageformats                                                               3/31/2021 6:18:40 PM 
+C:\Program Files\Tt\Tool\platforms                                                                  3/31/2021 6:18:41 PM 
+C:\Program Files\Tt\Tool\translations                                                               3/31/2021 6:18:41 PM 
+C:\Program Files\Tt\Tool\D3Dcompiler_47.dll       6.3.9600.16384 (winblue_rtm.130821-1623) 4173928  3/11/2014 5:54:34 AM 
+C:\Program Files\Tt\Tool\HWiNFO64.dll             8, 23, 0, 0                              2334112  3/17/2025 3:13:36 AM 
+C:\Program Files\Tt\Tool\libEGL.dll                                                        15360    12/1/2016 4:31:08 AM 
+C:\Program Files\Tt\Tool\libGLESV2.dll                                                     2546176  12/1/2016 4:31:04 AM 
+C:\Program Files\Tt\Tool\LibHWInfo.exe                                                     139512   3/20/2025 1:31:26 AM 
+C:\Program Files\Tt\Tool\opengl32sw.dll                                                    17593856 9/25/2014 6:28:36 AM 
+C:\Program Files\Tt\Tool\Qt5Core.dll              5.7.1.0                                  5645312  8/31/2020 12:29:12 AM
+C:\Program Files\Tt\Tool\Qt5Gui.dll               5.7.1.0                                  5937152  12/1/2016 4:38:16 AM 
+C:\Program Files\Tt\Tool\Qt5Network.dll           5.7.1.0                                  1060864  12/1/2016 4:34:48 AM 
+C:\Program Files\Tt\Tool\Qt5Svg.dll               5.7.1.0                                  317440   12/1/2016 7:17:24 AM 
+C:\Program Files\Tt\Tool\Qt5Widgets.dll           5.7.1.0                                  5518848  12/1/2016 4:43:28 AM 
+C:\Program Files\Tt\Tool\quazip.dll                                                        164352   11/18/2020 3:06:18 AM
+C:\Program Files\Tt\Tool\ThermaltakeUpdate.exe                                             255320   11/18/2020 3:18:30 AM
+C:\Program Files\Tt\Tool\uninst.exe                                                        146513   12/15/2026 9:32:33 AM
+C:\Program Files\Tt\Tool\iconengines\qsvgicon.dll 5.7.1.0                                  38400    12/1/2016 7:17:36 AM 
+C:\Program Files\Tt\Tool\imageformats\qdds.dll    5.7.1.0                                  52224    12/1/2016 7:06:56 AM 
+C:\Program Files\Tt\Tool\imageformats\qgif.dll    5.7.1.0                                  32256    12/1/2016 4:45:52 AM 
+C:\Program Files\Tt\Tool\imageformats\qicns.dll   5.7.1.0                                  39936    12/1/2016 7:06:52 AM 
+C:\Program Files\Tt\Tool\imageformats\qico.dll    5.7.1.0                                  34304    12/1/2016 4:46:02 AM 
+C:\Program Files\Tt\Tool\imageformats\qjpeg.dll   5.7.1.0                                  240128   12/1/2016 4:46:18 AM 
+C:\Program Files\Tt\Tool\imageformats\qsvg.dll    5.7.1.0                                  26112    12/1/2016 7:17:32 AM 
+C:\Program Files\Tt\Tool\imageformats\qtga.dll    5.7.1.0                                  25600    12/1/2016 7:07:08 AM 
+C:\Program Files\Tt\Tool\imageformats\qtiff.dll   5.7.1.0                                  357376   12/1/2016 7:07:40 AM 
+C:\Program Files\Tt\Tool\imageformats\qwbmp.dll   5.7.1.0                                  24064    12/1/2016 7:07:40 AM 
+C:\Program Files\Tt\Tool\imageformats\qwebp.dll   5.7.1.0                                  435712   12/1/2016 7:08:18 AM 
+C:\Program Files\Tt\Tool\platforms\qwindows.dll   5.7.1.0                                  1309184  12/1/2016 4:46:46 AM 
+C:\Program Files\Tt\Tool\platforms\qwindowsd.dll  5.7.1.0                                  2931712  12/1/2016 4:46:48 AM 
+C:\Program Files\Tt\Tool\platforms\qwindowsd.pdb                                           10760192 12/1/2016 4:46:48 AM 
+C:\Program Files\Tt\Tool\translations\qt_ca.qm                                             174265   8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_cs.qm                                             158455   8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_de.qm                                             172682   8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_en.qm                                             23       8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_fi.qm                                             160668   8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_fr.qm                                             166157   8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_he.qm                                             139222   8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_hu.qm                                             90989    8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_it.qm                                             161129   8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_ja.qm                                             129904   8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_ko.qm                                             124101   8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_lv.qm                                             153598   8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_pl.qm                                             144483   8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_ru.qm                                             157842   8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_sk.qm                                             125753   8/31/2020 12:29:14 AM
+C:\Program Files\Tt\Tool\translations\qt_uk.qm                                             158231   8/31/2020 12:29:14 AM
+
+
+
+root: C:\Program Files\Tt\TT RGB Plus
+
+FullName                                                         Ver                                      Length   LastWriteTime        
+--------                                                         ---                                      ------   -------------        
+C:\Program Files\Tt\TT RGB Plus\bearer                                                                             3/31/2021 6:18:33 PM 
+C:\Program Files\Tt\TT RGB Plus\iconengines                                                                        3/31/2021 6:18:33 PM 
+C:\Program Files\Tt\TT RGB Plus\Image                                                                              3/31/2021 6:18:34 PM 
+C:\Program Files\Tt\TT RGB Plus\imageformats                                                                       3/31/2021 6:18:34 PM 
+C:\Program Files\Tt\TT RGB Plus\Language                                                                           3/31/2021 6:18:34 PM 
+C:\Program Files\Tt\TT RGB Plus\platforms                                                                          3/31/2021 6:18:35 PM 
+C:\Program Files\Tt\TT RGB Plus\sqldrivers                                                                         3/31/2021 6:18:38 PM 
+C:\Program Files\Tt\TT RGB Plus\translations                                                                       3/31/2021 6:18:38 PM 
+C:\Program Files\Tt\TT RGB Plus\Asr_TForce_lighting.dll          0.0.1.0                                  462848   10/28/2018 3:17:32 PM
+C:\Program Files\Tt\TT RGB Plus\D3Dcompiler_47.dll               6.3.9600.16384 (winblue_rtm.130821-1623) 4173928  3/11/2014 5:54:32 AM 
+C:\Program Files\Tt\TT RGB Plus\hidapi.dll                                                                18944    5/30/2019 9:08:18 PM 
+C:\Program Files\Tt\TT RGB Plus\HWiNFO64.dll                     7, 5, 0, 0                               1896960  6/16/2021 4:10:48 AM 
+C:\Program Files\Tt\TT RGB Plus\IfDasherExt.dll                  1.3.0.1                                  2688000  9/29/2020 10:35:56 PM
+C:\Program Files\Tt\TT RGB Plus\IfIris.dll                       1.2.0.1                                  2718072  4/15/2019 3:37:26 PM 
+C:\Program Files\Tt\TT RGB Plus\IfL20ext.dll                     1.3.0.1                                  2692984  9/30/2020 2:20:30 AM 
+C:\Program Files\Tt\TT RGB Plus\IfNemesis.dll                    1.2.0.1                                  2720632  4/15/2019 3:37:28 PM 
+C:\Program Files\Tt\TT RGB Plus\LEVEL20_x64.dll                  1.0.2.7                                  3163136  2/8/2021 4:10:40 AM  
+C:\Program Files\Tt\TT RGB Plus\libeay32.dll                     1.0.2q                                   2281984  11/22/2018 9:53:44 AM
+C:\Program Files\Tt\TT RGB Plus\libEGL.dll                                                                15360    12/1/2016 4:31:06 AM 
+C:\Program Files\Tt\TT RGB Plus\libGLESV2.dll                                                             2546176  12/1/2016 4:31:04 AM 
+C:\Program Files\Tt\TT RGB Plus\MysticLight_SDK_x64.dll          1.0.0.5                                  372368   4/22/2020 2:42:26 AM 
+C:\Program Files\Tt\TT RGB Plus\opengl32sw.dll                                                            17593856 9/25/2014 6:28:34 AM 
+C:\Program Files\Tt\TT RGB Plus\Porsche_Wired_x64.dll            1.0.3.3                                  3163648  2/8/2021 4:06:06 AM  
+C:\Program Files\Tt\TT RGB Plus\qmqtt.dll                        1.0.0.0                                  87552    3/7/2019 8:55:06 PM  
+C:\Program Files\Tt\TT RGB Plus\Qt5Core.dll                      5.7.1.0                                  5645312  4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\Qt5Gui.dll                       5.7.1.0                                  5937152  12/1/2016 4:38:16 AM 
+C:\Program Files\Tt\TT RGB Plus\Qt5Network.dll                   5.7.1.0                                  1060864  12/1/2016 4:34:48 AM 
+C:\Program Files\Tt\TT RGB Plus\Qt5Sql.dll                       5.7.1.0                                  203264   12/1/2016 4:32:52 AM 
+C:\Program Files\Tt\TT RGB Plus\Qt5Svg.dll                       5.7.1.0                                  317440   12/1/2016 7:17:24 AM 
+C:\Program Files\Tt\TT RGB Plus\Qt5Widgets.dll                   5.7.1.0                                  5518848  12/1/2016 4:43:28 AM 
+C:\Program Files\Tt\TT RGB Plus\RvcLib64.dll                     1.96.0.98                                5392384  8/19/2021 3:45:38 AM 
+C:\Program Files\Tt\TT RGB Plus\ssleay32.dll                     1.0.2q                                   386560   11/22/2018 9:53:44 AM
+C:\Program Files\Tt\TT RGB Plus\Start_TTRGBPlus.bat                                                       33       6/26/2019 10:03:22 PM
+C:\Program Files\Tt\TT RGB Plus\Start_TTRGBPlus_Debug.bat                                                 34       9/3/2020 2:03:44 AM  
+C:\Program Files\Tt\TT RGB Plus\Thermaltake Tool.exe                                                      24999008 6/17/2021 3:30:34 AM 
+C:\Program Files\Tt\TT RGB Plus\ThermaltakeUpdate.exe                                                     177496   4/29/2019 10:04:44 PM
+C:\Program Files\Tt\TT RGB Plus\TT RGB Plus.exe                  1.4.4.1                                  10659840 9/24/2021 4:32:50 AM 
+C:\Program Files\Tt\TT RGB Plus\uninst.exe                       1.4.4                                    90168    10/1/2021 9:51:01 PM 
+C:\Program Files\Tt\TT RGB Plus\vc_redist_x64.exe                14.0.24215.1                             15301888 5/17/2017 4:40:36 AM 
+C:\Program Files\Tt\TT RGB Plus\bearer\qgenericbearer.dll        5.7.1.0                                  48640    12/1/2016 4:46:22 AM 
+C:\Program Files\Tt\TT RGB Plus\bearer\qnativewifibearer.dll     5.7.1.0                                  51200    12/1/2016 4:46:24 AM 
+C:\Program Files\Tt\TT RGB Plus\iconengines\qsvgicon.dll         5.7.1.0                                  38400    12/1/2016 7:17:34 AM 
+C:\Program Files\Tt\TT RGB Plus\Image\btn.png                                                             1355     4/19/2017 8:19:50 PM 
+C:\Program Files\Tt\TT RGB Plus\Image\logo.ico                                                            67646    4/23/2018 5:00:28 AM 
+C:\Program Files\Tt\TT RGB Plus\Image\noteBg.png                                                          1690     4/19/2017 8:19:50 PM 
+C:\Program Files\Tt\TT RGB Plus\imageformats\qdds.dll            5.7.1.0                                  52224    12/1/2016 7:06:56 AM 
+C:\Program Files\Tt\TT RGB Plus\imageformats\qgif.dll            5.7.1.0                                  32256    12/1/2016 4:45:52 AM 
+C:\Program Files\Tt\TT RGB Plus\imageformats\qicns.dll           5.7.1.0                                  39936    12/1/2016 7:06:52 AM 
+C:\Program Files\Tt\TT RGB Plus\imageformats\qico.dll            5.7.1.0                                  34304    12/1/2016 4:46:02 AM 
+C:\Program Files\Tt\TT RGB Plus\imageformats\qjpeg.dll           5.7.1.0                                  240128   12/1/2016 4:46:18 AM 
+C:\Program Files\Tt\TT RGB Plus\imageformats\qsvg.dll            5.7.1.0                                  26112    12/1/2016 7:17:32 AM 
+C:\Program Files\Tt\TT RGB Plus\imageformats\qtga.dll            5.7.1.0                                  25600    12/1/2016 7:07:08 AM 
+C:\Program Files\Tt\TT RGB Plus\imageformats\qtiff.dll           5.7.1.0                                  357376   12/1/2016 7:07:40 AM 
+C:\Program Files\Tt\TT RGB Plus\imageformats\qwbmp.dll           5.7.1.0                                  24064    12/1/2016 7:07:40 AM 
+C:\Program Files\Tt\TT RGB Plus\imageformats\qwebp.dll           5.7.1.0                                  435712   12/1/2016 7:08:18 AM 
+C:\Program Files\Tt\TT RGB Plus\Language\cn.qm                                                            3790     5/4/2017 3:04:30 AM  
+C:\Program Files\Tt\TT RGB Plus\Language\de.qm                                                            5226     5/4/2017 3:04:30 AM  
+C:\Program Files\Tt\TT RGB Plus\Language\en.qm                                                            4948     5/4/2017 3:04:30 AM  
+C:\Program Files\Tt\TT RGB Plus\Language\fr.qm                                                            5208     5/4/2017 3:04:30 AM  
+C:\Program Files\Tt\TT RGB Plus\Language\jp.qm                                                            4808     5/4/2017 3:04:32 AM  
+C:\Program Files\Tt\TT RGB Plus\Language\tc.qm                                                            3796     5/4/2017 3:04:32 AM  
+C:\Program Files\Tt\TT RGB Plus\Language\th.qm                                                            5222     5/4/2017 3:04:32 AM  
+C:\Program Files\Tt\TT RGB Plus\Language\thermaltakeupdate_cn.qm                                          929      4/23/2018 4:48:54 AM 
+C:\Program Files\Tt\TT RGB Plus\Language\thermaltakeupdate_en.qm                                          1652     4/23/2018 4:48:54 AM 
+C:\Program Files\Tt\TT RGB Plus\Language\thermaltakeupdate_zh.qm                                          931      4/23/2018 4:48:56 AM 
+C:\Program Files\Tt\TT RGB Plus\platforms\qwindows.dll           5.7.1.0                                  1309184  12/1/2016 4:46:46 AM 
+C:\Program Files\Tt\TT RGB Plus\sqldrivers\qsqlite.dll           5.7.1.0                                  903680   12/1/2016 4:46:08 AM 
+C:\Program Files\Tt\TT RGB Plus\sqldrivers\qsqlmysql.dll         5.7.1.0                                  64000    12/1/2016 4:45:40 AM 
+C:\Program Files\Tt\TT RGB Plus\sqldrivers\qsqlodbc.dll          5.7.1.0                                  88064    12/1/2016 4:45:46 AM 
+C:\Program Files\Tt\TT RGB Plus\sqldrivers\qsqlpsql.dll          5.7.1.0                                  66048    12/1/2016 4:45:34 AM 
+C:\Program Files\Tt\TT RGB Plus\sqldrivers\sqlitecipher.dll      5.7.1.0                                  1313792  9/6/2019 12:18:08 AM 
+C:\Program Files\Tt\TT RGB Plus\sqldrivers\sqlitecipherd.dll     5.7.1.0                                  2126336  9/6/2019 12:18:04 AM 
+C:\Program Files\Tt\TT RGB Plus\translations\qt_ca.qm                                                     174265   4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_cs.qm                                                     158455   4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_de.qm                                                     172682   4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_en.qm                                                     23       4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_fi.qm                                                     160668   4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_fr.qm                                                     166157   4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_he.qm                                                     139222   4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_hu.qm                                                     90989    4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_it.qm                                                     161129   4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_ja.qm                                                     129904   4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_ko.qm                                                     124101   4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_lv.qm                                                     153598   4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_pl.qm                                                     144483   4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_ru.qm                                                     157842   4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_sk.qm                                                     125753   4/30/2019 12:55:24 AM
+C:\Program Files\Tt\TT RGB Plus\translations\qt_uk.qm                                                     158231   4/30/2019 12:55:24 AM
+
+
+
+System32 nvml.dll version: 8.17.16.2147
+
+=== nvlddmkm 153 messages (2025-09-28) ===
+9/28/2025 4:55:12 AM | 153 | Error |  || props: \Device\Video3 ; Resetting TDR occurred on GPUID:100 ; 0 ; 0 ; 0 ; 0 ; 2 ; 0 ; 48 ; 0 ; 0 ; 0 ; 0 ; 0 ; 153 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+9/28/2025 4:55:21 AM | 153 | Error |  || props: \Device\Video3 ; Restarting TDR occurred on GPUID:100 ; 0 ; 0 ; 0 ; 0 ; 2 ; 0 ; 48 ; 0 ; 0 ; 0 ; 0 ; 0 ; 153 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+9/28/2025 4:55:21 AM | 153 | Error |  || props: \Device\Video3 ; Reset TDR occurred on GPUID:100 ; 0 ; 0 ; 0 ; 0 ; 2 ; 0 ; 48 ; 0 ; 0 ; 0 ; 0 ; 0 ; 153 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+9/28/2025 4:56:55 AM | 153 | Error |  || props: \Device\Video3 ; Resetting TDR occurred on GPUID:100 ; 0 ; 0 ; 0 ; 0 ; 2 ; 0 ; 48 ; 0 ; 0 ; 0 ; 0 ; 0 ; 153 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+9/28/2025 4:57:06 AM | 153 | Error |  || props: \Device\Video3 ; Reset TDR occurred on GPUID:100 ; 0 ; 0 ; 0 ; 0 ; 2 ; 0 ; 48 ; 0 ; 0 ; 0 ; 0 ; 0 ; 153 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+9/28/2025 4:57:06 AM | 153 | Error |  || props: \Device\Video3 ; Restarting TDR occurred on GPUID:100 ; 0 ; 0 ; 0 ; 0 ; 2 ; 0 ; 48 ; 0 ; 0 ; 0 ; 0 ; 0 ; 153 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+
+
+=== Application log NVIDIA-related providers (90 d) ===
+
+Name                                           Logs                                                                                                                                                                
+----                                           ----                                                                                                                                                                
+Group Policy Environment                       Application                                                                                                                                                         
+Microsoft-System-Diagnostics-DiagnosticInvoker                                                                                                                                                                     
+Microsoft-Windows-AgenticPlatform-IsoEnvBroker Microsoft-Windows-AI-Platform/Operational                                                                                                                           
+Microsoft-Windows-NvmeDisk                     Microsoft-Windows-Storage-NvmeDisk/Diagnose,Microsoft-Windows-Storage-NvmeDisk/Analytic,Microsoft-Windows-Storage-NvmeDisk/Operational                              
+Microsoft-Windows-PersistentMemory-Nvdimm      System,Microsoft-Windows-PersistentMemory-Nvdimm/Analytic,Microsoft-Windows-PersistentMemory-Nvdimm/Diagnostic,Microsoft-Windows-PersistentMemory-Nvdimm/Operational
+nvdimm                                         System                                                                                                                                                              
+NVIDIA OpenGL Driver                           Application                                                                                                                                                         
+nvlddmkm                                       System                                                                                                                                                              
+nvmedisk                                       System                                                                                                                                                              
+nvstor                                         System                                                                                                                                                              
+stornvme                                       System                                                                                                                                                              
+
+
+
+
+=== NVIDIA OpenGL Driver (Application, 90 d) and Dxgkrnl channels ===
+NVIDIA OpenGL Driver: No events were found that match the specified selection criteria.
+
+LogName                                               IsEnabled RecordCount
+-------                                               --------- -----------
+Microsoft-Windows-DisplayColorCalibration/Operational     False            
+Microsoft-Windows-Rdp-Graphics-RdpLite/Operational         True 0          
+Microsoft-Windows-Rdp-Graphics-RdpLite/Admin               True 0          
+Microsoft-Windows-Rdp-Graphics-RdpAvenc/Operational        True 0          
+Microsoft-Windows-Rdp-Graphics-RdpAvenc/Admin              True 0          
+
+
+
+Microsoft-Windows-Dxgkrnl-Admin : Attempted to perform an unauthorized operation.
+Microsoft-Windows-Dxgkrnl-Operational : Attempted to perform an unauthorized operation.
+
+=== END OF GPU/DISPLAY SURVEY 2026-12-18T10:10:43.4769460-06:00 ===

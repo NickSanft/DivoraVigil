@@ -1,0 +1,10 @@
+﻿{
+    "Name":  "Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz",
+    "NumberOfCores":  10,
+    "NumberOfLogicalProcessors":  20,
+    "MaxClockSpeed":  3701,
+    "CurrentClockSpeed":  3701,
+    "L2CacheSize":  2560,
+    "L3CacheSize":  20480,
+    "ProcessorId":  "BFEBFBFF000A0655"
+}

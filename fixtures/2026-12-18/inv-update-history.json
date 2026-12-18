@@ -1,0 +1,1752 @@
+﻿[
+    {
+        "Date":  "\/Date(1797631069000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.58.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797630665000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.57.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797630086000)\/",
+        "Title":  "9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797415415000)\/",
+        "Title":  "Update for Windows Security platform - KB5007651 (Version 10.0.29700.1004) - Current Channel (Staged)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797415408000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.20.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797408488000)\/",
+        "Title":  "9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797408170000)\/",
+        "Title":  "9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797407728000)\/",
+        "Title":  "9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797407234000)\/",
+        "Title":  "9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797390174000)\/",
+        "Title":  "Windows 11, version 26H2",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797388633000)\/",
+        "Title":  "Windows 11, version 26H2",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797388542000)\/",
+        "Title":  "Windows 11, version 26H2",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797385724000)\/",
+        "Title":  "Microsoft Corporation AudioProcessingObject Driver Update (1.0.4.55794)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797383860000)\/",
+        "Title":  "NVIDIA Display Driver Update (32.0.16.1088)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797383663000)\/",
+        "Title":  "Intel Corporation Bluetooth Driver Update (24.40.11.1)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797383657000)\/",
+        "Title":  "Logitech USB Driver Update (1.1.84.7627)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797383628000)\/",
+        "Title":  "2026-12 .NET Framework Security Update (KB5137282)",
+        "ResultCode":  2,
+        "HResult":  2359302,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797383610000)\/",
+        "Title":  "2026-12 Security Update (KB5143579) (26200.10251)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797382059000)\/",
+        "Title":  "9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797381957000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.11.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797372041000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.10.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  2359302,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797372035000)\/",
+        "Title":  "Windows Malicious Software Removal Tool x64 - v5.148 (KB890830)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797371431000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.10.0) - Current Channel (Broad)",
+        "ResultCode":  4,
+        "HResult":  -2145124330,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797370797000)\/",
+        "Title":  "2026-12 Security Update (KB5143579) (26200.10251)",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797370571000)\/",
+        "Title":  "2026-12 Security Update (KB5143579) (26200.10251)",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1797370562000)\/",
+        "Title":  "Update for Windows Security platform - KB5007651 (Version 10.0.29628.1000)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1769822063000)\/",
+        "Title":  "Windows 11, version 25H2",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1769819428000)\/",
+        "Title":  "Update for Microsoft Defender Antivirus antimalware platform - KB4052623 (Version 4.18.26010.4) - Current Channel (Staged)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1769819410000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.443.928.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1769733692000)\/",
+        "Title":  "2026-01 Security Update (KB5074109) (26100.7623)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1769733085000)\/",
+        "Title":  "2025-10 Cumulative Update for .NET Framework 3.5 and 4.8.1 for Windows 11, version 24H2 for x64 (KB5066131)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1769732906000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.443.907.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1769732704000)\/",
+        "Title":  "Windows Malicious Software Removal Tool x64 - v5.138 (KB890830)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1769732677000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.443.907.0) - Current Channel (Broad)",
+        "ResultCode":  4,
+        "HResult":  -2145124330,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1769732425000)\/",
+        "Title":  "Update for Windows Security platform - KB5007651 (Version 10.0.29429.1000)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1759071486000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.437.199.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755920717000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.341.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755912404000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.333.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755874792000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.326.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755830742000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.313.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755826035000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.310.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755784788000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.300.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755740741000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.287.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755739602000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.286.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755696813000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.278.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755652519000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.265.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755566796000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.250.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755562522000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.249.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755518421000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.241.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755471714000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.235.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755428387000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.230.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755383896000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.225.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755338380000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.216.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755307591000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.207.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755291578000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.202.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755244797000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.193.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755233875000)\/",
+        "Title":  "Windows Malicious Software Removal Tool x64 - v5.135 (KB890830)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755233733000)\/",
+        "Title":  "2025-08 Cumulative Update for Windows 11 Version 24H2 for x64-based Systems (KB5063878) (26100.4946)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755221191000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.183.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755197976000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.176.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755151177000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.165.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755134797000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.157.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755104374000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.148.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755048395000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.141.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1755010773000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.122.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754966844000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.113.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754961988000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.109.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754920771000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.97.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754874927000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.91.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754830769000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.85.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754784927000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.79.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754740767000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.71.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754702786000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.63.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754695842000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.61.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754652179000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.50.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754616384000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.41.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754607838000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.38.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754607719000)\/",
+        "Title":  "9NHT9RB2F4HD-Microsoft.Copilot",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754564360000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.28.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754529983000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.18.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754517591000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.14.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754470760000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.308.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754443576000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.301.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754423960000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.295.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754377158000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.282.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754357189000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.276.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754330359000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.269.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754285594000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.261.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754240366000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.257.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754196407000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.249.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754184372000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.247.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754152752000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.241.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754107152000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.237.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754097979000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.233.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754060351000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.221.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754016364000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.211.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1754011568000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.196.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753970353000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.192.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753924555000)\/",
+        "Title":  "Update for Microsoft Defender Antivirus antimalware platform - KB4052623 (Version 4.18.25070.5) - Current Channel (Staged)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753924526000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.181.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753880351000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.167.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753844838000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.159.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753833546000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.155.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753787579000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.130.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753758438000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.125.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753743545000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.122.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753697442000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.111.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753672036000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.106.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753653544000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.102.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753610282000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.95.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753585646000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.92.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753563548000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.88.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753516745000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.74.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753499233000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.71.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753469947000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.61.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753423136000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.50.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753412833000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.38.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753376346000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.33.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753326428000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.24.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753287535000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.433.7.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753240031000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.831.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753196331000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.817.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753152059000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.805.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753106330000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.783.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753067226000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.771.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753060519000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.769.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1753016343000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.758.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752980828000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.751.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752970525000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.748.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752926327000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.738.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752894423000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.727.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752879525000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.724.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752836230000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.709.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752808021000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.698.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752792573000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.692.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752747496000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.682.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752721621000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.673.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752721006000)\/",
+        "Title":  "Update for Microsoft Defender Antivirus antimalware platform - KB4052623 (Version 4.18.25060.7) - Current Channel (Staged)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752703657000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.666.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752660176000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.653.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752634577000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.649.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752616728000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.641.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752571945000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.630.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752548172000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.624.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752526717000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.619.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752479917000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.607.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752461780000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.601.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752433115000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.594.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752386311000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.582.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752375378000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.581.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752339514000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.575.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752288969000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.561.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752250071000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.544.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752206321000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.537.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752202567000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.536.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752163111000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.520.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752116164000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.507.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752073109000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.495.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029075000)\/",
+        "Title":  "9NBLGGH3FRZM-Microsoft.VCLibs.140.00",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029075000)\/",
+        "Title":  "9WZDNCRD29V9-MICROSOFT.MICROSOFTOFFICEHUB",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029075000)\/",
+        "Title":  "9NBLGGH4RV3K-Microsoft.VCLibs.140.00.UWPDesktop",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029074000)\/",
+        "Title":  "9NBLGGH4RV3K-Microsoft.VCLibs.140.00.UWPDesktop",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029073000)\/",
+        "Title":  "9WZDNCRD29V9-MICROSOFT.MICROSOFTOFFICEHUB",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029073000)\/",
+        "Title":  "9NBLGGH3FRZM-Microsoft.VCLibs.140.00",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029068000)\/",
+        "Title":  "9NHT9RB2F4HD-Microsoft.Copilot",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029068000)\/",
+        "Title":  "9NBLGGH3FRZM-Microsoft.VCLibs.140.00",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029068000)\/",
+        "Title":  "9NBLGGH4RV3K-Microsoft.VCLibs.140.00.UWPDesktop",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029068000)\/",
+        "Title":  "9WZDNCRFJBD8-Microsoft.XboxApp",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029066000)\/",
+        "Title":  "9NBLGGH4NNS1-Microsoft.DesktopAppInstaller",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029066000)\/",
+        "Title":  "9NHT9RB2F4HD-Microsoft.Copilot",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029066000)\/",
+        "Title":  "9NBLGGH4RV3K-Microsoft.VCLibs.140.00.UWPDesktop",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029066000)\/",
+        "Title":  "9WZDNCRFJBD8-Microsoft.XboxApp",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029066000)\/",
+        "Title":  "9NBLGGH3FRZM-Microsoft.VCLibs.140.00",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752029065000)\/",
+        "Title":  "9NBLGGH4NNS1-Microsoft.DesktopAppInstaller",
+        "ResultCode":  4,
+        "HResult":  -2145124300,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752027723000)\/",
+        "Title":  "2025-07 Cumulative Update for Windows 11 Version 24H2 for x64-based Systems (KB5062553)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752027364000)\/",
+        "Title":  "2025-07 Cumulative Update for .NET Framework 3.5 and 4.8.1 for Windows 11, version 24H2 for x64 (KB5056579)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1752026856000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.484.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751992931000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.471.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751983106000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.467.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751936322000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.457.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751906540000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.448.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751889504000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.445.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751842851000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.435.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751820122000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.433.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751799503000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.428.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751755435000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.422.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751733724000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.419.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751709229000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.417.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751662426000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.404.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751647325000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.398.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751615641000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.389.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751568856000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.376.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751560921000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.369.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751522063000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.361.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751474558000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.348.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751431625000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.339.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751387757000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.325.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751342050000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.317.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751301717000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.306.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751295222000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.303.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751248420000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.296.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751215309000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.292.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751205097000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.291.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751158437000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.284.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751128908000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.282.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751111623000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.279.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751065229000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.266.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751042508000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.255.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1751021617000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.253.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750974809000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.235.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750956106000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.234.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750928010000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.230.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750884746000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.216.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750869725000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.211.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750838010000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.199.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750791236000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.192.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750783303000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.188.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750744408000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.181.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750696924000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.165.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750653116000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.159.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750607601000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.158.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750562819000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.155.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750517609000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.150.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750473898000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.139.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750437709000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.131.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750427597000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.129.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750380797000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.119.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750351293000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.112.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750287614000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.97.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750264891000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.89.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750243543000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.87.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750199672000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.76.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750178492000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.70.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750153543000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.67.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750107748000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.54.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750092090000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.53.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750063539000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.49.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750016738000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.42.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1750005689000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.41.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1749971302000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.36.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1749926732000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.29.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1749919284000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.28.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1749879939000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.20.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1749832900000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.431.4.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1749780049000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.429.521.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1749746284000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.429.510.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1749718411000)\/",
+        "Title":  "2025-06 Cumulative Update for Windows 11 Version 24H2 for x64-based Systems (KB5063060)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1749702898000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.429.494.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  2359302,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1749701252000)\/",
+        "Title":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.429.494.0) - Current Channel (Broad)",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    },
+    {
+        "Date":  "\/Date(1749693855000)\/",
+        "Title":  "Windows 11, version 24H2",
+        "ResultCode":  2,
+        "HResult":  0,
+        "Operation":  1
+    }
+]

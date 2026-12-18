@@ -1,0 +1,140 @@
+﻿follow-up 4 started 2026-12-18T10:08:48.2783755-06:00
+
+==================== Services hosted in svchost PID 3096 (parent of updater.exe) ====================
+
+Name     DisplayName    State  
+----     -----------    -----  
+Schedule Task Scheduler Running
+
+
+
+
+==================== QueryFullProcessImageName(PID 18092) with PROCESS_QUERY_LIMITED_INFORMATION (read-only) ====================
+OpenProcess failed, Win32 error 5
+
+
+==================== Scheduled tasks matching Google|Dropbox|Updater (names/paths visible to this user) ====================
+
+TaskPath                    TaskName                                                State Exec                                                                                              
+--------                    --------                                                ----- ----                                                                                              
+\                           <email-redacted> Ready C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\UpdaterStartupUtility.exe -mode=scheduled
+\Microsoft\Windows\DirectX\ DirectXDatabaseUpdater                                  Ready %windir%\system32\directxdatabaseupdater.exe                                                      
+
+
+
+Total scheduled tasks visible: 209
+
+
+==================== Updater install folders present (file listing only) ====================
+C:\Program Files (x86)\Google\GoogleUpdater :
+
+
+Name                  LastWriteTime         
+----                  -------------         
+160.0.8193.0          12/15/2026 10:38:44 AM
+crx_cache             12/18/2026 9:41:00 AM 
+prefs.json            12/18/2026 9:46:30 AM 
+updater.log           12/18/2026 9:46:33 AM 
+updater.log.old       12/15/2026 12:47:07 PM
+updater_history.jsonl 12/18/2026 9:46:33 AM 
+
+
+
+C:\Program Files\Dropbox\DropboxUpdater :
+
+
+Name           LastWriteTime         
+----           -------------         
+136.0.7068.317 12/15/2026 10:37:56 AM
+crx_cache      12/15/2026 9:38:05 AM 
+prefs.json     12/15/2026 10:37:59 PM
+updater.log    12/15/2026 10:38:06 PM
+
+
+
+C:\Program Files (x86)\Microsoft\EdgeUpdater : not present
+
+
+follow-up 4 done 2026-12-18T10:08:55.9352376-06:00
+
+==================== GoogleUpdater updater.log tail (read-only) ====================
+[17876:10816:1218/094623.209:INFO:chrome\updater\update_service_impl_impl.cc:916] ForceInstall task complete: kSuccess
+[4192:27952:1218/094623.637:VERBOSE2:chrome\updater\ipc\update_service_proxy_win.cc:260] Run
+[4192:7148:1218/094623.638:VERBOSE1:chrome\updater\ipc\update_service_proxy_win.cc:1091] ~UpdateServiceProxyWinImpl
+[4192:19336:1218/094623.638:VERBOSE2:chrome\updater\ipc\proxy_impl_base_win.h:58] ~ProxyImplBase
+[16876:20104:1218/094623.640:VERBOSE2:chrome\updater\ipc\update_service_internal_proxy_win.cc:67] Run result 0.
+[4192:12972:1218/094623.640:VERBOSE2:chrome\updater\app\server\win\com_classes.cc:922] UpdaterInternalImpl::Run. IUpdaterInternalCallback::Run returned 0
+[16876:20908:1218/094623.640:VERBOSE1:chrome\updater\app\app.cc:52] Shutdown: 0
+[16876:20908:1218/094623.640:VERBOSE1:chrome\updater\ipc\update_service_internal_proxy_win.cc:150] ~UpdateServiceInternalProxyWinImpl
+[16876:21712:1218/094623.640:VERBOSE2:chrome\updater\ipc\proxy_impl_base_win.h:58] ~ProxyImplBase
+[16876:20908:1218/094623.642:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[16876:20908:1218/094623.642:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--wake) returned 0.
+[352:11428:1218/094623.649:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[352:11428:1218/094623.649:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+[4192:7148:1218/094630.125:VERBOSE2:chrome\updater\app\app_server.cc:187] TaskCompleted. Count: 1
+[4192:7148:1218/094630.125:VERBOSE2:chrome\updater\app\app_server_win.cc:369] Completed task, Microsoft::WRL::Module count: 1
+[17876:10816:1218/094630.436:VERBOSE2:chrome\updater\app\app_server.cc:187] TaskCompleted. Count: 1
+[17876:10816:1218/094630.436:VERBOSE2:chrome\updater\app\app_server_win.cc:369] Completed task, Microsoft::WRL::Module count: 1
+[17876:10816:1218/094633.638:VERBOSE2:chrome\updater\app\app_server.cc:187] TaskCompleted. Count: 0
+[17876:10816:1218/094633.638:VERBOSE2:chrome\updater\app\app_server_win.cc:263] Stop: COM server is shutting down.
+[17876:10816:1218/094633.638:VERBOSE2:chrome\updater\app\app_server_win.cc:369] Completed task, Microsoft::WRL::Module count: 0
+[17876:10816:1218/094633.638:VERBOSE1:chrome\updater\app\app.cc:52] Shutdown: 0
+[17876:10816:1218/094633.638:VERBOSE2:chrome\enterprise_companion\telemetry_logger\telemetry_logger.h:116] Flush
+[17876:21396:1218/094633.638:VERBOSE2:chrome\enterprise_companion\telemetry_logger\telemetry_logger.h:180] Transmit skipped in cool down period.
+[17876:5204:1218/094633.639:VERBOSE1:chrome\updater\prefs.cc:266] Prefs committed.
+[17876:10816:1218/094633.639:VERBOSE1:chrome\updater\prefs.cc:179] ~UpdaterPrefsImpl: C:\Program Files (x86)\Google\GoogleUpdater
+[17876:5204:1218/094633.639:VERBOSE1:chrome\enterprise_companion\telemetry_logger\telemetry_logger.h:142] ~TelemetryLogger
+[17876:3556:1218/094633.641:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[17876:3556:1218/094633.641:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--windows-service) returned 0.
+[26604:22928:1218/094633.648:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[26604:22928:1218/094633.648:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+[4192:7148:1218/094633.654:VERBOSE2:chrome\updater\app\app_server.cc:187] TaskCompleted. Count: 0
+[4192:7148:1218/094633.654:VERBOSE2:chrome\updater\app\app_server_win.cc:263] Stop: COM server is shutting down.
+[4192:7148:1218/094633.654:VERBOSE2:chrome\updater\app\app_server_win.cc:369] Completed task, Microsoft::WRL::Module count: 0
+[4192:7148:1218/094633.654:VERBOSE1:chrome\updater\app\app.cc:52] Shutdown: 0
+[4192:19336:1218/094633.654:VERBOSE1:chrome\updater\prefs.cc:266] Prefs committed.
+[4192:7148:1218/094633.654:VERBOSE1:chrome\updater\prefs.cc:179] ~UpdaterPrefsImpl: C:\Program Files (x86)\Google\GoogleUpdater\160.0.8193.0
+[4192:10060:1218/094633.656:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[4192:10060:1218/094633.656:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--windows-service) returned 0.
+[28080:2924:1218/094633.663:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[28080:2924:1218/094633.663:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+line count total: 3168
+
+==================== GoogleUpdater updater_history.jsonl tail ====================
+{"bound":"END","deviceUptime":"244851206942","eventId":"0","eventType":"UPDATER_PROCESS","exitCode":0,"pid":16876,"processToken":"PROCESS-TOKEN-1"}
+{"bound":"END","deviceUptime":"244851214546","eventId":"0","eventType":"UPDATER_PROCESS","exitCode":0,"pid":352,"processToken":"PROCESS-TOKEN-2"}
+{"bound":"END","deviceUptime":"244861205818","eventId":"0","eventType":"UPDATER_PROCESS","exitCode":0,"pid":17876,"processToken":"PROCESS-TOKEN-3"}
+{"bound":"END","deviceUptime":"244861213251","eventId":"0","eventType":"UPDATER_PROCESS","exitCode":0,"pid":26604,"processToken":"PROCESS-TOKEN-4"}
+{"bound":"END","deviceUptime":"244861221089","eventId":"0","eventType":"UPDATER_PROCESS","exitCode":0,"pid":4192,"processToken":"PROCESS-TOKEN-5"}
+{"bound":"END","deviceUptime":"244861228369","eventId":"0","eventType":"UPDATER_PROCESS","exitCode":0,"pid":28080,"processToken":"PROCESS-TOKEN-6"}
+
+==================== Search updater logs for PID 18092 ====================
+C:\Program Files (x86)\Google\GoogleUpdater\updater.log : matches=0
+C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl : matches=0
+C:\Program Files\Dropbox\DropboxUpdater\updater.log : matches=0
+
+==================== Files named updater.exe under Program Files / ProgramData (depth 5) ====================
+
+FullName                                                              Length LastWriteTime         Company       Product              Ver           
+--------                                                              ------ -------------         -------       -------              ---           
+C:\Program Files\Dropbox\DropboxUpdater\136.0.7068.317\updater.exe   7328184 10/26/2026 9:01:04 AM Dropbox, Inc. Dropbox Updater      136.0.7068.317
+C:\Program Files (x86)\Google\GoogleUpdater\160.0.8193.0\updater.exe 7782040 11/30/2026 1:47:45 AM Google LLC    Google Updater (x86) 160.0.8193.0  
+
+
+
+
+==================== Process perf counter for updater: Creating Process ID / ID Process / Elapsed Time / Private Bytes ====================
+
+Path                                                    CookedValue
+----                                                    -----------
+\\THISPC\process(updater)\id process                         18092
+\\THISPC\process(updater)\creating process id                 3096
+\\THISPC\process(updater)\elapsed time                1769.6498913
+\\THISPC\process(updater)\% user time             99.0423692360931
+\\THISPC\process(updater)\private bytes                    2129920
+\\THISPC\process(updater)\io other operations/sec                0
+\\THISPC\process(updater)\io read operations/sec                 0
+
+
+
+

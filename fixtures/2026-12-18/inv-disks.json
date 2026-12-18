@@ -1,0 +1,20 @@
+﻿[
+    {
+        "FriendlyName":  "Seagate FireCuda 520 SSD ZP2000GM30002",
+        "MediaType":  "SSD",
+        "BusType":  "NVMe",
+        "HealthStatus":  "Healthy",
+        "OperationalStatus":  "OK",
+        "FirmwareVersion":  "STNSC014",
+        "Size":  2000398934016
+    },
+    {
+        "FriendlyName":  "ST2000DM008-2FR102",
+        "MediaType":  "HDD",
+        "BusType":  "SATA",
+        "HealthStatus":  "Healthy",
+        "OperationalStatus":  "OK",
+        "FirmwareVersion":  "0001",
+        "Size":  2000398934016
+    }
+]

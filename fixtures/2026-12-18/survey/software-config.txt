@@ -1,0 +1,1819 @@
+﻿Software-config survey run at 2026-12-18T10:00:54.0664916-06:00 as USER (elevated: False)
+
+==================== STARTUP: Win32_StartupCommand ====================
+
+Name                                                     Location                                                                                       User                Command                                                                                                             
+----                                                     --------                                                                                       ----                -------                                                                                                             
+Synapse3                                                 HKU\S-1-5-18\SOFTWARE\Microsoft\Windows\CurrentVersion\Run                                     NT AUTHORITY\SYSTEM C:\Program Files (x86)\Razer\Synapse3\WPFUI\Framework\Razer Synapse 3 Host\Razer Synapse 3.exe /StartMinimized      
+Jagex Launcher                                           Startup                                                                                        THISPC\USER       Jagex Launcher.lnk                                                                                                  
+OneDrive                                                 HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       "C:\Users\USER\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background                                          
+Steam                                                    HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       "C:\Program Files (x86)\Steam\steam.exe" -silent                                                                    
+Discord                                                  HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       "C:\Users\USER\AppData\Local\Discord\Update.exe" --processStart Discord.exe                                        
+EpicGamesLauncher                                        HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       "C:\Program Files (x86)\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe" -silent -launchcontext=boot
+GLOW2                                                    HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       C:\Program Files (x86)\InWin\GLOW2\GLOW2.exe /1                                                                     
+f.lux                                                    HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       "C:\Users\USER\AppData\Local\FluxSoftware\Flux\flux.exe" /noshow                                                   
+Synapse3                                                 HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       C:\Program Files (x86)\Razer\Synapse3\WPFUI\Framework\Razer Synapse 3 Host\Razer Synapse 3.exe /StartMinimized      
+JetBrains Toolbox                                        HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       "C:\Users\USER\AppData\Local\JetBrains\Toolbox\bin\jetbrains-toolbox.exe" --minimize                               
+GoogleChromeAutoLaunch_CHROME-AUTOLAUNCH-HASH  HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       "C:\Program Files\Google\Chrome\Application\chrome.exe" --no-startup-window /prefetch:5                             
+MicrosoftEdgeAutoLaunch_EDGE-AUTOLAUNCH-HASH HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start              
+Synapse3                                                 HKU\.DEFAULT\SOFTWARE\Microsoft\Windows\CurrentVersion\Run                                     .DEFAULT            C:\Program Files (x86)\Razer\Synapse3\WPFUI\Framework\Razer Synapse 3 Host\Razer Synapse 3.exe /StartMinimized      
+SecurityHealth                                           HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run                                             Public              %windir%\system32\SecurityHealthSystray.exe                                                                         
+RTHDVCPL                                                 HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run                                             Public              "C:\Program Files\Realtek\Audio\HDA\RtkNGUI64.exe" -s                                                               
+Focusrite Notifier                                       HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run                                             Public              "C:\Program Files\Focusriteusb\Focusrite Notifier.exe"                                                              
+
+
+
+
+==================== STARTUP: Run / RunOnce registry keys ====================
+--- HKCU:\Software\Microsoft\Windows\CurrentVersion\Run
+
+  OneDrive = "C:\Users\USER\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background
+
+  Steam = "C:\Program Files (x86)\Steam\steam.exe" -silent
+
+  Discord = "C:\Users\USER\AppData\Local\Discord\Update.exe" --processStart Discord.exe
+
+  EpicGamesLauncher = "C:\Program Files (x86)\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe" -silent -launchcontext=boot
+
+  GLOW2 = C:\Program Files (x86)\InWin\GLOW2\GLOW2.exe /1
+
+  f.lux = "C:\Users\USER\AppData\Local\FluxSoftware\Flux\flux.exe" /noshow
+
+  Synapse3 = C:\Program Files (x86)\Razer\Synapse3\WPFUI\Framework\Razer Synapse 3 Host\Razer Synapse 3.exe /StartMinimized
+
+  JetBrains Toolbox = "C:\Users\USER\AppData\Local\JetBrains\Toolbox\bin\jetbrains-toolbox.exe" --minimize
+
+  GoogleChromeAutoLaunch_CHROME-AUTOLAUNCH-HASH = "C:\Program Files\Google\Chrome\Application\chrome.exe" --no-startup-window /prefetch:5
+
+  MicrosoftEdgeAutoLaunch_EDGE-AUTOLAUNCH-HASH = "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start
+
+--- HKCU:\Software\Microsoft\Windows\CurrentVersion\RunOnce
+
+--- HKLM:\Software\Microsoft\Windows\CurrentVersion\Run
+
+  SecurityHealth = C:\WINDOWS\system32\SecurityHealthSystray.exe
+
+  RTHDVCPL = "C:\Program Files\Realtek\Audio\HDA\RtkNGUI64.exe" -s
+
+  Focusrite Notifier = "C:\Program Files\Focusriteusb\Focusrite Notifier.exe"
+
+--- HKLM:\Software\Microsoft\Windows\CurrentVersion\RunOnce
+
+--- HKLM:\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Run
+
+  Creative.SBCommand = "C:\Program Files (x86)\Creative\Sound Blaster Command\Creative.SBCommand.exe" /background
+
+  Discord = C:\ProgramData\SquirrelMachineInstalls\Discord.exe --checkInstall
+
+  Dropbox = "C:\Program Files (x86)\Dropbox\Client\Dropbox.exe" /systemstartup
+
+--- HKLM:\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\RunOnce
+
+
+==================== STARTUP: StartupApproved (enabled/disabled state; first byte 02/06=enabled, 03/07=disabled) ====================
+--- HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run
+
+  [ENABLED] GoogleChromeAutoLaunch_CHROME-AUTOLAUNCH-HASH 
+
+  [DISABLED] OneDrive 2021-03-31
+
+  [ENABLED] Steam 
+
+  [DISABLED] Discord 2026-01-29
+
+  [DISABLED] EpicGamesLauncher 2022-02-11
+
+  [ENABLED] f.lux 
+
+  [DISABLED] GLOW2 2026-01-29
+
+  [ENABLED] Synapse3 
+
+  [ENABLED] MicrosoftEdgeAutoLaunch_EDGE-AUTOLAUNCH-HASH 
+
+  [DISABLED] Docker Desktop 
+
+  [ENABLED] JetBrains Toolbox 
+
+--- HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run32
+
+  (not present or failed: Cannot find path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run32' because it does not exist.)
+
+--- HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\StartupFolder
+
+  [DISABLED] Jagex Launcher.lnk 2026-12-15
+
+--- HKLM:\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run
+
+  [ENABLED] SecurityHealth 
+
+  [ENABLED] RTHDVCPL 
+
+  [DISABLED] Focusrite Notifier 2026-01-29
+
+  [ENABLED] AdobePSE20AutoAnalyzer 
+
+--- HKLM:\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run32
+
+  [ENABLED] TeamsMachineUninstallerLocalAppData 
+
+  [ENABLED] TeamsMachineUninstallerProgramData 
+
+  [ENABLED] Creative.SBCommand 
+
+  [ENABLED] Discord 
+
+  [DISABLED] Dropbox 2026-01-29
+
+--- HKLM:\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\StartupFolder
+
+
+==================== STARTUP: shell:startup folders ====================
+--- C:\Users\USER\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+
+
+Name               LastWriteTime          Length
+----               -------------          ------
+desktop.ini        1/29/2026 12:17:08 PM     174
+Jagex Launcher.lnk 12/15/2026 12:43:29 PM   7086
+
+
+
+--- C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup
+
+
+Name        LastWriteTime       Length
+----        -------------       ------
+desktop.ini 4/1/2024 2:24:04 AM    174
+
+
+
+
+==================== SERVICES: running, non-Windows path ====================
+Total services: 307; Running: 136; Auto start: 93
+
+Running non-C:\Windows services: 17
+
+
+Name                       DisplayName                                             StartMode ProcessId PathName                                                                                                                                                                                                                                                                               
+----                       -----------                                             --------- --------- --------                                                                                                                                                                                                                                                                               
+ClickToRunSvc              Microsoft Office Click-to-Run Service                   Auto           5624 "C:\Program Files\Common Files\Microsoft Shared\ClickToRun\OfficeClickToRun.exe" /service                                                                                                                                                                                              
+CoworkVMService            Claude                                                  Auto          23272 "C:\Program Files\WindowsApps\Claude_19.28495.1.0_x64__pzs8sxrjxfjjc\app\resources\cowork-svc.exe"                                                                                                                                                                                     
+CTAudSvcService            Creative Audio Service                                  Auto           3568 C:\Program Files (x86)\Creative\Shared Files\CTAudSvc.exe                                                                                                                                                                                                                              
+Focusrite Control Server   Focusrite Control Server                                Auto           4784 "C:\Program Files\Focusrite\Focusrite Control\Server\ControlServer.exe" service                                                                                                                                                                                                        
+GamingServices             Gaming Services                                         Auto           3752 "C:\Program Files\WindowsApps\Microsoft.GamingServices_33.108.12001.0_x64__8wekyb3d8bbwe\GamingServices.exe"                                                                                                                                                                           
+GamingServicesNet          Gaming Services                                         Auto           8844 "C:\Program Files\WindowsApps\Microsoft.GamingServices_33.108.12001.0_x64__8wekyb3d8bbwe\GamingServicesNet.exe"                                                                                                                                                                        
+MDCoreSvc                  Microsoft Defender Core Service                         Auto           5044 "C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26110.10-0\MpDefenderCoreService.exe"                                                                                                                                                                                         
+NvContainerLocalSystem     NVIDIA LocalSystem Container                            Auto           4776 "C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe" -s NvContainerLocalSystem -a -f "C:\ProgramData\NVIDIA Corporation\NVIDIA app\NvContainer\NvContainerLocalSystem.log" -l 3 -d "C:\Program Files\NVIDIA Corporation\NvContainer\plugins\LocalSystem" -r -p 30000  -ert
+Razer Chroma SDK Server    Razer Chroma SDK Server                                 Auto           4804 "C:\Program Files (x86)\Razer Chroma SDK\bin\RzSDKServer.exe"                                                                                                                                                                                                                          
+Razer Chroma SDK Service   Razer Chroma SDK Service                                Auto           4916 "C:\Program Files (x86)\Razer Chroma SDK\bin\RzSDKService.exe"                                                                                                                                                                                                                         
+Razer Chroma Stream Server Razer Chroma Stream Server                              Auto           1564 "C:\Program Files (x86)\Razer Chroma SDK\bin\RzChromaStreamServer.exe"                                                                                                                                                                                                                 
+Razer Game Manager Service Razer Game Manager                                      Auto           4908 "C:\Program Files (x86)\Razer\Razer Services\GMS\GameManagerService.exe"                                                                                                                                                                                                               
+Razer Synapse Service      Razer Synapse Service                                   Auto           9900 "C:\Program Files (x86)\Razer\Synapse3\Service\Razer Synapse Service.exe"                                                                                                                                                                                                              
+RzActionSvc                Razer Central Service                                   Auto           4792 "C:\Program Files (x86)\Razer\Razer Services\Razer Central\RazerCentralService.exe"                                                                                                                                                                                                    
+WdNisSvc                   Microsoft Defender Antivirus Network Inspection Service Manual         6636 "C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26110.10-0\NisSrv.exe"                                                                                                                                                                                                        
+WinDefend                  Microsoft Defender Antivirus Service                    Auto           4972 "C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26110.10-0\MsMpEng.exe"                                                                                                                                                                                                       
+WSLService                 WSL Service                                             Auto           4956 "C:\Program Files\WSL\wslservice.exe"                                                                                                                                                                                                                                                  
+
+
+
+
+==================== SERVICES: auto-start non-Windows services that are NOT running (stopped/failed) ====================
+
+Name                                        DisplayName                                                                    State   ExitCode PathName                                                                                                                   
+----                                        -----------                                                                    -----   -------- --------                                                                                                                   
+DropboxUpdaterInternalService136.0.7068.317 Dropbox Updater Internal Service (DropboxUpdaterInternalService136.0.7068.317) Stopped        0 "C:\Program Files\Dropbox\DropboxUpdater\136.0.7068.317\updater.exe" --system --windows-service --service=update-internal  
+DropboxUpdaterService136.0.7068.317         Dropbox Updater Service (DropboxUpdaterService136.0.7068.317)                  Stopped        0 "C:\Program Files\Dropbox\DropboxUpdater\136.0.7068.317\updater.exe" --system --windows-service --service=update           
+edgeupdate                                  Microsoft Edge Update Service (edgeupdate)                                     Stopped        0 "C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe" /svc                                                 
+GoogleUpdaterInternalService160.0.8193.0    Google Updater Internal Service (GoogleUpdaterInternalService160.0.8193.0)     Stopped        0 "C:\Program Files (x86)\Google\GoogleUpdater\160.0.8193.0\updater.exe" --system --windows-service --service=update-internal
+GoogleUpdaterService160.0.8193.0            Google Updater Service (GoogleUpdaterService160.0.8193.0)                      Stopped        0 "C:\Program Files (x86)\Google\GoogleUpdater\160.0.8193.0\updater.exe" --system --windows-service --service=update         
+
+
+
+
+==================== SERVICES: auto-start services (any path) stopped with nonzero exit code ====================
+
+Name       DisplayName             State   ExitCode DelayedAutoStart
+----       -----------             -----   -------- ----------------
+MapsBroker Downloaded Maps Manager Stopped       50             True
+
+
+
+
+==================== SCHEDULED TASKS: non-Microsoft, enabled ====================
+Total tasks: 209; non-\Microsoft\: 13
+
+
+Path                                                       Name                                                                                                        State Triggers   LastRun                LastResult Action                                                                                               
+----                                                       ----                                                                                                        ----- --------   -------                ---------- ------                                                                                               
+\                                                          owner@example.com                                                     Ready Daily      12/18/2026 9:46:19 AM  0x80070002 C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\UpdaterStartupUtility.exe -mode=scheduled   
+\                                                          NVIDIA App SelfUpdate_{B2FE1952-0186-46C3-BAEC-A80AA35AC5B8}                                                Ready Event      11/30/1999 12:00:00 AM 0x41303    "C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA App.exe"                                  
+\                                                          OneDrive Reporting Task-S-1-5-21-0-0-0-1002                                        Ready Time       12/18/2026 9:46:19 AM  0x0        %localappdata%\Microsoft\OneDrive\OneDriveStandaloneUpdater.exe /reporting                           
+\                                                          OneDrive Standalone Update Task-S-1-5-21-0-0-0-1002                                Ready Time       12/18/2026 9:46:19 AM  0x8004EE04 %localappdata%\Microsoft\OneDrive\OneDriveStandaloneUpdater.exe                                      
+\                                                          OneDrive Startup Task-S-1-5-21-0-0-0-1002                                          Ready Logon      12/18/2026 9:50:24 AM  0x0        C:\Users\USER\AppData\Local\Microsoft\OneDrive\26.218.1108.0006\OneDriveLauncher.exe /startInstances
+\                                                          TT RGB Plus                                                                                                 Ready Logon      12/18/2026 9:40:23 AM  0x80070002 C:\Program Files\Tt\TT RGB Plus\Start_TTRGBPlus.bat                                                  
+\SoftLanding\S-1-5-21-0-0-0-1002\ ActionCenterDeferralTask-{e1e966b6-f2fe-4783-9767-4985de102b9e}                                             Ready Time       11/30/1999 12:00:00 AM 0x41303                                                                                                         
+\SoftLanding\S-1-5-21-0-0-0-1002\ ActionCenterRefreshForExpirationTask-{f8d6f8a7-5da2-4fd1-aca8-fa8ab3868049}                                 Ready Time       11/30/1999 12:00:00 AM 0x41303                                                                                                         
+\SoftLanding\S-1-5-21-0-0-0-1002\ SoftLandingCreativeManagementTask                                                                           Ready ,Time,Time 12/18/2026 9:46:21 AM  0x0                                                                                                             
+\SoftLanding\S-1-5-21-0-0-0-1002\ SoftLandingRefreshForExpirationTask-{17975689-f1f4-4a82-9dcc-1b1f54d60b08}                                  Ready Time       11/30/1999 12:00:00 AM 0x41303                                                                                                         
+\SoftLanding\S-1-5-21-0-0-0-1002\ SoftLandingTriggerTask-WW_128000000006420229_EN-US-systemStateChange-{94871c17-aae8-46be-85ac-a14748843bd8} Ready            11/30/1999 12:00:00 AM 0x41303                                                                                                         
+
+
+
+
+==================== INSTALLED PROGRAMS (uninstall keys HKLM, WOW6432Node, HKCU) ====================
+Installed program entries (visible, deduped): 87
+
+
+Hive     Name                                                               Version            Publisher                         InstallDate              SizeMB
+----     ----                                                               -------            ---------                         -----------              ------
+HKLM     7-Zip 19.00 (x64)                                                  19.00              Igor Pavlov                                                     5
+HKLM-WOW ASIO4ALL                                                           2.14               Michael Tippach                                                  
+HKLM-WOW Audacity 3.0.0                                                     3.0.0              Audacity Team                     20210331                     65
+HKLM     Audacity 3.4.2 (64-bit)                                            3.4.2              Audacity Team                     20231123                     77
+HKLM-WOW Copilot                                                            159.0.4402.55      Microsoft Corporation             20261215                   1617
+HKLM     CPUID HWMonitor 1.45                                               1.45               CPUID, Inc.                       20211230                      3
+HKLM-WOW Creative ALchemy                                                   1.45               Creative Technology Limited                                      
+HKCU     Discord                                                            0.0.309            Discord Inc.                      20215531                     65
+HKLM-WOW Dolby Digital Live Pack version 4.02.00                            4.02.00            Creative Technology Ltd.          20230709                      3
+HKLM-WOW Dropbox                                                            282.4.9012         Dropbox, Inc.                                                    
+HKLM-WOW DTS Connect Pack version 2.02.00                                   2.02.00            Creative Technology Ltd.          20230709                      3
+HKLM-WOW Epic Games Launcher                                                1.2.11.0           Epic Games, Inc.                  20210331                    107
+HKLM     Equalizer APO                                                      1.3                                                                                 
+HKCU     f.lux                                                              4.150              f.lux Software LLC                                              5
+HKLM     Focusrite Control 3.6.0.1822                                       3.6.0.1822         Focusrite Audio Engineering Ltd.  20210331                     33
+HKLM     Focusrite Thunderbolt 4.25.0.335                                   4.25.0.335         Focusrite Audio Engineering Ltd.  20210331                      6
+HKLM     Focusrite Usb 4.65.5.658                                           4.65.5.658         Focusrite Audio Engineering, Ltd. 20210331                      9
+HKLM     Git                                                                2.42.0.2           The Git Development Community     20230916                    321
+HKCU     GitHub Desktop                                                     4.0.1              GitHub, Inc.                      20261218                    276
+HKLM     Go Programming Language amd64 go1.21.1                             1.21.1             https://go.dev                    20230910                    236
+HKLM-WOW Google Chrome                                                      159.0.8154.108     Google LLC                        20261218                    526
+HKLM-WOW Host OpenAL                                                        2.03               Creative Technology Limited                                      
+HKLM-WOW Intel(R) Chipset Device Software                                   10.1.18383.8213    Intel(R) Corporation                                            3
+HKLM-WOW InWin - GLOW2 - GLOW2 LED Fan Front Panel                          2.0.0              InWin                                                          10
+HKLM-WOW Jagex Launcher                                                     0.26.0.0           Jagex Ltd                                                        
+HKLM     Java(TM) SE Development Kit 11.0.11 (64-bit)                       11.0.11.0          Oracle Corporation                20210706                    281
+HKCU     JetBrains Toolbox                                                  3.10.1.90348       JetBrains                                                     249
+HKLM     Microsoft 365 - en-us                                              16.0.20625.20232   Microsoft Corporation                                            
+HKLM     Microsoft 365 Apps for enterprise - en-us                          16.0.20625.20232   Microsoft Corporation                                            
+HKLM-WOW Microsoft Edge                                                     159.0.4402.55      Microsoft Corporation             20261215                   1602
+HKLM     Microsoft GameInput                                                10.1.26100.6879    Microsoft Corporation             20260129                      1
+HKCU     Microsoft OneDrive                                                 26.218.1108.0006   Microsoft Corporation                                         601
+HKLM     Microsoft Update Health Tools                                      5.72.0.0           Microsoft Corporation             20231202                      1
+HKLM     Microsoft Visio - en-us                                            16.0.20625.20232   Microsoft Corporation                                            
+HKLM     Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161     9.0.30729.6161     Microsoft Corporation             20220116                     13
+HKLM-WOW Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.17       9.0.30729          Microsoft Corporation             20231214                     10
+HKLM-WOW Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.6161     9.0.30729.6161     Microsoft Corporation             20220116                     10
+HKLM     Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219        10.0.40219         Microsoft Corporation             20210524                     12
+HKLM-WOW Microsoft Visual C++ 2010  x86 Redistributable - 10.0.40219        10.0.40219         Microsoft Corporation             20210524                     11
+HKLM-WOW Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.61030       11.0.61030.0       Microsoft Corporation                                          21
+HKLM-WOW Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030       11.0.61030.0       Microsoft Corporation                                          17
+HKLM-WOW Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.30501       12.0.30501.0       Microsoft Corporation                                          21
+HKLM-WOW Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.40664       12.0.40664.0       Microsoft Corporation                                          21
+HKLM-WOW Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.30501       12.0.30501.0       Microsoft Corporation                                          17
+HKLM-WOW Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.40664       12.0.40664.0       Microsoft Corporation                                          17
+HKLM-WOW Microsoft Visual C++ 2015-2019 Redistributable (x64) - 14.22.27821 14.22.27821.0      Microsoft Corporation                                          23
+HKLM-WOW Microsoft Visual C++ 2015-2019 Redistributable (x86) - 14.22.27821 14.22.27821.0      Microsoft Corporation                                          20
+HKLM-WOW Microsoft Visual C++ v14 Redistributable (x64) - 14.50.35719       14.50.35719.0      Microsoft Corporation                                          21
+HKLM-WOW Microsoft Visual C++ v14 Redistributable (x86) - 14.50.35719       14.50.35719.0      Microsoft Corporation                                          18
+HKLM     Microsoft Visual Studio Code                                       1.85.1             Microsoft Corporation             20231218                    353
+HKLM     Microsoft Windows Application Compatibility Fix Database                                                                                               
+HKLM-WOW Microsoft Windows Desktop Runtime - 3.1.8 (x64)                    3.1.8.29220        Microsoft Corporation                                         202
+HKLM-WOW Microsoft Windows Desktop Runtime - 6.0.11 (x64)                   6.0.11.31823       Microsoft Corporation                                         210
+HKLM-WOW Microsoft Windows Desktop Runtime - 8.0.19 (x64)                   8.0.19.35118       Microsoft Corporation                                         217
+HKLM-WOW Microsoft XNA Framework Redistributable 4.0 Refresh                4.0.30901.0        Microsoft Corporation             20220928                      9
+HKLM-WOW Minecraft Launcher                                                 1.0.0.0            Mojang                            20210706                      3
+HKCU     MSYS2                                                              20231026           The MSYS2 Developers              Mon Dec 18 11:33:25 2023    270
+HKLM     Node.js                                                            18.17.1            Node.js Foundation                20230910                     85
+HKLM-WOW Notepad++ (32-bit x86)                                             7.9.5              Notepad++ Team                                                  9
+HKLM     NVIDIA App 11.0.6.383                                              11.0.6.383         NVIDIA Corporation                20260129                       
+HKLM     NVIDIA FrameView SDK 1.5.11821.36727370                            1.5.11821.36727370 NVIDIA Corporation                20260129                       
+HKLM     NVIDIA Graphics Driver 621.47                                      621.47             NVIDIA Corporation                20261215                       
+HKLM     NVIDIA HD Audio Driver 1.4.6.6                                     1.4.6.6            NVIDIA Corporation                20261215                       
+HKLM     NVIDIA PhysX System Software 9.26.0904                             9.26.0904          NVIDIA Corporation                20261215                       
+HKLM-WOW OpenAL                                                                                                                                                 
+HKLM-WOW OpenAL 1.1 Core PC SDK (ver 3.05)                                  3.05               Creative Labs                     20230922                     28
+HKLM     Peace                                                              1.6.2.6            P.E. Verbeek                                                   20
+HKLM     PuTTY release 0.74 (64-bit)                                        0.74.0.0           Simon Tatham                      20210331                      4
+HKCU     PyCharm                                                            2026.3.1           JetBrains s.r.o.                  20261215                   4014
+HKCU     Python 3.10.2 (64-bit)                                             3.10.2150.0        Python Software Foundation                                    102
+HKCU     Python 3.11.5 (64-bit)                                             3.11.5150.0        Python Software Foundation                                    145
+HKLM-WOW Python Launcher                                                    3.11.5150.0        Python Software Foundation        20230910                      1
+HKLM-WOW Razer Synapse                                                      3.10.0730.071519   Razer Inc.                                                       
+HKLM-WOW Realtek High Definition Audio Driver                               6.0.8988.1         Realtek Semiconductor Corp.                                      
+HKCU     RuneLite                                                           2.6.7              RuneLite                          20230812                    154
+HKLM-WOW Sound Blaster AE-Series Driver                                     1.0.01.06          Creative Technology Ltd.          20201015                     12
+HKLM-WOW Sound Blaster Command version 3.5.09.00                            3.5.09.00          Creative Technology Ltd.          20230709                     89
+HKLM-WOW Steam                                                              2.10.91.91         Valve Corporation                                                
+HKLM-WOW Thermaltake Tool 1.1.1                                             1.1.1              Thermaltake, Inc.                                                
+HKLM     THX Spatial Audio USB 1532-055C                                    3.0.36.0           THX                               20240712                     98
+HKLM     TT RGB Plus                                                        1.4.4              Thermaltake, Inc.                                                
+HKLM     Unity Hub 2.4.5                                                    2.4.5              Unity Technologies Inc.                                       201
+HKLM     VLC media player                                                   3.0.20             VideoLAN                                                         
+HKLM     Windows PC Health Check                                            3.3.2110.22002     Microsoft Corporation             20211216                     11
+HKLM-WOW Windows SDK AddOn                                                  10.1.0.0           Microsoft Corporation             20230910                      0
+HKLM     Windows Subsystem for Linux Update                                 5.10.16            Microsoft Corporation             20230715                     67
+HKLM-WOW WinSCP 5.17.10                                                     5.17.10            Martin Prikryl                    20210331                     97
+
+
+
+
+==================== INSTALLED PROGRAMS: heavy/background/known-problem pattern matches ====================
+
+Name                                    Version          Publisher                   InstallDate
+----                                    -------          ---------                   -----------
+CPUID HWMonitor 1.45                    1.45             CPUID, Inc.                 20211230   
+Discord                                 0.0.309          Discord Inc.                20215531   
+Dolby Digital Live Pack version 4.02.00 4.02.00          Creative Technology Ltd.    20230709   
+Dropbox                                 282.4.9012       Dropbox, Inc.                          
+DTS Connect Pack version 2.02.00        2.02.00          Creative Technology Ltd.    20230709   
+Epic Games Launcher                     1.2.11.0         Epic Games, Inc.            20210331   
+JetBrains Toolbox                       3.10.1.90348     JetBrains                              
+Microsoft OneDrive                      26.218.1108.0006 Microsoft Corporation                  
+NVIDIA App 11.0.6.383                   11.0.6.383       NVIDIA Corporation          20260129   
+Razer Synapse                           3.10.0730.071519 Razer Inc.                             
+Realtek High Definition Audio Driver    6.0.8988.1       Realtek Semiconductor Corp.            
+Steam                                   2.10.91.91       Valve Corporation                      
+TT RGB Plus                             1.4.4            Thermaltake, Inc.                      
+
+
+
+
+==================== APPX: count of installed packages for current user (non-framework) ====================
+Appx packages (current user): 167; non-Microsoft publisher: 4
+
+
+Name                          Version     
+----                          -------     
+Claude                        19.28495.1.0
+Clipchamp.Clipchamp           4.5.10020.0 
+DropboxInc.Dropbox            282.4.9012.0
+NVIDIACorp.NVIDIAControlPanel 8.1.969.0   
+
+
+
+
+==================== SECURITY: Get-MpComputerStatus ====================
+
+
+AMRunningMode                 : Normal
+AMServiceEnabled              : True
+AntivirusEnabled              : True
+RealTimeProtectionEnabled     : True
+BehaviorMonitorEnabled        : True
+IoavProtectionEnabled         : True
+OnAccessProtectionEnabled     : True
+IsTamperProtected             : True
+AntivirusSignatureLastUpdated : 12/18/2026 12:57:20 AM
+AntivirusSignatureAge         : 0
+AntivirusSignatureVersion     : 1.467.58.0
+AMProductVersion              : 4.18.26110.10
+AMEngineVersion               : 1.1.26110.10
+QuickScanEndTime              : 12/15/2026 10:22:07 AM
+QuickScanAge                  : 2
+FullScanEndTime               : 12/15/2026 9:57:17 PM
+FullScanAge                   : 2
+NISEnabled                    : True
+ComputerState                 : 0
+
+
+
+
+
+==================== SECURITY: Get-MpPreference (selected, exclusions count) ====================
+ExclusionPath count: 1; ExclusionProcess count: 1; ExclusionExtension count: 1; ScanScheduleDay: 0; ScanScheduleTime: 02:00:00; ScanAvgCPULoadFactor: 50; DisableRealtimeMonitoring: False; EnableControlledFolderAccess: 0
+
+ExclusionPath values: N/A: Must be an administrator to view exclusions
+
+
+==================== SECURITY: Get-MpThreatDetection (recent) ====================
+
+
+
+==================== SECURITY: SecurityCenter2 AntiVirusProduct / FirewallProduct / AntiSpywareProduct ====================
+--- AntiVirusProduct
+
+
+Name             productState Exe                Timestamp                    
+----             ------------ ---                ---------                    
+Windows Defender 0x061100     windowsdefender:// Tue, 15 Dec 2026 19:48:04 GMT
+
+
+
+--- AntiSpywareProduct
+
+
+--- FirewallProduct
+
+
+
+==================== SECURITY: VBS / HVCI (Win32_DeviceGuard) ====================
+
+
+VirtualizationBasedSecurityStatus            : 2
+SecurityServicesRunning                      : 0
+SecurityServicesConfigured                   : 0
+AvailableSecurityProperties                  : 1,5,7,8
+RequiredSecurityProperties                   : 0
+CodeIntegrityPolicyEnforcementStatus         : 2
+UsermodeCodeIntegrityPolicyEnforcementStatus : 0
+VirtualMachineIsolation                      : False
+SmmIsolationLevel                            : 0
+
+
+
+
+
+==================== SECURITY: HVCI registry (read-only) ====================
+--- HKLM:\SYSTEM\CurrentControlSet\Control\DeviceGuard
+
+  RequireMicrosoftSignedBootChain = 1
+
+--- HKLM:\SYSTEM\CurrentControlSet\Control\DeviceGuard\Scenarios\HypervisorEnforcedCodeIntegrity
+
+  failed: Cannot find path 'HKLM:\SYSTEM\CurrentControlSet\Control\DeviceGuard\Scenarios\HypervisorEnforcedCodeIntegrity' because it does not exist.
+
+--- HKLM:\SYSTEM\CurrentControlSet\Control\Lsa
+
+  LsaCfgFlagsDefault = 0
+
+  LsaPid = 1588
+
+  RunAsPPL = 2
+
+  RunAsPPLBoot = 2
+
+
+==================== HYPERVISOR: Win32_ComputerSystem HypervisorPresent, bcdedit unavailable without admin ====================
+
+
+HypervisorPresent   : True
+Manufacturer        : Micro-Star International Co., Ltd.
+Model               : MS-7C71
+TotalPhysicalMemory : 34274828288
+
+
+
+
+
+
+Name                                    : Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz
+VirtualizationFirmwareEnabled           : False
+VMMonitorModeExtensions                 : False
+SecondLevelAddressTranslationExtensions : False
+
+
+
+
+
+==================== WINDOWS UPDATE: Get-HotFix (sorted, latest 20) ====================
+Hotfix count: 4
+
+
+HotFixID  Description     InstalledOn            InstalledBy        
+--------  -----------     -----------            -----------        
+KB5143579 Security Update 12/15/2026 12:00:00 AM NT AUTHORITY\SYSTEM
+KB5135565 Security Update 12/15/2026 12:00:00 AM NT AUTHORITY\SYSTEM
+KB5137282 Update          12/15/2026 12:00:00 AM NT AUTHORITY\SYSTEM
+KB5054156 Update          1/30/2026 12:00:00 AM  NT AUTHORITY\SYSTEM
+
+
+
+
+==================== WINDOWS UPDATE: Microsoft.Update.Session history (COM, last 25) ====================
+History count: 250
+
+
+Date                  Result    HResult    Title                                                                                                                     
+----                  ------    -------    -----                                                                                                                     
+12/18/2026 3:57:49 PM Succeeded 0x00000000 Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.58.0) - Current Channel (Broad)  
+12/18/2026 3:51:05 PM Succeeded 0x00000000 Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.57.0) - Current Channel (Broad)  
+12/18/2026 3:41:26 PM Succeeded 0x00000000 9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2                                                                                
+12/16/2026 4:03:35 AM Succeeded 0x00000000 Update for Windows Security platform - KB5007651 (Version 10.0.29700.1004) - Current Channel (Staged)                     
+12/16/2026 4:03:28 AM Succeeded 0x00000000 Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.20.0) - Current Channel (Broad)  
+12/16/2026 2:08:08 AM Succeeded 0x00000000 9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2                                                                                
+12/16/2026 2:02:50 AM Succeeded 0x00000000 9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2                                                                                
+12/16/2026 1:55:28 AM Succeeded 0x00000000 9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2                                                                                
+12/16/2026 1:47:14 AM Succeeded 0x00000000 9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2                                                                                
+12/15/2026 9:02:54 PM Failed    0x80240034 Windows 11, version 26H2                                                                                                  
+12/15/2026 8:37:13 PM Failed    0x80240034 Windows 11, version 26H2                                                                                                  
+12/15/2026 8:35:42 PM Failed    0x80240034 Windows 11, version 26H2                                                                                                  
+12/15/2026 7:48:44 PM Succeeded 0x00000000 Microsoft Corporation AudioProcessingObject Driver Update (1.0.4.55794)                                                   
+12/15/2026 7:17:40 PM Succeeded 0x00000000 NVIDIA Display Driver Update (32.0.16.1088)                                                                               
+12/15/2026 7:14:23 PM Succeeded 0x00000000 Intel Corporation Bluetooth Driver Update (24.40.11.1)                                                                    
+12/15/2026 7:14:17 PM Succeeded 0x00000000 Logitech USB Driver Update (1.1.84.7627)                                                                                  
+12/15/2026 7:13:48 PM Succeeded 0x00240006 2026-12 .NET Framework Security Update (KB5137282)                                                                        
+12/15/2026 7:13:30 PM Succeeded 0x00000000 2026-12 Security Update (KB5143579) (26200.10251)                                                                         
+12/15/2026 6:47:39 PM Succeeded 0x00000000 9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2                                                                                
+12/15/2026 6:45:57 PM Succeeded 0x00000000 Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.11.0) - Current Channel (Broad)  
+12/15/2026 4:00:41 PM Succeeded 0x00240006 Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.10.0) - Current Channel (Broad)  
+12/15/2026 4:00:35 PM Succeeded 0x00000000 Windows Malicious Software Removal Tool x64 - v5.148 (KB890830)                                                           
+12/15/2026 3:50:31 PM Failed    0x80240016 Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.10.0) - Current Channel (Broad)  
+12/15/2026 3:39:57 PM Failed    0x80240034 2026-12 Security Update (KB5143579) (26200.10251)                                                                         
+12/15/2026 3:36:11 PM Failed    0x80240034 2026-12 Security Update (KB5143579) (26200.10251)                                                                         
+12/15/2026 3:36:02 PM Succeeded 0x00000000 Update for Windows Security platform - KB5007651 (Version 10.0.29628.1000)                                                
+1/30/2026 7:14:23 PM  Succeeded 0x00000000 Windows 11, version 25H2                                                                                                  
+1/30/2026 6:30:28 PM  Succeeded 0x00000000 Update for Microsoft Defender Antivirus antimalware platform - KB4052623 (Version 4.18.26010.4) - Current Channel (Staged)
+1/30/2026 6:30:10 PM  Succeeded 0x00000000 Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.443.928.0) - Current Channel (Broad) 
+1/29/2026 6:41:32 PM  Succeeded 0x00000000 2026-01 Security Update (KB5074109) (26100.7623)                                                                          
+1/29/2026 6:31:25 PM  Succeeded 0x00000000 2025-10 Cumulative Update for .NET Framework 3.5 and 4.8.1 for Windows 11, version 24H2 for x64 (KB5066131)               
+1/29/2026 6:28:26 PM  Succeeded 0x00000000 Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.443.907.0) - Current Channel (Broad) 
+1/29/2026 6:25:04 PM  Succeeded 0x00000000 Windows Malicious Software Removal Tool x64 - v5.138 (KB890830)                                                           
+1/29/2026 6:24:37 PM  Failed    0x80240016 Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.443.907.0) - Current Channel (Broad) 
+1/29/2026 6:20:25 PM  Succeeded 0x00000000 Update for Windows Security platform - KB5007651 (Version 10.0.29429.1000)                                                
+9/28/2025 9:58:06 AM  Succeeded 0x00000000 Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.437.199.0) - Current Channel (Broad) 
+8/22/2025 10:45:17 PM Succeeded 0x00000000 Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.341.0) - Current Channel (Broad) 
+8/22/2025 8:26:44 PM  Succeeded 0x00000000 Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.333.0) - Current Channel (Broad) 
+8/22/2025 9:59:52 AM  Succeeded 0x00000000 Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.326.0) - Current Channel (Broad) 
+8/21/2025 9:45:42 PM  Succeeded 0x00000000 Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.435.313.0) - Current Channel (Broad) 
+
+
+
+
+==================== WINDOWS UPDATE: OS build info ====================
+ProductName=Windows 10 Pro; DisplayVersion=25H2; CurrentBuild=26200.10251; EditionID=Professional; InstallDate=6/11/2025 4:04:12 PM
+
+
+
+Caption        : Microsoft Windows 11 Pro
+Version        : 10.0.26200
+BuildNumber    : 26200
+InstallDate    : 6/11/2025 4:04:12 PM
+LastBootUpTime : 12/15/2026 1:45:34 PM
+UptimeHours    : 68.3
+
+
+
+
+
+==================== PENDING REBOOT indicators (read-only) ====================
+CBS RebootPending: False
+
+CBS RebootInProgress: False
+
+CBS PackagesPending: False
+
+WU RebootRequired: False
+
+WU PostRebootReporting: False
+
+WU Orchestrator RebootRequired: False
+
+ServerManager CurrentRebootAttempts: False
+
+PendingFileRenameOperations entries: 129
+
+*1\??\C:\Program Files\Google\Chrome\Temp\9536_1934211409\old_chrome.exe
+*1\??\C:\Program Files\Google\Chrome\Temp\9536_1934211409
+*1\??\C:\Program Files\Google\Chrome\Temp
+*1\??\C:\Users\USER\AppData\Local\Temp\~nsuA.tmp\Un_A.exe
+*1\??\C:\Users\USER\AppData\Local\Temp\~nsuA.tmp
+*1\??\C:\Users\USER\AppData\Local\Temp\~nsuA.tmp\Un_A.exe
+*1\??\C:\Users\USER\AppData\Local\Temp\~nsuA.tmp
+*1\??\C:\Users\USER\AppData\Local\Temp\~nsuA.tmp\Un_B.exe
+*1\??\C:\Users\USER\AppData\Local\Temp\~nsuA.tmp
+*1\??\C:\Users\USER\AppData\Local\Temp\~nsuA.tmp\Un_A.exe
+*1\??\C:\Users\USER\AppData\Local\Temp\~nsuA.tmp
+*1\??\C:\Users\USER\AppData\Local\Temp\~nsuA.tmp\Un_C.exe
+*1\??\C:\Users\USER\AppData\Local\Temp\~nsuA.tmp
+*1\??\C:\Users\USER\AppData\Local\Temp\~nsuA.tmp\Un_D.exe
+*1\??\C:\Users\USER\AppData\Local\Temp\~nsuA.tmp
+*1\??\C:\Program Files\Tablet\Wacom\32\libxml2.dll
+*1\??\C:\Program Files\Tablet\Wacom\32\msvcp140.dll
+*1\??\C:\Program Files\Tablet\Wacom\32\vcruntime140.dll
+*1\??\C:\Program Files\Tablet\Wacom
+*1\??\C:\Program Files\Tablet\Wacom\32\libxml2.dll
+
+HKLM RunOnce present (see startup section)
+
+ComputerName rename pending: False
+
+WU UX Settings: ActiveHoursStart=17 ActiveHoursEnd=5 PauseUpdatesExpiryTime= PauseFeatureUpdatesEndTime=
+
+
+==================== PROBLEM DEVICES: Win32_PnPEntity ConfigManagerErrorCode != 0 ====================
+Problem devices: 0
+
+
+
+==================== PROBLEM DEVICES: Get-PnpDevice -PresentOnly Status != OK ====================
+
+
+==================== DRIVERS: Win32_PnPSignedDriver non-Microsoft ====================
+Non-Microsoft driver entries: 42; older than 3y (2023-12-18): 34
+
+--- Non-Microsoft drivers older than 3 years
+
+
+Date       DriverVersion   DriverProviderName                DeviceClass       DeviceName                                         InfName   
+----       -------------   ------------------                -----------       ----------                                         -------   
+1968-07-17 10.1.31.2       INTEL                             SYSTEM            Intel(R) Shared SRAM - 06EF                        oem94.inf 
+1968-07-17 10.1.31.2       INTEL                             SYSTEM            Intel(R) PCI Express Root Port #9 - 06B0           oem94.inf 
+1968-07-17 10.1.31.2       INTEL                             SYSTEM            Intel(R) LPC Controller (Z490) - 0685              oem94.inf 
+1968-07-17 10.1.31.2       INTEL                             SYSTEM            Intel(R) PCI Express Root Port #17 - 06C0          oem94.inf 
+1968-07-17 10.1.31.2       INTEL                             SYSTEM            Intel(R) PCI Express Root Port #1 - 06B8           oem94.inf 
+1968-07-17 10.1.31.2       INTEL                             SYSTEM            Intel(R) PCI Express Root Port #6 - 06BD           oem94.inf 
+1968-07-17 10.1.31.2       INTEL                             SYSTEM            Intel(R) PCI Express Root Port #7 - 06BE           oem94.inf 
+1968-07-17 10.1.31.2       INTEL                             SYSTEM            Intel(R) Thermal Subsystem - 06F9                  oem99.inf 
+1968-07-17 10.1.7.4        INTEL                             SYSTEM            Intel(R) PCIe Controller (x16) - 1901              oem87.inf 
+1968-07-17 10.1.30.4       INTEL                             SYSTEM            Intel(R) Host Bridge/DRAM Registers - 9B33         oem86.inf 
+1968-07-17 10.1.31.2       INTEL                             SYSTEM            Intel(R) PCI Express Root Port #21 - 06AC          oem94.inf 
+1968-07-17 10.1.7.4        INTEL                             SYSTEM            Intel(R) PCIe Controller (x8) - 1905               oem87.inf 
+1968-07-17 10.1.31.2       INTEL                             SYSTEM            Intel(R) SMBus - 06A3                              oem94.inf 
+1968-07-17 10.1.7.3        INTEL                             SYSTEM            Intel(R) Gaussian Mixture Model - 1911             oem103.inf
+1968-07-17 10.1.31.2       INTEL                             SYSTEM            Intel(R) SPI (flash) Controller - 06A4             oem94.inf 
+2016-11-08 4.25.0.335      Focusrite Audio Engineering Ltd.  FOCUSRITE AUDIO   Software Root                                      oem6.inf  
+2017-01-01 6.2.9200.16547  Razer Inc                         HIDCLASS          Razer Huntsman Elite                               oem92.inf 
+2017-07-19 17.56.13.764    Valve Corporation                 MEDIA             Steam Streaming Speakers                           oem93.inf 
+2017-07-27 8.33.15.17      Valve Corporation                 MEDIA             Steam Streaming Microphone                         oem4.inf  
+2017-09-18 11.7.0.1000     Intel                             SYSTEM            Intel(R) Watchdog Timer Driver (Intel(R) WDT)      oem107.inf
+2020-06-01 4.65.5.658      Focusrite Audio Engineering, Ltd. FOCUSRITE AUDIO   Usb Software Root                                  oem88.inf 
+2020-07-13 6.0.8988.1      Realtek Semiconductor Corp.       MEDIA             Realtek High Definition Audio                      oem29.inf 
+2020-08-17 10.0.15063.0    Razer Inc                         KEYBOARD          Razer Huntsman Elite                               oem60.inf 
+2020-08-17 10.0.15063.0    Razer Inc                         HIDCLASS          HID-compliant consumer control device              oem64.inf 
+2020-08-17 10.0.15063.0    Razer Inc                         HIDCLASS          Razer Huntsman Elite                               oem19.inf 
+2020-08-17 10.0.15063.0    Razer Inc                         MOUSE             Razer Huntsman Elite                               oem42.inf 
+2021-03-22 6.0.105.58      CREATIVE                          MEDIA             Sound Blaster Audio Controller                     oem100.inf
+2021-03-22 6.0.105.58      CREATIVE                          MEDIA             Sound BlasterX AE-5 Plus                           oem100.inf
+2021-07-26 2131.1.4.0      Intel                             SYSTEM            Intel(R) Management Engine Interface #1            oem98.inf 
+2021-11-10 10.54.1111.2021 Realtek                           NET               Realtek PCIe 2.5GbE Family Controller              oem31.inf 
+2022-01-29 12.19.2.45      Intel                             NET               Intel(R) Ethernet Connection (11) I219-V           oem68.inf 
+2022-08-02 10.0.15063.0    Razer Inc                         RAZER DEVICE      Razer Control Device                               oem1.inf  
+2023-07-10 1.44.2023.710   Intel                             SOFTWARECOMPONENT Intel(R) Dynamic Application Loader Host Interface oem43.inf 
+2023-12-05 1.71.99.0       Intel                             SOFTWARECOMPONENT Intel(R) iCLS Client                               oem26.inf 
+
+
+
+--- Key class drivers (Display, Net, Media, SCSIAdapter, HDC, System(Intel), USB, Bluetooth) - all dates
+
+
+DeviceClass Date       DriverVersion   DriverProviderName          DeviceName                                         
+----------- ----       -------------   ------------------          ----------                                         
+BLUETOOTH   2026-07-01 24.40.11.1      Intel Corporation           Intel(R) Wireless Bluetooth(R)                     
+DISPLAY     2026-11-27 32.0.16.2147    NVIDIA                      NVIDIA GeForce RTX 3080                            
+MEDIA       2026-08-24 1.4.6.6         NVIDIA Corporation          NVIDIA High Definition Audio                       
+MEDIA       2025-05-12 4.65.0.12       NVIDIA                      NVIDIA Virtual Audio Device (Wave Extensible) (WDM)
+MEDIA       2020-07-13 6.0.8988.1      Realtek Semiconductor Corp. Realtek High Definition Audio                      
+MEDIA       2021-03-22 6.0.105.58      CREATIVE                    Sound Blaster Audio Controller                     
+MEDIA       2021-03-22 6.0.105.58      CREATIVE                    Sound BlasterX AE-5 Plus                           
+MEDIA       2017-07-27 8.33.15.17      Valve Corporation           Steam Streaming Microphone                         
+MEDIA       2017-07-19 17.56.13.764    Valve Corporation           Steam Streaming Speakers                           
+NET         2022-01-29 12.19.2.45      Intel                       Intel(R) Ethernet Connection (11) I219-V           
+NET         2024-01-20 23.30.0.6       Intel                       Intel(R) Wi-Fi 6 AX201 160MHz                      
+NET         2021-11-10 10.54.1111.2021 Realtek                     Realtek PCIe 2.5GbE Family Controller              
+SCSIADAPTER 2025-10-13 10.0.22025.3    Xbox                        Xvdd SCSI Miniport                                 
+SYSTEM      1968-07-17 10.1.7.3        INTEL                       Intel(R) Gaussian Mixture Model - 1911             
+SYSTEM      1968-07-17 10.1.30.4       INTEL                       Intel(R) Host Bridge/DRAM Registers - 9B33         
+SYSTEM      1968-07-17 10.1.31.2       INTEL                       Intel(R) LPC Controller (Z490) - 0685              
+SYSTEM      2021-07-26 2131.1.4.0      Intel                       Intel(R) Management Engine Interface #1            
+SYSTEM      1968-07-17 10.1.31.2       INTEL                       Intel(R) PCI Express Root Port #1 - 06B8           
+SYSTEM      1968-07-17 10.1.31.2       INTEL                       Intel(R) PCI Express Root Port #17 - 06C0          
+SYSTEM      1968-07-17 10.1.31.2       INTEL                       Intel(R) PCI Express Root Port #21 - 06AC          
+SYSTEM      1968-07-17 10.1.31.2       INTEL                       Intel(R) PCI Express Root Port #6 - 06BD           
+SYSTEM      1968-07-17 10.1.31.2       INTEL                       Intel(R) PCI Express Root Port #7 - 06BE           
+SYSTEM      1968-07-17 10.1.31.2       INTEL                       Intel(R) PCI Express Root Port #9 - 06B0           
+SYSTEM      1968-07-17 10.1.7.4        INTEL                       Intel(R) PCIe Controller (x16) - 1901              
+SYSTEM      1968-07-17 10.1.7.4        INTEL                       Intel(R) PCIe Controller (x8) - 1905               
+SYSTEM      1968-07-17 10.1.31.2       INTEL                       Intel(R) Shared SRAM - 06EF                        
+SYSTEM      1968-07-17 10.1.31.2       INTEL                       Intel(R) SMBus - 06A3                              
+SYSTEM      1968-07-17 10.1.31.2       INTEL                       Intel(R) SPI (flash) Controller - 06A4             
+SYSTEM      1968-07-17 10.1.31.2       INTEL                       Intel(R) Thermal Subsystem - 06F9                  
+SYSTEM      2017-09-18 11.7.0.1000     Intel                       Intel(R) Watchdog Timer Driver (Intel(R) WDT)      
+USB         2026-02-26 1.1.84.7627     Logitech                    G600                                               
+
+
+
+
+==================== BIOS / BOARD ====================
+
+
+Manufacturer      : American Megatrends Inc.
+SMBIOSBIOSVersion : 1.10
+Version           : ALASKA - 1072009
+ReleaseDate       : 5/19/2020 7:00:00 PM
+SerialNumber      : BIOS-SERIAL
+
+
+
+
+
+
+Manufacturer : Micro-Star International Co., Ltd.
+Product      : MEG Z490 ACE (MS-7C71)
+Version      : 1.0
+
+
+
+
+
+
+Name                      : Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz
+Revision                  : 
+Stepping                  : 
+Caption                   : Intel64 Family 6 Model 165 Stepping 5
+MaxClockSpeed             : 3701
+CurrentClockSpeed         : 3701
+NumberOfCores             : 10
+NumberOfLogicalProcessors : 20
+
+
+
+
+Microcode Update Revision bytes: E0 00 00 00
+
+
+==================== GAMING / UX SETTINGS ====================
+Game Mode AutoGameModeEnabled (HKCU\Software\Microsoft\GameBar): <not set>  (not set => default ON)
+
+Game Mode AllowAutoGameMode: <not set>
+
+Game Bar UseNexusForGameBarEnabled: <not set>
+
+Game DVR AppCaptureEnabled (HKCU GameDVR): <not set>
+
+GameDVR_Enabled (HKCU System\GameConfigStore): 1
+
+HwSchMode (HAGS, 2=on 1=off): <not set>
+
+Fast Startup HiberbootEnabled: 1
+
+HibernateEnabled: <not set>
+
+Visual effects VisualFXSetting (0=let Windows choose,1=appearance,2=performance,3=custom): <not set>
+
+Transparency EnableTransparency: 1
+
+MenuShowDelay: 400
+
+Background apps GlobalUserDisabled: <not set>
+
+Storage Sense (01): 0
+
+Memory compression / paging: PagingFiles = ?:\pagefile.sys
+
+SysMain service: Running/Automatic
+
+WSearch service: Running/Automatic
+
+
+==================== POWER PLAN (read-only: powercfg /getactivescheme, /list) ====================
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+
+
+Existing Power Schemes (* Active)
+-----------------------------------
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced) *
+Power Scheme GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c  (High performance)
+Power Scheme GUID: a1841308-3541-4fab-bc81-f71556f20b4a  (Power saver)
+
+
+==================== Power throttling / core parking indicators (read-only) ====================
+PowerThrottlingOff: <not set>
+
+
+==================== PROCESSES: totals ====================
+Total processes: 280; total threads: 5100; total handles: 138854
+
+RAM total 31.9 GB, free 19.9 GB, commit used 13.5 GB of 33.9 GB
+
+Processes with readable ExecutablePath (non-admin): 107 of 279
+
+Processes running from outside C:\Windows (user-installed / 3rd party): 63
+
+
+==================== PROCESSES: grouped by name (top 40 by total working set) ====================
+
+Name                          Count WS_MB Private_MB CPUsec
+----                          ----- ----- ---------- ------
+chrome                           18  2716       2198    364
+svchost                          94  1941        666     17
+claude                           10  1826       1201    598
+powershell                        5   484        400     28
+explorer                          1   425        332     97
+msedgewebview2                    6   406        262     18
+GitHubDesktop                     4   392        250    110
+MsMpEng                           1   356        371      0
+jetbrains-toolbox                 1   327        325     61
+CefSharp.BrowserSubprocess        5   272        159    164
+msedge                            5   262        122      4
+Razer Synapse Service             1   248        148      0
+NVDisplay.Container               2   238        174      0
+StartMenuExperienceHost           1   211        132     15
+RuntimeBroker                     5   202         42     12
+Razer Synapse 3                   1   191        120     16
+nvcontainer                       3   191         77     30
+PhoneExperienceHost               1   183         89      3
+Razer Central                     1   160        136     18
+WmiPrvSE                          4   155         86      0
+SearchHost                        1   151         87      9
+LockApp                           1   138         77      2
+GameManagerService                1   137        104      0
+conhost                          15   137         22      0
+TT RGB Plus                       1   135         89     97
+dwm                               1   115        323      0
+ShellExperienceHost               1   101         60      2
+Secure System                     1   100          0      0
+RazerCentralService               1    99         46      0
+TextInputHost                     1    98         64      3
+jetbrainsd                        1    98        125      3
+MoUsoCoreWorker                   1    89         52      0
+LibHWInfo                         1    86         59    146
+OfficeClickToRun                  1    83         45      0
+TabTip                            1    78         53      2
+System                            1    73          0      0
+ShellHost                         1    68         51      0
+backgroundTaskHost                1    68         27      2
+Razer Synapse Service Process     1    67         39      8
+Registry                          1    64         56      0
+
+
+
+
+==================== PROCESSES: browsers (count and memory) ====================
+
+Browser        Processes WS_MB Private_MB
+-------        --------- ----- ----------
+chrome                18  2716       2198
+msedge                 5   262        122
+msedgewebview2         6   406        262
+
+
+
+
+Exe        Total Renderers Extensions GPU FirefoxContent CmdLineReadable
+---        ----- --------- ---------- --- -------------- ---------------
+chrome.exe    18         9          1   1              0              18
+msedge.exe     5         0          0   1              0               5
+
+
+
+
+==================== PROCESSES: 3rd-party (outside C:\Windows), grouped by exe path, sorted by working set ====================
+
+Count WS_MB Path                                                                                                                                              
+----- ----- ----                                                                                                                                              
+   18  2716 C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                             
+    9  1573 C:\Program Files\WindowsApps\Claude_19.28495.1.0_x64__pzs8sxrjxfjjc\app\Claude.exe                                                                
+    6   406 C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.55\msedgewebview2.exe                                                         
+    4   392 C:\Users\USER\AppData\Local\GitHubDesktop\app-3.3.6\GitHubDesktop.exe                                                                            
+    1   327 C:\Users\USER\AppData\Local\JetBrains\Toolbox\bin\jetbrains-toolbox.exe                                                                          
+    5   272 C:\Program Files (x86)\Razer\Razer Services\Razer Central\CefSharp.BrowserSubprocess.exe                                                          
+    5   262 C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe                                                                                      
+    1   248 C:\Users\USER\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\claude-code\2.1.347\e269f208bade\claude.exe                                         
+    1   191 C:\Program Files (x86)\Razer\Synapse3\WPFUI\Framework\Razer Synapse 3 Host\Razer Synapse 3.exe                                                    
+    1   183 C:\Program Files\WindowsApps\Microsoft.YourPhone_1.25112.36.0_x64__8wekyb3d8bbwe\PhoneExperienceHost.exe                                          
+    1   160 C:\Program Files (x86)\Razer\Razer Services\Razer Central\Razer Central.exe                                                                       
+    1   100 C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe                                                                                   
+    1    98 C:\Users\USER\AppData\Local\JetBrains\Daemon\bundles\current\jetbrainsd\bin\jetbrainsd.exe                                                       
+    1    67 C:\Program Files (x86)\Razer\Synapse3\Service\..\UserProcess\Razer Synapse Service Process.exe                                                    
+    1    55 C:\Users\USER\AppData\Local\Microsoft\OneDrive\26.218.1108.0006\OneDrive.Sync.Service.exe                                                        
+    1    44 C:\Program Files\WindowsApps\Microsoft.StartExperiencesApp_1.398.10.0_x64__8wekyb3d8bbwe\MicrosoftStartFeedProvider\MicrosoftStartFeedProvider.exe
+    1    38 C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience_526.1202.40.0_x64__cw5n1h2txyewy\WidgetBoard.exe                               
+    1    32 C:\Users\USER\AppData\Local\FluxSoftware\Flux\flux.exe                                                                                           
+    1    30 C:\Program Files\WindowsApps\Microsoft.WidgetsPlatformRuntime_1.6.14.0_x64__8wekyb3d8bbwe\WidgetService\WidgetService.exe                         
+    1    29 C:\Program Files\WindowsApps\Microsoft.DesktopAppInstaller_1.27.460.0_x64__8wekyb3d8bbwe\WindowsPackageManagerServer.exe                          
+    1    24 C:\Program Files\Common Files\Microsoft Shared\ClickToRun\AppVShNotify.exe                                                                        
+    1    20 C:\Program Files\Realtek\Audio\HDA\RtkNGUI64.exe                                                                                                  
+
+
+
+
+==================== PROCESSES: CPU sample (5 s, Get-Counter Process % Processor Time top 15) ====================
+FAILED: The data in one of the performance counter samples is not valid. View the Status property for each PerformanceCounterSample object to make sure it contains valid data.
+
+
+==================== PROCESSES: elevated/other-session processes without readable path (names only) ====================
+AggregatorHost.exe, conhost.exe, ControlServer.exe, cowork-svc.exe, csrss.exe, CTAudSvc.exe, ctfmon.exe, CtxSvc32.exe, dasHost.exe, DbxSvc.exe, DefenderAiPlatformHost.exe, DefenderSessionHelper.exe, dwm.exe, fontdrvhost.exe, GameManagerService.exe, gamingservices.exe, gamingservicesnet.exe, jhi_service.exe, LibHWInfo.exe, logi_lamparray_service.AMD64.exe, LsaIso.exe, lsass.exe, Memory Compression, MoUsoCoreWorker.exe, MpDefenderCoreService.exe, msiexec.exe, MsMpEng.exe, NisSrv.exe, nvcontainer.exe, NVDisplay.Container.exe, OfficeClickToRun.exe, Razer Synapse Service.exe, RazerCentralService.exe, Registry, RzAppManager, RzBTLEManager, RzChromaConnectManager, RzChromaConnectServer, RzChromaStreamServer.exe, RzDeviceManager, RzDiagnostic, RzIoTDeviceManager, RzSDKServer.exe, RzSDKService.exe, RzSmartlightingDeviceManager, RzWDLDeviceManager, SearchFilterHost.exe, SearchIndexer.exe, SearchProtocolHost.exe, Secure System, SecurityHealthService.exe, services.exe, smss.exe, spoolsv.exe, svchost.exe, System, System Idle Process, TabTip.exe, TiWorker.exe, TrustedInstaller.exe, TT RGB Plus.exe, updater.exe, vmcompute.exe, VSSrv.exe, wininit.exe, winlogon.exe, wlanext.exe, WmiApSrv.exe, WmiPrvSE.exe, WMIRegistrationService.exe, wslservice.exe
+
+
+==================== FOLLOW-UP: CPU sample via Get-Process delta (10 s), top 20 ====================
+
+Name                             Id CPU_pct_total CPUsec_10s
+----                             -- ------------- ----------
+LibHWInfo                     29236          1.34       2.67
+TT RGB Plus                    5924          0.87       1.75
+claude                        13792          0.81       1.62
+claude                        19324          0.68       1.36
+CefSharp.BrowserSubprocess    28324          0.53       1.06
+claude                         7712          0.53       1.06
+powershell                    22108          0.38       0.75
+powershell                    16600          0.28       0.56
+CefSharp.BrowserSubprocess    11876          0.13       0.27
+Razer Synapse Service Process 11136          0.09       0.19
+jetbrainsd                    15180          0.07       0.14
+jetbrains-toolbox             22968          0.05       0.09
+claude                        20796          0.04       0.08
+chrome                        11436          0.03       0.06
+powershell                    14144          0.03       0.06
+chrome                        12360          0.02       0.05
+Razer Synapse 3               10800          0.02       0.03
+claude                        16456          0.02       0.03
+claude                        15564          0.01       0.02
+smartscreen                   17004          0.01       0.02
+
+
+
+Note: elevated/system processes have CPU=null for non-admin and are excluded from this sample.
+
+
+==================== FOLLOW-UP: Get-Counter Process % Processor Time with invalid samples tolerated (5 s) ====================
+
+InstanceName               CPU%_of_one_core
+------------               ----------------
+updater                                99.7
+searchfilterhost                       67.9
+svchost                                52.4
+libhwinfo                              28.7
+svchost                                17.1
+tt rgb plus                            16.2
+system                                   15
+svchost                                14.3
+searchindexer                          13.7
+searchprotocolhost                     12.2
+msmpeng                                11.5
+svchost                                11.2
+claude                                  9.7
+claude                                  8.7
+cefsharp.browsersubprocess              8.4
+razer synapse service                   7.5
+claude                                  7.5
+svchost                                 5.3
+searchfilterhost                        4.1
+powershell                              3.4
+
+
+
+
+Path                                         Value
+----                                         -----
+\\THISPC\processor(_total)\% processor time  37.8
+\\THISPC\system\processor queue length          0
+\\THISPC\processor(_total)\% dpc time        1.13
+\\THISPC\processor(_total)\% interrupt time  0.35
+\\THISPC\processor(_total)\% processor time 64.44
+\\THISPC\system\processor queue length          0
+\\THISPC\processor(_total)\% dpc time        1.19
+\\THISPC\processor(_total)\% interrupt time  1.58
+\\THISPC\processor(_total)\% processor time 49.39
+\\THISPC\system\processor queue length          0
+\\THISPC\processor(_total)\% dpc time        0.46
+\\THISPC\processor(_total)\% interrupt time  0.66
+
+
+
+
+==================== FOLLOW-UP: vendor process groups (by name pattern) - count and working set ====================
+
+Vendor                       Procs WS_MB Names                                                                                                                                                                                                                                                                                                                                                                  
+------                       ----- ----- -----                                                                                                                                                                                                                                                                                                                                                                  
+Razer                           23  1278 CefSharp.BrowserSubprocess, GameManagerService, Razer Central, Razer Synapse 3, Razer Synapse Service, Razer Synapse Service Process, RazerCentralService, RzAppManager, RzBTLEManager, RzChromaConnectManager, RzChromaConnectServer, RzChromaStreamServer, RzDeviceManager, RzDiagnostic, RzIoTDeviceManager, RzSDKServer, RzSDKService,                             
+                                         RzSmartlightingDeviceManager, RzWDLDeviceManager                                                                                                                                                                                                                                                                                                                       
+NVIDIA                           5   430 nvcontainer, NVDisplay.Container                                                                                                                                                                                                                                                                                                                                       
+Thermaltake/TT RGB/LibHWInfo     2   223 LibHWInfo, TT RGB Plus                                                                                                                                                                                                                                                                                                                                                 
+Creative                         3    57 CTAudSvc, ctfmon, CtxSvc32                                                                                                                                                                                                                                                                                                                                             
+Focusrite                        1    11 ControlServer                                                                                                                                                                                                                                                                                                                                                          
+Logitech                         1    15 logi_lamparray_service.AMD64                                                                                                                                                                                                                                                                                                                                           
+Chrome                          20  2838 chrome                                                                                                                                                                                                                                                                                                                                                                 
+Edge+WebView2                   11   668 msedge, msedgewebview2                                                                                                                                                                                                                                                                                                                                                 
+Steam                            0     0                                                                                                                                                                                                                                                                                                                                                                        
+Dropbox                          1    12 DbxSvc                                                                                                                                                                                                                                                                                                                                                                 
+OneDrive                         1    45 OneDrive.Sync.Service                                                                                                                                                                                                                                                                                                                                                  
+JetBrains                        2   423 jetbrainsd, jetbrains-toolbox                                                                                                                                                                                                                                                                                                                                          
+Claude                           8  1450 claude, cowork-svc                                                                                                                                                                                                                                                                                                                                                     
+Office                           2   107 AppVShNotify, OfficeClickToRun                                                                                                                                                                                                                                                                                                                                         
+Defender                         6   507 DefenderAiPlatformHost, MpDefenderCoreService, MsMpEng, NisSrv, SecurityHealthService, SecurityHealthSystray                                                                                                                                                                                                                                                           
+WSL/HyperV                       2    42 vmcompute, wslservice                                                                                                                                                                                                                                                                                                                                                  
+
+
+
+
+==================== FOLLOW-UP: parent process of LibHWInfo / TT RGB Plus / Rz* (Win32_Process) ====================
+
+Name                             ProcessId ParentProcessId Parent           CreationDate         
+----                             --------- --------------- ------           ------------         
+RzSDKServer.exe                       4804            1536 services.exe     12/15/2026 1:45:50 PM
+logi_lamparray_service.AMD64.exe      4876            1536 services.exe     12/15/2026 1:45:50 PM
+RzSDKService.exe                      4916            1536 services.exe     12/15/2026 1:45:50 PM
+RzAppManager                          6016            4916 RzSDKService.exe 12/15/2026 1:45:51 PM
+RzBTLEManager                         6180            4916 RzSDKService.exe 12/15/2026 1:45:51 PM
+RzChromaConnectManager                6232            4916 RzSDKService.exe 12/15/2026 1:45:51 PM
+RzChromaConnectServer                 6268            4916 RzSDKService.exe 12/15/2026 1:45:51 PM
+RzDeviceManager                       6336            4916 RzSDKService.exe 12/15/2026 1:45:51 PM
+RzDiagnostic                          6440            4916 RzSDKService.exe 12/15/2026 1:45:51 PM
+RzIoTDeviceManager                    6460            4916 RzSDKService.exe 12/15/2026 1:45:51 PM
+RzSmartlightingDeviceManager          6496            4916 RzSDKService.exe 12/15/2026 1:45:51 PM
+RzWDLDeviceManager                    6544            4916 RzSDKService.exe 12/15/2026 1:45:51 PM
+RzChromaStreamServer.exe              1564            1536 services.exe     12/15/2026 1:48:02 PM
+TT RGB Plus.exe                       5924           11380 explorer.exe     12/18/2026 9:53:41 AM
+LibHWInfo.exe                        29236            5924 TT RGB Plus.exe  12/18/2026 9:53:48 AM
+
+
+
+
+==================== FOLLOW-UP: TT RGB Plus scheduled task + files ====================
+RunLevel=Highest; UserId=USER; Action=C:\Program Files\Tt\TT RGB Plus\Start_TTRGBPlus.bat; WorkingDir=
+
+Start_TTRGBPlus.bat exists: True
+
+
+Name                        Length LastWriteTime        
+----                        ------ -------------        
+Start_TTRGBPlus.bat             33 6/26/2019 10:03:22 PM
+Start_TTRGBPlus_Debug.bat       34 9/3/2020 2:03:44 AM  
+Thermaltake Tool.exe      24999008 6/17/2021 3:30:34 AM 
+ThermaltakeUpdate.exe       177496 4/29/2019 10:04:44 PM
+TT RGB Plus.exe           10659840 9/24/2021 4:32:50 AM 
+uninst.exe                   90168 10/1/2021 9:51:01 PM 
+vc_redist_x64.exe         15301888 5/17/2017 4:40:36 AM 
+
+
+
+
+FullName                               Length LastWriteTime       
+--------                               ------ -------------       
+C:\Program Files\Tt\Tool\LibHWInfo.exe 139512 3/20/2025 1:31:26 AM
+
+
+
+Adobe task action exists: False -> C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\UpdaterStartupUtility.exe
+
+
+==================== FOLLOW-UP: kernel drivers from 3rd parties loaded (Win32_SystemDriver running, path not \Windows\System32\drivers MS-signed is unknown; list non-Microsoft by name heuristics) ====================
+Running kernel drivers: 175
+
+
+Name                     DisplayName                                     StartMode PathName                                                                                                             
+----                     -----------                                     --------- --------                                                                                                             
+CDD                      Canonical Display Driver                        Manual    C:\WINDOWS\system32\cdd.dll                                                                                          
+CtxHda                   Sound Blaster Audio Driver AE Series            Manual    C:\WINDOWS\system32\drivers\CtxHda.sys                                                                               
+CtxHdb                   Sound Blaster Audio Controller Driver AE Series Manual    C:\WINDOWS\system32\DRIVERS\Ctxhdb.sys                                                                               
+FocusritePCIeSwRoot      Software Root                                   Manual    C:\WINDOWS\system32\drivers\FocusritePCIeSwRoot.sys                                                                  
+FocusriteusbSwRoot       Usb Software Root                               Manual    C:\WINDOWS\system32\drivers\FocusriteusbSwRoot.sys                                                                   
+HWiNFO_204               HWiNFO Kernel Driver (v204)                     Manual    \??\C:\Users\USER\AppData\Local\Temp\HWiNFO_x64_204.sys                                                             
+logi_lamparray           Logitech LampArray Device Driver                Manual    C:\WINDOWS\system32\DriverStore\FileRepository\logi_lamparray_usb.inf_amd64_dc165490f32791ad\logi_lamparray.AMD64.sys
+msisadrv                 msisadrv                                        Boot      C:\WINDOWS\system32\drivers\msisadrv.sys                                                                             
+RzCommon                 Razer Control Service                           Manual    C:\WINDOWS\system32\drivers\RzCommon.sys                                                                             
+RzDev_0226               Razer 0226 Service                              Manual    C:\WINDOWS\system32\drivers\RzDev_0226.sys                                                                           
+SteamStreamingMicrophone Steam Streaming Microphone                      Manual    C:\WINDOWS\system32\drivers\SteamStreamingMicrophone.sys                                                             
+SteamStreamingSpeakers   Steam Streaming Speakers                        Manual    C:\WINDOWS\system32\drivers\SteamStreamingSpeakers.sys                                                               
+Xvdd                     XVDD Port Driver                                Manual    C:\WINDOWS\system32\DriverStore\FileRepository\xvdd.inf_amd64_a332708e26a8cf3c\xvdd.sys                              
+
+
+
+
+==================== FOLLOW-UP: Windows optional features (Win32_OptionalFeature, hypervisor-related) ====================
+
+Name                                    State   
+----                                    -----   
+VirtualMachinePlatform                  Enabled 
+HypervisorPlatform                      Disabled
+Microsoft-Windows-Subsystem-Linux       Enabled 
+Microsoft-Hyper-V-All                   Disabled
+Microsoft-Hyper-V                       Disabled
+Microsoft-Hyper-V-Tools-All             Disabled
+Microsoft-Hyper-V-Management-PowerShell Disabled
+Microsoft-Hyper-V-Hypervisor            Disabled
+Microsoft-Hyper-V-Services              Disabled
+Microsoft-Hyper-V-Management-Clients    Disabled
+Containers-DisposableClientVM           Disabled
+Containers-Server-For-Application-Guard Disabled
+Containers                              Disabled
+Containers-HNS                          Disabled
+Containers-SDN                          Disabled
+
+
+
+
+==================== FOLLOW-UP: microcode revision (current and previous/BIOS) ====================
+Update Revision: len=4 bytes=E0 00 00 00
+
+Previous Update Revision: len=4 bytes=CA 00 00 00
+
+ProcessorNameString=Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz; Identifier=Intel64 Family 6 Model 165 Stepping 5; ~MHz=3696
+
+
+==================== FOLLOW-UP: Game DVR / Game Bar / HAGS / power ====================
+HistoricalCaptureEnabled (background recording): <not set>
+
+AudioCaptureEnabled: <not set>
+
+Policy AllowGameDVR: <not set>
+
+Xbox Game Bar installed: 7.325.11061.0
+
+--- powercfg /a
+
+The following sleep states are available on this system:
+    Standby (S3)
+    Hibernate
+    Fast Startup
+
+The following sleep states are not available on this system:
+    Standby (S1)
+	The system firmware does not support this standby state.
+
+    Standby (S2)
+	The system firmware does not support this standby state.
+
+    Standby (S0 Low Power Idle)
+	The system firmware does not support this standby state.
+
+    Hybrid Sleep
+	The hypervisor does not support this standby state.
+
+
+--- powercfg /query active scheme processor min/max state (SUB_PROCESSOR PROCTHROTTLEMIN/MAX)
+
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+  GUID Alias: SCHEME_BALANCED
+  Subgroup GUID: 54533251-82be-4824-96c1-47b60b740d00  (Processor power management)
+    GUID Alias: SUB_PROCESSOR
+    Power Setting GUID: 893dee8e-2bef-41e0-89c6-b55d0929964c  (Minimum processor state)
+      GUID Alias: PROCTHROTTLEMIN
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000005
+    Current DC Power Setting Index: 0x00000005
+
+
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+  GUID Alias: SCHEME_BALANCED
+  Subgroup GUID: 54533251-82be-4824-96c1-47b60b740d00  (Processor power management)
+    GUID Alias: SUB_PROCESSOR
+    Power Setting GUID: bc5038f7-23e0-4960-96da-33abaf5935ec  (Maximum processor state)
+      GUID Alias: PROCTHROTTLEMAX
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+
+--- PCIe link state power management
+
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+  GUID Alias: SCHEME_BALANCED
+  Subgroup GUID: 501a4d13-42af-4429-9fd1-a8218c268e20  (PCI Express)
+    GUID Alias: SUB_PCIEXPRESS
+    Power Setting GUID: ee12f906-d277-404b-b6da-e5fa1a576df5  (Link State Power Management)
+      GUID Alias: ASPM
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Off
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Moderate power savings
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Maximum power savings
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000002
+
+
+
+==================== FOLLOW-UP: Windows Update policy keys (read-only) ====================
+--- HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate
+
+  (not present)
+
+--- HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate\AU
+
+  (not present)
+
+--- HKLM:\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings
+
+  ActiveHoursEnd = 5
+
+  ActiveHoursStart = 17
+
+  AllowAutoWindowsUpdateDownloadOverMeteredNetwork = 0
+
+  ExcludeWUDriversInQualityUpdate = 0
+
+  FlightCommitted = 0
+
+  IsExpedited = 0
+
+  LastToastAction = 191
+
+  SmartActiveHoursEnd = 23
+
+  SmartActiveHoursStart = 11
+
+  SmartActiveHoursSuggestionState = 1
+
+  UxOption = 0
+
+
+==================== FOLLOW-UP: PendingFileRenameOperations grouped by top folder ====================
+
+Count Name                                                                                   
+----- ----                                                                                   
+   73 C:\Program Files\Tablet\Wacom                                                          
+   20 C:\Users\USER\AppData                                                                 
+    4 C:\Windows\System32\spool                                                              
+    3 C:\Program Files (x86)\Microsoft\Edge                                                  
+    3 C:\Program Files\Google\Chrome                                                         
+    2 C:\Program Files (x86)\Microsoft\EdgeUpdate                                            
+    2 C:\Program Files\Common Files\microsoft shared                                         
+    1 C:\WINDOWS\fonts\OFFSYMB.TTF                                                           
+    1 C:\WINDOWS\fonts\OFFSYM.TTF                                                            
+    1 C:\Windows\Temp\DEL65E6.tmp                                                            
+    1 C:\Config.Msi\ea0214c.rbf                                                              
+    1 C:\WINDOWS\fonts\OFFSYML.TTF                                                           
+    1 C:\WINDOWS\fonts\flat_officeFontsPreview.ttf                                           
+    1 C:\Config.Msi\ea02135.rbf                                                              
+    1 C:\WINDOWS\fonts\OFFSYMXL.TTF                                                          
+    1 C:\WINDOWS\fonts\OFFSYMSB.TTF                                                          
+    1 C:\WINDOWS\fonts\OFFSYMSL.TTF                                                          
+    1 C:\Config.Msi\ea02146.rbf                                                              
+    1 C:\Program Files\Tablet                                                                
+    1 C:\Config.Msi\ea0210c.rbf                                                              
+    1 C:\Windows\SystemTemp\CopilotUpdate.exe.old{B5511E06-3E5A-43EA-8BAA-CA4369D25D75}      
+    1 C:\Program Files\Unity\2020.3.12f1                                                     
+    1 C:\Windows\SystemTemp\MicrosoftEdgeUpdate.exe.old{F742DE55-8CE9-4FF6-B679-ECC2B5F3BB00}
+    1 C:\Config.Msi\ea02112.rbf                                                              
+    1 C:\Config.Msi\ea02136.rbf                                                              
+    1 C:\Config.Msi\ea0213c.rbf                                                              
+    1 C:\Windows\System32\Wacom_Tablet.dll                                                   
+    1 C:\Config.Msi\ea02113.rbf                                                              
+    1 C:\Windows\Temp\DELB870.tmp                                                            
+
+
+
+Session Manager key read ok
+
+
+==================== FOLLOW-UP: Service Control Manager crash/fail events last 14 days (System log 7000,7009,7011,7022,7023,7024,7031,7034,7043) ====================
+Events: 6
+
+
+Count Name                             
+----- ----                             
+    2 7023, Downloaded Maps Manager    
+    1 7000, Steam Client Service       
+    1 7009, 30000                      
+    1 7023, Update Orchestrator Service
+    1 7043, Windows Update             
+
+
+
+
+==================== FOLLOW-UP: Application Error / Hang (1000/1002) last 30 days grouped by app (light, for 3rd-party software attribution) ====================
+Events: 89
+
+
+Count Name                 
+----- ----                 
+   88 1000, nvcontainer.exe
+    1 1000, LibHWInfo.exe  
+
+
+
+
+==================== FOLLOW-UP: old/EOL runtimes and dev tools on disk (versions from uninstall keys - see list above); file versions of a few binaries ====================
+C:\Program Files\7-Zip\7z.exe: FileVersion=19.00 ProductVersion=19.00
+
+C:\Program Files\PuTTY\putty.exe: FileVersion=Release 0.74 (without embedded help) ProductVersion=Release 0.74
+
+C:\Program Files (x86)\WinSCP\WinSCP.exe: FileVersion=5.17.10.11087 ProductVersion=5.17.10.0
+
+C:\Program Files\VideoLAN\VLC\vlc.exe: FileVersion=3.0.20 ProductVersion=3,0,20,0
+
+C:\Program Files (x86)\Notepad++\notepad++.exe: FileVersion=7.95 ProductVersion=7.95
+
+C:\Program Files\Microsoft VS Code\Code.exe: FileVersion=1.85.1 ProductVersion=1.85.1
+
+C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\Code.exe: not found
+
+
+==================== FOLLOW-UP: Startup impact hints - Explorer StartupApproved leftovers (approved entries with no matching Run value) ====================
+Orphan approval entry: Docker Desktop in HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run
+
+Orphan approval entry: AdobePSE20AutoAnalyzer in HKLM:\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run
+
+Orphan approval entry: TeamsMachineUninstallerLocalAppData in HKLM:\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run32
+
+Orphan approval entry: TeamsMachineUninstallerProgramData in HKLM:\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run32
+
+
+==================== FOLLOW-UP 2: nvcontainer.exe Application Error 1000 details (last 30 days) ====================
+Matching events: 89
+
+--- by day
+
+
+Name       Count
+----       -----
+2026-12-15    89
+
+
+
+--- by app/appver/module/modver/exception
+
+
+Count Name                                                                      
+----- ----                                                                      
+   88 nvcontainer.exe, 1.48.3660.2504, nvcontainer.exe, 1.48.3660.2504, c0000409
+    1 LibHWInfo.exe, 0.0.0.0, nvml.dll, 8.17.15.9186, c0000005                  
+
+
+
+--- first and last event
+
+12/15/2026 10:01:42 AM  Faulting application name: LibHWInfo.exe, version: 0.0.0.0, time stamp: 0x67dbb317 | Faulting module name: nvml.dll, version: 8.17.15.9186, time stamp: 0x696f31e8 | Exception code: 0xc0000005 | Fault offset: 0x00000000000ed340 | Faulting process id: 0x4B9C | Faulting application start time: 0x1DD8CA9818FA963 | Faulting application path: C:\Program Files\Tt\Tool\LibHWInfo.exe | Faulting module path: C:\WINDOWS\system32\DriverStore\FileRepository\nvmdi.inf_amd64_210156e74c27f99d\nvml.dll | Report Id: WER-REPORT-ID-1 | Faulting package full name:  | Faulting package-relative application ID: 
+12/15/2026 4:28:22 PM  Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21 | Faulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21 | Exception code: 0xc0000409 | Fault offset: 0x00000000000d9d05 | Faulting process id: 0x3730 | Faulting application start time: 0x1DD8CE379ECD5A2 | Faulting application path: C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe | Faulting module path: C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe | Report Id: WER-REPORT-ID-2 | Faulting package full name:  | Faulting package-relative application ID: 
+
+--- earliest nvcontainer 1000 event in whole Application log (oldest 1 within 365 days)
+
+365d count: 232; oldest: 1/29/2026 1:23:10 PM
+
+
+==================== FOLLOW-UP 2: WER reports for nvcontainer (ReportArchive folder names, ProgramData - read only) ====================
+
+Name                                                                                                            LastWriteTime        
+----                                                                                                            -------------        
+AppCrash_nvcontainer.exe_adc7cf6671a615d36754f29ac693147fd9f05e20_0248a3ee_WER-REPORT-ID-3 12/15/2026 4:28:26 PM
+AppCrash_nvcontainer.exe_adc7cf6671a615d36754f29ac693147fd9f05e20_0248a3ee_WER-REPORT-ID-4 12/15/2026 4:27:30 PM
+AppCrash_nvcontainer.exe_adc7cf6671a615d36754f29ac693147fd9f05e20_0248a3ee_WER-REPORT-ID-5 12/15/2026 4:26:36 PM
+AppCrash_nvcontainer.exe_adc7cf6671a615d36754f29ac693147fd9f05e20_0248a3ee_WER-REPORT-ID-6 12/15/2026 4:25:41 PM
+AppCrash_nvcontainer.exe_adc7cf6671a615d36754f29ac693147fd9f05e20_0248a3ee_WER-REPORT-ID-7 12/15/2026 4:24:47 PM
+
+
+
+
+==================== FOLLOW-UP 2: NVIDIA container services (all) and NVIDIA App files ====================
+
+Name                           DisplayName                    State   StartMode ProcessId
+----                           -----------                    -----   --------- ---------
+FvSvc                          NVIDIA FrameView SDK service   Stopped Manual            0
+nvagent                        Network Virtualization Service Running Manual         4012
+NvContainerLocalSystem         NVIDIA LocalSystem Container   Running Auto           4776
+NVDisplay.ContainerLocalSystem NVIDIA Display Container LS    Running Auto           2472
+
+
+
+
+Name                    ProcessId ParentProcessId CreationDate           CommandLine                                                                                                                                                                                                                                  
+----                    --------- --------------- ------------           -----------                                                                                                                                                                                                                                  
+NVDisplay.Container.exe      2472            1536 12/15/2026 1:45:48 PM                                                                                                                                                                                                                                               
+nvcontainer.exe              4776            1536 12/15/2026 1:45:50 PM                                                                                                                                                                                                                                               
+nvcontainer.exe              3640            4776 12/15/2026 11:13:53 PM                                                                                                                                                                                                                                              
+NVDisplay.Container.exe     21108            2472 12/15/2026 11:13:53 PM                                                                                                                                                                                                                                              
+nvcontainer.exe              4520            4776 12/18/2026 9:40:23 AM  "C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe" -f "C:\ProgramData\NVIDIA Corporation\NVIDIA App\NvContainer\NvContainerUser%d.log" -d "C:\Program Files\NVIDIA Corporation\NvContainer\plugins\User" -r -l 3 -p 30000   -c
+
+
+
+
+==================== FOLLOW-UP 2: SCM 7009/7000 event details ====================
+12/15/2026 1:48:02 PM [7023] The Downloaded Maps Manager service terminated with the following error:  The request is not supported.
+
+12/15/2026 1:41:45 PM [7023] The Update Orchestrator Service service terminated with the following error:  %%2149884192
+
+12/15/2026 1:41:44 PM [7023] The Downloaded Maps Manager service terminated with the following error:  The request is not supported.
+
+12/15/2026 11:33:16 AM [7043] The Windows Update service did not shut down properly after receiving a preshutdown control.
+
+12/15/2026 9:33:31 AM [7000] The Steam Client Service service failed to start due to the following error:  The service did not respond to the start or control request in a timely fashion.
+
+12/15/2026 9:33:31 AM [7009] A timeout was reached (30000 milliseconds) while waiting for the Steam Client Service service to connect.
+
+
+==================== FOLLOW-UP 2: CPU attribution with PID + svchost services (3 x 3 s samples) ====================
+--- sample 1 at 10:06:53
+
+
+Instance      PID CPU_core_pct Services           
+--------      --- ------------ --------           
+svchost#84  25660      12817.8 wuauserv           
+svchost#86  20396        639.1 NetSetupSvc        
+svchost#75   7652        219.4 CDPUserSvc_16fb3a68
+svchost#73  26364        189.6 AppXSvc            
+msmpeng      4972        181.9 WinDefend          
+svchost#74  25404        167.5 wlidsvc            
+svchost#81  16808        148.5 UdkUserSvc_16fb3a68
+wmiprvse#1  23860           95                    
+updater     18092           74                    
+svchost#1    1852         61.7 RpcEptMapper,RpcSs 
+tt rgb plus  5924         45.2                    
+svchost#53  10824         45.2 InstallService     
+
+
+
+--- sample 2 at 10:06:57
+
+
+Instance       PID CPU_core_pct Services          
+--------       --- ------------ --------          
+svchost#73   26364        125.8 AppXSvc           
+updater      18092         96.4                   
+powershell#4  3124         71.6                   
+wmiprvse#1   23860         62.4                   
+msmpeng       4972           51 WinDefend         
+svchost#35    4460         43.8 StateRepository   
+svchost#84   25660         36.6 wuauserv          
+svchost#12    2584         36.6 EventLog          
+svchost#1     1852           35 RpcEptMapper,RpcSs
+libhwinfo    29236         34.5                   
+svchost#53   10824         32.5 InstallService    
+svchost#67   10500           32 TokenBroker       
+
+
+
+--- sample 3 at 10:07:01
+
+
+Instance     PID CPU_core_pct Services          
+--------     --- ------------ --------          
+svchost#73 26364         98.3 AppXSvc           
+updater    18092         97.3                   
+msmpeng     4972         91.6 WinDefend         
+svchost#84 25660         85.9 wuauserv          
+wmiprvse#1 23860         80.2                   
+libhwinfo  29236         32.6                   
+system         4           30                   
+svchost#67 10500         25.9 TokenBroker       
+svchost#1   1852         25.3 RpcEptMapper,RpcSs
+svchost#35  4460         24.8 StateRepository   
+svchost#53 10824         24.3 InstallService    
+claude#2   19324         20.7                   
+
+
+
+Total CPU now: 51.7%
+
+
+==================== FOLLOW-UP 2: servicing / updater processes present ====================
+
+Name                   ProcessId ParentProcessId CreationDate          
+----                   --------- --------------- ------------          
+updater.exe                18092            3096 12/18/2026 9:40:20 AM 
+MoUsoCoreWorker.exe         8740            3900 12/18/2026 9:54:36 AM 
+SearchIndexer.exe          15788            1536 12/18/2026 9:58:39 AM 
+SearchProtocolHost.exe     25408           15788 12/18/2026 9:58:42 AM 
+SearchFilterHost.exe       24816           15788 12/18/2026 9:58:42 AM 
+SearchFilterHost.exe       29704           15788 12/18/2026 9:58:42 AM 
+SearchFilterHost.exe       19888           15788 12/18/2026 10:03:28 AM
+SearchFilterHost.exe       11408           15788 12/18/2026 10:04:23 AM
+TrustedInstaller.exe       25568            1536 12/18/2026 10:05:13 AM
+TiWorker.exe               29940            1720 12/18/2026 10:05:13 AM
+
+
+
+
+==================== FOLLOW-UP 3: updater.exe parent, nvcontainer crash history by day (365d) ====================
+
+
+Name            : svchost.exe
+ProcessId       : 3096
+ParentProcessId : 1536
+CreationDate    : 12/15/2026 1:45:49 PM
+ExecutablePath  : 
+CommandLine     : 
+
+Name            : updater.exe
+ProcessId       : 18092
+ParentProcessId : 3096
+CreationDate    : 12/18/2026 9:40:20 AM
+ExecutablePath  : 
+CommandLine     : 
+
+
+
+
+
+
+Name        : Schedule
+DisplayName : Task Scheduler
+State       : Running
+PathName    : C:\WINDOWS\system32\svchost.exe -k netsvcs -p
+
+
+
+
+
+ProcessId ParentProcessId CreationDate         
+--------- --------------- ------------         
+    18092            3096 12/18/2026 9:40:20 AM
+
+
+
+2026-01-29: 3 crashes, ver 1.48.3660.2504, first 13:23 last 13:42
+2026-01-30: 141 crashes, ver 1.48.3660.2504, first 13:19 last 15:43
+2026-12-15: 88 crashes, ver 1.48.3660.2504, first 12:35 last 16:28
+
+All app crash/hang events 365d by app:
+
+Count Name                     
+----- ----                     
+  232 nvcontainer.exe          
+    2 OpenConsole.exe          
+    1 RzDiagnostic             
+    1 OneDrive.Sync.Service.exe
+    1 LibHWInfo.exe            
+
+
+
+
+==================== FOLLOW-UP 4: which updater.exe (log activity, read-only) ====================
+--- C:\ProgramData\Google\GoogleUpdater
+
+--- C:\Program Files (x86)\Google\GoogleUpdater
+
+FullName                                                          Length LastWriteTime        
+--------                                                          ------ -------------        
+C:\Program Files (x86)\Google\GoogleUpdater\updater.log           488075 12/18/2026 9:46:33 AM
+C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl 726039 12/18/2026 9:46:33 AM
+
+
+
+--- C:\ProgramData\Dropbox
+
+--- C:\Program Files\Dropbox\DropboxUpdater
+
+--- C:\ProgramData\DropboxUpdater
+
+--- C:\Windows\Temp
+
+--- visible task count by root folder (non-admin view)
+
+Count Name                    
+----- ----                    
+  196 Microsoft               
+    6 SoftLanding             
+    6                         
+    1 Agent Activation Runtime
+
+
+
+Task files visible in C:\Windows\System32\Tasks (top-level, non-admin): 
+
+==================== FOLLOW-UP 5: GoogleUpdater log tail + Dropbox updater log ====================
+[17876:10816:1218/094630.436:VERBOSE2:chrome\updater\app\app_server.cc:187] TaskCompleted. Count: 1
+[17876:10816:1218/094630.436:VERBOSE2:chrome\updater\app\app_server_win.cc:369] Completed task, Microsoft::WRL::Module count: 1
+[17876:10816:1218/094633.638:VERBOSE2:chrome\updater\app\app_server.cc:187] TaskCompleted. Count: 0
+[17876:10816:1218/094633.638:VERBOSE2:chrome\updater\app\app_server_win.cc:263] Stop: COM server is shutting down.
+[17876:10816:1218/094633.638:VERBOSE2:chrome\updater\app\app_server_win.cc:369] Completed task, Microsoft::WRL::Module count: 0
+[17876:10816:1218/094633.638:VERBOSE1:chrome\updater\app\app.cc:52] Shutdown: 0
+[17876:10816:1218/094633.638:VERBOSE2:chrome\enterprise_companion\telemetry_logger\telemetry_logger.h:116] Flush
+[17876:21396:1218/094633.638:VERBOSE2:chrome\enterprise_companion\telemetry_logger\telemetry_logger.h:180] Transmit skipped in cool down period.
+[17876:5204:1218/094633.639:VERBOSE1:chrome\updater\prefs.cc:266] Prefs committed.
+[17876:10816:1218/094633.639:VERBOSE1:chrome\updater\prefs.cc:179] ~UpdaterPrefsImpl: C:\Program Files (x86)\Google\GoogleUpdater
+[17876:5204:1218/094633.639:VERBOSE1:chrome\enterprise_companion\telemetry_logger\telemetry_logger.h:142] ~TelemetryLogger
+[17876:3556:1218/094633.641:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[17876:3556:1218/094633.641:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--windows-service) returned 0.
+[26604:22928:1218/094633.648:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[26604:22928:1218/094633.648:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+[4192:7148:1218/094633.654:VERBOSE2:chrome\updater\app\app_server.cc:187] TaskCompleted. Count: 0
+[4192:7148:1218/094633.654:VERBOSE2:chrome\updater\app\app_server_win.cc:263] Stop: COM server is shutting down.
+[4192:7148:1218/094633.654:VERBOSE2:chrome\updater\app\app_server_win.cc:369] Completed task, Microsoft::WRL::Module count: 0
+[4192:7148:1218/094633.654:VERBOSE1:chrome\updater\app\app.cc:52] Shutdown: 0
+[4192:19336:1218/094633.654:VERBOSE1:chrome\updater\prefs.cc:266] Prefs committed.
+[4192:7148:1218/094633.654:VERBOSE1:chrome\updater\prefs.cc:179] ~UpdaterPrefsImpl: C:\Program Files (x86)\Google\GoogleUpdater\160.0.8193.0
+[4192:10060:1218/094633.656:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[4192:10060:1218/094633.656:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--windows-service) returned 0.
+[28080:2924:1218/094633.663:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[28080:2924:1218/094633.663:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+
+
+FullName                                            LastWriteTime         
+--------                                            -------------         
+C:\Program Files\Dropbox\DropboxUpdater\updater.log 12/15/2026 10:38:06 PM
+
+
+
+updater 18092 still running: True; StartTime: 
+
+Timestamp              InstanceName CPU_core_pct
+---------              ------------ ------------
+12/18/2026 10:08:39 AM updater              94.8
+12/18/2026 10:08:42 AM updater              97.7
+
+
+
+
+==================== FOLLOW-UP 6: image paths via QueryFullProcessImageName(PROCESS_QUERY_LIMITED_INFORMATION) for processes WMI could not resolve ====================
+Resolved 5, failed 167 (of 172 processes without WMI ExecutablePath)
+
+Name                               PID Path                                                                                        
+----                               --- ----                                                                                        
+svchost.exe                       8584 <OpenProcess failed: 5>                                                                     
+NisSrv.exe                        6636 <OpenProcess failed: 5>                                                                     
+svchost.exe                       1600 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2112 <OpenProcess failed: 5>                                                                     
+svchost.exe                      10980 <OpenProcess failed: 5>                                                                     
+svchost.exe                      10768 <OpenProcess failed: 5>                                                                     
+svchost.exe                      10404 <OpenProcess failed: 5>                                                                     
+svchost.exe                      10824 <OpenProcess failed: 5>                                                                     
+svchost.exe                      10892 <OpenProcess failed: 5>                                                                     
+DefenderAiPlatformHost.exe       11076 <OpenProcess failed: 5>                                                                     
+svchost.exe                       8788 <OpenProcess failed: 5>                                                                     
+svchost.exe                      10288 <OpenProcess failed: 5>                                                                     
+svchost.exe                       8892 <OpenProcess failed: 5>                                                                     
+svchost.exe                      10500 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2668 <OpenProcess failed: 5>                                                                     
+svchost.exe                       9584 <OpenProcess failed: 5>                                                                     
+svchost.exe                       5328 <OpenProcess failed: 5>                                                                     
+RzChromaStreamServer.exe          1564 <OpenProcess failed: 5>                                                                     
+svchost.exe                       4424 <OpenProcess failed: 5>                                                                     
+svchost.exe                       3900 <OpenProcess failed: 5>                                                                     
+svchost.exe                      10320 <OpenProcess failed: 5>                                                                     
+conhost.exe                       6468 <OpenProcess failed: 5>                                                                     
+RzIoTDeviceManager                6460 <OpenProcess failed: 5>                                                                     
+RzSmartlightingDeviceManager      6496 <OpenProcess failed: 5>                                                                     
+RzWDLDeviceManager                6544 <OpenProcess failed: 5>                                                                     
+conhost.exe                       6532 <OpenProcess failed: 5>                                                                     
+RzDeviceManager                   6336 <OpenProcess failed: 5>                                                                     
+RzChromaConnectServer             6268 <OpenProcess failed: 5>                                                                     
+svchost.exe                      10216 <OpenProcess failed: 5>                                                                     
+RzDiagnostic                      6440 <OpenProcess failed: 5>                                                                     
+conhost.exe                       6380 <OpenProcess failed: 5>                                                                     
+Razer Synapse Service.exe         9900 <OpenProcess failed: 5>                                                                     
+WmiPrvSE.exe                      9716 <OpenProcess failed: 5>                                                                     
+svchost.exe                      10168 <OpenProcess failed: 5>                                                                     
+wlanext.exe                       4644 <OpenProcess failed: 5>                                                                     
+svchost.exe                       7944 <OpenProcess failed: 5>                                                                     
+conhost.exe                       6632 <OpenProcess failed: 5>                                                                     
+conhost.exe                       6568 <OpenProcess failed: 5>                                                                     
+conhost.exe                       6696 <OpenProcess failed: 5>                                                                     
+AggregatorHost.exe                9044 <OpenProcess failed: 5>                                                                     
+svchost.exe                       7352 <OpenProcess failed: 5>                                                                     
+SecurityHealthService.exe        17256 <OpenProcess failed: 5>                                                                     
+SearchIndexer.exe                15788 <OpenProcess failed: 5>                                                                     
+svchost.exe                      18472 <OpenProcess failed: 5>                                                                     
+SearchProtocolHost.exe           25408 <OpenProcess failed: 5>                                                                     
+SearchFilterHost.exe             29704 <OpenProcess failed: 5>                                                                     
+SearchFilterHost.exe             24816 <OpenProcess failed: 5>                                                                     
+svchost.exe                      20396 <OpenProcess failed: 5>                                                                     
+WmiPrvSE.exe                      5388 <OpenProcess failed: 5>                                                                     
+OfficeClickToRun.exe              5624 <OpenProcess failed: 5>                                                                     
+svchost.exe                      14320 <OpenProcess failed: 5>                                                                     
+MoUsoCoreWorker.exe               8740 <OpenProcess failed: 5>                                                                     
+svchost.exe                      27140 <OpenProcess failed: 5>                                                                     
+svchost.exe                      26692 <OpenProcess failed: 5>                                                                     
+svchost.exe                      28892 <OpenProcess failed: 5>                                                                     
+gamingservicesnet.exe            25988 <OpenProcess failed: 5>                                                                     
+gamingservices.exe               14068 <OpenProcess failed: 5>                                                                     
+svchost.exe                       7544 <OpenProcess failed: 5>                                                                     
+svchost.exe                      19444 <OpenProcess failed: 5>                                                                     
+SearchFilterHost.exe             19888 <OpenProcess failed: 5>                                                                     
+VSSVC.exe                        26376 <OpenProcess failed: 5>                                                                     
+SearchFilterHost.exe             11408 <OpenProcess failed: 5>                                                                     
+svchost.exe                      25660 <OpenProcess failed: 5>                                                                     
+svchost.exe                       9928 <OpenProcess failed: 5>                                                                     
+svchost.exe                      11500 <OpenProcess failed: 5>                                                                     
+svchost.exe                      26364 <OpenProcess failed: 5>                                                                     
+svchost.exe                      25404 <OpenProcess failed: 5>                                                                     
+WmiPrvSE.exe                     23860 <OpenProcess failed: 5>                                                                     
+svchost.exe                      15696 <OpenProcess failed: 5>                                                                     
+svchost.exe                      17892 <OpenProcess failed: 5>                                                                     
+svchost.exe                      15844 <OpenProcess failed: 5>                                                                     
+cowork-svc.exe                   23272 <OpenProcess failed: 5>                                                                     
+vmcompute.exe                    19240 <OpenProcess failed: 5>                                                                     
+updater.exe                      18092 <OpenProcess failed: 5>                                                                     
+NVDisplay.Container.exe          21108 <OpenProcess failed: 5>                                                                     
+svchost.exe                      18232 <OpenProcess failed: 5>                                                                     
+svchost.exe                      11696 <OpenProcess failed: 5>                                                                     
+svchost.exe                      20472 <OpenProcess failed: 5>                                                                     
+winlogon.exe                     15524 <OpenProcess failed: 5>                                                                     
+csrss.exe                        17668 <OpenProcess failed: 5>                                                                     
+fontdrvhost.exe                  26504 <OpenProcess failed: 5>                                                                     
+nvcontainer.exe                   3640 <OpenProcess failed: 5>                                                                     
+dwm.exe                           9536 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2796 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2784 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2804 <OpenProcess failed: 5>                                                                     
+Memory Compression                3024 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2812 <OpenProcess failed: 5>                                                                     
+NVDisplay.Container.exe           2472 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2464 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2540 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2676 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2584 <OpenProcess failed: 5>                                                                     
+svchost.exe                       3400 <OpenProcess failed: 5>                                                                     
+svchost.exe                       3300 <OpenProcess failed: 5>                                                                     
+svchost.exe                       3428 <OpenProcess failed: 5>                                                                     
+svchost.exe                       3704 <OpenProcess failed: 5>                                                                     
+CTAudSvc.exe                      3568 <OpenProcess failed: 5>                                                                     
+svchost.exe                       3080 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2980 <OpenProcess failed: 5>                                                                     
+svchost.exe                       3096 <OpenProcess failed: 5>                                                                     
+svchost.exe                       3216 <OpenProcess failed: 5>                                                                     
+svchost.exe                       3208 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2220 <OpenProcess failed: 5>                                                                     
+wininit.exe                       1412 <OpenProcess failed: 5>                                                                     
+csrss.exe                         1320 <OpenProcess failed: 5>                                                                     
+services.exe                      1536 <OpenProcess failed: 5>                                                                     
+lsass.exe                         1588 <OpenProcess failed: 5>                                                                     
+LsaIso.exe                        1568 <OpenProcess failed: 5>                                                                     
+System                               4 <OpenProcess failed: 5>                                                                     
+conhost.exe                       6344 <OpenProcess failed: 5>                                                                     
+Secure System                      288 <OpenProcess failed: 5>                                                                     
+smss.exe                          1016 <OpenProcess failed: 5>                                                                     
+Registry                           328 <OpenProcess failed: 5>                                                                     
+svchost.exe                       1664 <OpenProcess failed: 5>                                                                     
+svchost.exe                       1164 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2096 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2168 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2136 <OpenProcess failed: 5>                                                                     
+fontdrvhost.exe                   1760 <OpenProcess failed: 5>                                                                     
+svchost.exe                       1720 <OpenProcess failed: 5>                                                                     
+svchost.exe                       1852 <OpenProcess failed: 5>                                                                     
+svchost.exe                       1032 <OpenProcess failed: 5>                                                                     
+svchost.exe                       1904 <OpenProcess failed: 5>                                                                     
+svchost.exe                       3860 <OpenProcess failed: 5>                                                                     
+WMIRegistrationService.exe        4992 <OpenProcess failed: 5>                                                                     
+MsMpEng.exe                       4972 <OpenProcess failed: 5>                                                                     
+svchost.exe                       5008 <OpenProcess failed: 5>                                                                     
+svchost.exe                       5028 <OpenProcess failed: 5>                                                                     
+svchost.exe                       5016 <OpenProcess failed: 5>                                                                     
+GameManagerService.exe            4908 <OpenProcess failed: 5>                                                                     
+logi_lamparray_service.AMD64.exe  4876 <OpenProcess failed: 5>                                                                     
+RzSDKService.exe                  4916 <OpenProcess failed: 5>                                                                     
+wslservice.exe                    4956 <OpenProcess failed: 5>                                                                     
+VSSrv.exe                         4924 <OpenProcess failed: 5>                                                                     
+MpDefenderCoreService.exe         5044 <OpenProcess failed: 5>                                                                     
+RzBTLEManager                     6180 <OpenProcess failed: 5>                                                                     
+RzAppManager                      6016 <OpenProcess failed: 5>                                                                     
+RzChromaConnectManager            6232 <OpenProcess failed: 5>                                                                     
+conhost.exe                       6260 <OpenProcess failed: 5>                                                                     
+conhost.exe                       6252 <OpenProcess failed: 5>                                                                     
+jhi_service.exe                   4336 <OpenProcess failed: 5>                                                                     
+svchost.exe                       5052 <OpenProcess failed: 5>                                                                     
+svchost.exe                       5576 <OpenProcess failed: 5>                                                                     
+svchost.exe                       6112 <OpenProcess failed: 5>                                                                     
+dasHost.exe                       5828 <OpenProcess failed: 5>                                                                     
+DbxSvc.exe                        4720 <OpenProcess failed: 5>                                                                     
+svchost.exe                       4652 <OpenProcess failed: 5>                                                                     
+svchost.exe                       3388 <OpenProcess failed: 5>                                                                     
+nvcontainer.exe                   4776 <OpenProcess failed: 5>                                                                     
+svchost.exe                       4764 <OpenProcess failed: 5>                                                                     
+svchost.exe                       4128 <OpenProcess failed: 5>                                                                     
+svchost.exe                       3696 <OpenProcess failed: 5>                                                                     
+spoolsv.exe                       4244 <OpenProcess failed: 5>                                                                     
+svchost.exe                       4460 <OpenProcess failed: 5>                                                                     
+svchost.exe                       4388 <OpenProcess failed: 5>                                                                     
+RzSDKServer.exe                   4804 <OpenProcess failed: 5>                                                                     
+svchost.exe                       3868 <OpenProcess failed: 5>                                                                     
+svchost.exe                       4812 <OpenProcess failed: 5>                                                                     
+CtxSvc32.exe                      4752 <OpenProcess failed: 5>                                                                     
+svchost.exe                       4856 <OpenProcess failed: 5>                                                                     
+RazerCentralService.exe           4792 <OpenProcess failed: 5>                                                                     
+ControlServer.exe                 4784 <OpenProcess failed: 5>                                                                     
+svchost.exe                       4772 <OpenProcess failed: 5>                                                                     
+svchost.exe                       4012 <OpenProcess failed: 5>                                                                     
+svchost.exe                       2704 <OpenProcess failed: 5>                                                                     
+System Idle Process                  0 <OpenProcess failed: 87>                                                                    
+TabTip.exe                       15972 C:\Program Files\Common Files\microsoft shared\ink\TabTip.exe                               
+LibHWInfo.exe                    29236 C:\Program Files\Tt\Tool\LibHWInfo.exe                                                      
+TT RGB Plus.exe                   5924 C:\Program Files\Tt\TT RGB Plus\TT RGB Plus.exe                                             
+DefenderSessionHelper.exe        14580 C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26110.10-0\DefenderSessionHelper.exe
+
+
+
+
+==================== FOLLOW-UP 7: Secure Boot state/servicing (registry, read-only) + Resizable BAR via nvidia-smi ====================
+--- HKLM:\SYSTEM\CurrentControlSet\Control\SecureBoot\State
+  UEFISecureBootEnabled = 0
+--- HKLM:\SYSTEM\CurrentControlSet\Control\SecureBoot
+  AvailableUpdates = 0
+--- HKLM:\SYSTEM\CurrentControlSet\Control\SecureBoot\Servicing
+  WindowsUEFICA2023Capable = 0
+  UEFICA2023Status = NotStarted
+  BucketHash = 9e8b3a389a90eec27aeae239c224d7b369244106cc144c4d3f4a2e6a11e52b25
+  ConfidenceLevel = High Confidence
+  SecureBootTelemetryState = 4
+  TaskState = 13
+  LastParsedBucketDataVersion = 28
+  ConfidenceUpdateType = 22852
+  LastTelemetrySendTime = 134,7,25,25,6,143,221,1
+  LastFirmwareFreezeStateAtTaskStart = 13
+Confirm-SecureBootUEFI FAILED: Unable to set proper privileges. Access was denied.
+Secure Boot events (Microsoft-Windows-TPM-WMI 1795-1808, System, 30d):
+
+Count Name
+----- ----
+    2 1801
+
+
+
+12/15/2026 12:39:13 PM [1801] Updated Secure Boot certificates are available on this device but have not yet been applied to the firmware. Review the published guidance to complete the update and maintain full protection. This device signature information is included here. DeviceAttributes: BaseBoardManufacturer:Micro-Star Inter
+12/15/2026 9:26:01 AM [1801] Updated Secure Boot certificates are available on this device but have not yet been applied to the firmware. Review the published guidance to complete the update and maintain full protection. This device signature information is included here. DeviceAttributes: BaseBoardManufacturer:Micro-Star Inter
+
+--- nvidia-smi BAR1 / PCIe
+name, driver_version, pcie.link.gen.current, pcie.link.gen.max, pcie.link.width.current, pcie.link.width.max, memory.total [MiB]
+NVIDIA GeForce RTX 3080, 621.47, 1, 3, 8, 16, 10240 MiB
+
+    FB Memory Usage
+        Total                                          : 10240 MiB
+    BAR1 Memory Usage
+        Total                                          : 256 MiB
+        Total                                          : N/A
+
+
+==================== FOLLOW-UP 8: devices behind CPU PEG ports (1901 x16, 1905 x8) via Get-PnpDeviceProperty ====================
+--- Intel(R) PCIe Controller (x8) - 1905  [PCI\VEN_8086&DEV_1905&SUBSYS_7C711462&REV_05\3&11583659&0&09]
+    child: Renesas USB 3.0 eXtensible Host Controller - 1.0 (Microsoft) [PCI\VEN_1912&DEV_0014&SUBSYS_00141912&REV_03\4&1739eedf&0&0009]
+--- Intel(R) PCIe Controller (x16) - 1901  [PCI\VEN_8086&DEV_1901&SUBSYS_7C711462&REV_05\3&11583659&0&08]
+    child: NVIDIA GeForce RTX 3080 [PCI\VEN_10DE&DEV_2206&SUBSYS_38921462&REV_A1\4&2980a2f1&0&0008]
+    child: High Definition Audio Controller [PCI\VEN_10DE&DEV_1AEF&SUBSYS_38921462&REV_A1\4&2980a2f1&0&0108]

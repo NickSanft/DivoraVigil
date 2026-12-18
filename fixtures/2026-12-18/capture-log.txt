@@ -1,0 +1,5 @@
+﻿Capture started 2026-12-18T10:46:49.0074062-06:00 (not elevated)
+wevtutil System -> exit 0 
+wevtutil Application -> exit 0 
+wevtutil Setup -> exit 0 
+wevtutil Microsoft-Windows-Kernel-PnP/Configuration -> exit 0 

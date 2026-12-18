@@ -1,0 +1,322 @@
+﻿[
+    {
+        "Pid":  0,
+        "Name":  "System Idle Process",
+        "PctOfOneThread":  1841.7,
+        "WorkingSetMB":  0,
+        "PrivateMB":  0,
+        "Handles":  0
+    },
+    {
+        "Pid":  18092,
+        "Name":  "updater.exe",
+        "PctOfOneThread":  102.3,
+        "WorkingSetMB":  5,
+        "PrivateMB":  2,
+        "Handles":  119
+    },
+    {
+        "Pid":  29236,
+        "Name":  "LibHWInfo.exe",
+        "PctOfOneThread":  22.7,
+        "WorkingSetMB":  87,
+        "PrivateMB":  59,
+        "Handles":  395
+    },
+    {
+        "Pid":  5924,
+        "Name":  "TT RGB Plus.exe",
+        "PctOfOneThread":  13.9,
+        "WorkingSetMB":  135,
+        "PrivateMB":  89,
+        "Handles":  1161
+    },
+    {
+        "Pid":  7712,
+        "Name":  "claude.exe",
+        "PctOfOneThread":  12.8,
+        "WorkingSetMB":  497,
+        "PrivateMB":  417,
+        "Handles":  516
+    },
+    {
+        "Pid":  4,
+        "Name":  "System",
+        "PctOfOneThread":  7.3,
+        "WorkingSetMB":  23,
+        "PrivateMB":  0,
+        "Handles":  5474
+    },
+    {
+        "Pid":  19324,
+        "Name":  "claude.exe",
+        "PctOfOneThread":  7.3,
+        "WorkingSetMB":  151,
+        "PrivateMB":  222,
+        "Handles":  758
+    },
+    {
+        "Pid":  9900,
+        "Name":  "Razer Synapse Service.exe",
+        "PctOfOneThread":  6.7,
+        "WorkingSetMB":  248,
+        "PrivateMB":  148,
+        "Handles":  3747
+    },
+    {
+        "Pid":  28324,
+        "Name":  "CefSharp.BrowserSubprocess.exe",
+        "PctOfOneThread":  5.5,
+        "WorkingSetMB":  135,
+        "PrivateMB":  86,
+        "Handles":  1532
+    },
+    {
+        "Pid":  3428,
+        "Name":  "svchost.exe",
+        "PctOfOneThread":  4.1,
+        "WorkingSetMB":  20,
+        "PrivateMB":  4,
+        "Handles":  451
+    },
+    {
+        "Pid":  20796,
+        "Name":  "claude.exe",
+        "PctOfOneThread":  2.2,
+        "WorkingSetMB":  321,
+        "PrivateMB":  157,
+        "Handles":  1531
+    },
+    {
+        "Pid":  2472,
+        "Name":  "NVDisplay.Container.exe",
+        "PctOfOneThread":  1.4,
+        "WorkingSetMB":  65,
+        "PrivateMB":  30,
+        "Handles":  600
+    },
+    {
+        "Pid":  12208,
+        "Name":  "WmiPrvSE.exe",
+        "PctOfOneThread":  1.2,
+        "WorkingSetMB":  45,
+        "PrivateMB":  18,
+        "Handles":  733
+    },
+    {
+        "Pid":  13792,
+        "Name":  "claude.exe",
+        "PctOfOneThread":  1.2,
+        "WorkingSetMB":  229,
+        "PrivateMB":  265,
+        "Handles":  230
+    },
+    {
+        "Pid":  20396,
+        "Name":  "svchost.exe",
+        "PctOfOneThread":  1.2,
+        "WorkingSetMB":  10,
+        "PrivateMB":  2,
+        "Handles":  124
+    },
+    {
+        "Pid":  11436,
+        "Name":  "chrome.exe",
+        "PctOfOneThread":  1.2,
+        "WorkingSetMB":  346,
+        "PrivateMB":  208,
+        "Handles":  2027
+    },
+    {
+        "Pid":  20092,
+        "Name":  "powershell.exe",
+        "PctOfOneThread":  1.1,
+        "WorkingSetMB":  194,
+        "PrivateMB":  164,
+        "Handles":  856
+    },
+    {
+        "Pid":  11136,
+        "Name":  "Razer Synapse Service Process.exe",
+        "PctOfOneThread":  0.9,
+        "WorkingSetMB":  67,
+        "PrivateMB":  40,
+        "Handles":  941
+    },
+    {
+        "Pid":  11876,
+        "Name":  "CefSharp.BrowserSubprocess.exe",
+        "PctOfOneThread":  0.8,
+        "WorkingSetMB":  33,
+        "PrivateMB":  17,
+        "Handles":  483
+    },
+    {
+        "Pid":  22500,
+        "Name":  "chrome.exe",
+        "PctOfOneThread":  0.8,
+        "WorkingSetMB":  558,
+        "PrivateMB":  485,
+        "Handles":  703
+    },
+    {
+        "Pid":  22968,
+        "Name":  "jetbrains-toolbox.exe",
+        "PctOfOneThread":  0.6,
+        "WorkingSetMB":  329,
+        "PrivateMB":  325,
+        "Handles":  1375
+    },
+    {
+        "Pid":  5388,
+        "Name":  "WmiPrvSE.exe",
+        "PctOfOneThread":  0.6,
+        "WorkingSetMB":  23,
+        "PrivateMB":  8,
+        "Handles":  225
+    },
+    {
+        "Pid":  6404,
+        "Name":  "GitHubDesktop.exe",
+        "PctOfOneThread":  0.6,
+        "WorkingSetMB":  108,
+        "PrivateMB":  38,
+        "Handles":  878
+    },
+    {
+        "Pid":  1536,
+        "Name":  "services.exe",
+        "PctOfOneThread":  0.6,
+        "WorkingSetMB":  21,
+        "PrivateMB":  7,
+        "Handles":  982
+    },
+    {
+        "Pid":  13820,
+        "Name":  "chrome.exe",
+        "PctOfOneThread":  0.5,
+        "WorkingSetMB":  57,
+        "PrivateMB":  25,
+        "Handles":  465
+    },
+    {
+        "Pid":  4972,
+        "Name":  "MsMpEng.exe",
+        "PctOfOneThread":  0.5,
+        "WorkingSetMB":  398,
+        "PrivateMB":  429,
+        "Handles":  1125
+    },
+    {
+        "Pid":  15180,
+        "Name":  "jetbrainsd.exe",
+        "PctOfOneThread":  0.5,
+        "WorkingSetMB":  98,
+        "PrivateMB":  124,
+        "Handles":  388
+    },
+    {
+        "Pid":  5008,
+        "Name":  "svchost.exe",
+        "PctOfOneThread":  0.3,
+        "WorkingSetMB":  32,
+        "PrivateMB":  16,
+        "Handles":  614
+    },
+    {
+        "Pid":  9584,
+        "Name":  "svchost.exe",
+        "PctOfOneThread":  0.3,
+        "WorkingSetMB":  36,
+        "PrivateMB":  13,
+        "Handles":  516
+    },
+    {
+        "Pid":  9888,
+        "Name":  "Razer Central.exe",
+        "PctOfOneThread":  0.3,
+        "WorkingSetMB":  159,
+        "PrivateMB":  136,
+        "Handles":  1483
+    },
+    {
+        "Pid":  6532,
+        "Name":  "conhost.exe",
+        "PctOfOneThread":  0.2,
+        "WorkingSetMB":  11,
+        "PrivateMB":  2,
+        "Handles":  143
+    },
+    {
+        "Pid":  4876,
+        "Name":  "logi_lamparray_service.AMD64.exe",
+        "PctOfOneThread":  0.2,
+        "WorkingSetMB":  15,
+        "PrivateMB":  4,
+        "Handles":  190
+    },
+    {
+        "Pid":  4908,
+        "Name":  "GameManagerService.exe",
+        "PctOfOneThread":  0.2,
+        "WorkingSetMB":  128,
+        "PrivateMB":  97,
+        "Handles":  2940
+    },
+    {
+        "Pid":  14968,
+        "Name":  "msedgewebview2.exe",
+        "PctOfOneThread":  0.2,
+        "WorkingSetMB":  122,
+        "PrivateMB":  32,
+        "Handles":  1267
+    },
+    {
+        "Pid":  2524,
+        "Name":  "chrome.exe",
+        "PctOfOneThread":  0.2,
+        "WorkingSetMB":  187,
+        "PrivateMB":  117,
+        "Handles":  398
+    },
+    {
+        "Pid":  15564,
+        "Name":  "claude.exe",
+        "PctOfOneThread":  0.2,
+        "WorkingSetMB":  73,
+        "PrivateMB":  22,
+        "Handles":  441
+    },
+    {
+        "Pid":  4784,
+        "Name":  "ControlServer.exe",
+        "PctOfOneThread":  0.2,
+        "WorkingSetMB":  11,
+        "PrivateMB":  2,
+        "Handles":  192
+    },
+    {
+        "Pid":  21716,
+        "Name":  "GitHubDesktop.exe",
+        "PctOfOneThread":  0.2,
+        "WorkingSetMB":  110,
+        "PrivateMB":  120,
+        "Handles":  647
+    },
+    {
+        "Pid":  6344,
+        "Name":  "conhost.exe",
+        "PctOfOneThread":  0.2,
+        "WorkingSetMB":  11,
+        "PrivateMB":  2,
+        "Handles":  143
+    },
+    {
+        "Pid":  1852,
+        "Name":  "svchost.exe",
+        "PctOfOneThread":  0.2,
+        "WorkingSetMB":  21,
+        "PrivateMB":  10,
+        "Handles":  1590
+    }
+]

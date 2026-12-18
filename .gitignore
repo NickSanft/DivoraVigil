@@ -1,0 +1,14 @@
+# Machine-identifying evidence (serials, user paths, event logs). Scrubbed fixtures live in fixtures/ proper.
+fixtures/raw/
+
+# Build output
+target/
+desktop/dist/
+desktop/node_modules/
+sensors/bin/
+sensors/obj/
+
+# Local
+*.log
+.env
+tools/

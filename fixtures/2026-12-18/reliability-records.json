@@ -1,0 +1,1829 @@
+﻿[
+    {
+        "TimeGenerated":  "\/Date(1797610169447)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Xbox Service",
+        "EventIdentifier":  1033,
+        "Message":  "Windows Installer installed the product. Product Name: Xbox Service. Product Version: 4.0.305.0. Product Language: 1033. Manufacturer: Microsoft Corporation. Installation success or error status: 0.",
+        "RecordNumber":  18829,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797610138184)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "9MWPM2CQNLHN-Microsoft.GamingServices",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: 9MWPM2CQNLHN-Microsoft.GamingServices",
+        "RecordNumber":  9793,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797610038494)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "9NBLGGH4NNS1-Microsoft.DesktopAppInstaller",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: 9NBLGGH4NNS1-Microsoft.DesktopAppInstaller",
+        "RecordNumber":  9762,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797610034811)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "9NKRJ3SJ9SDG-Microsoft.WindowsAppRuntime.1.8",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: 9NKRJ3SJ9SDG-Microsoft.WindowsAppRuntime.1.8",
+        "RecordNumber":  9760,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797609519278)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Office 16 Click-to-Run Extensibility Component",
+        "EventIdentifier":  1035,
+        "Message":  "Windows Installer reconfigured the product. Product Name: Office 16 Click-to-Run Extensibility Component. Product Version: 16.0.20625.20232. Product Language: 0. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.",
+        "RecordNumber":  18803,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797609506119)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Office 16 Click-to-Run Extensibility Component",
+        "EventIdentifier":  1035,
+        "Message":  "Windows Installer reconfigured the product. Product Name: Office 16 Click-to-Run Extensibility Component. Product Version: 16.0.20625.20232. Product Language: 0. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.",
+        "RecordNumber":  18796,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797609469075)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.58.0) - Current Channel (Broad)",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.58.0) - Current Channel (Broad)",
+        "RecordNumber":  9741,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797609447913)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Office 16 Click-to-Run Licensing Component",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Office 16 Click-to-Run Licensing Component. Product Version: 16.0.19029.20184. Product Language: 0. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18790,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797609388152)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft Visual C++ 2022 X86 Additional Runtime - 14.50.35719",
+        "EventIdentifier":  1033,
+        "Message":  "Windows Installer installed the product. Product Name: Microsoft Visual C++ 2022 X86 Additional Runtime - 14.50.35719. Product Version: 14.50.35719. Product Language: 1033. Manufacturer: Microsoft Corporation. Installation success or error status: 0.",
+        "RecordNumber":  18780,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797609381727)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.50.35719",
+        "EventIdentifier":  1038,
+        "Message":  "Windows Installer requires a system restart. Product Name: Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.50.35719. Product Version: 14.50.35719. Product Language: 1033. Manufacturer: Microsoft Corporation. Type of System Restart: 2. Reason for Restart: 1.",
+        "RecordNumber":  18756,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797609381726)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.50.35719",
+        "EventIdentifier":  1033,
+        "Message":  "Windows Installer installed the product. Product Name: Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.50.35719. Product Version: 14.50.35719. Product Language: 1033. Manufacturer: Microsoft Corporation. Installation success or error status: 0.",
+        "RecordNumber":  18755,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797609344566)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft Visual C++ 2022 X64 Additional Runtime - 14.50.35719",
+        "EventIdentifier":  1033,
+        "Message":  "Windows Installer installed the product. Product Name: Microsoft Visual C++ 2022 X64 Additional Runtime - 14.50.35719. Product Version: 14.50.35719. Product Language: 1033. Manufacturer: Microsoft Corporation. Installation success or error status: 0.",
+        "RecordNumber":  18685,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797609340389)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.50.35719",
+        "EventIdentifier":  1038,
+        "Message":  "Windows Installer requires a system restart. Product Name: Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.50.35719. Product Version: 14.50.35719. Product Language: 1033. Manufacturer: Microsoft Corporation. Type of System Restart: 2. Reason for Restart: 1.",
+        "RecordNumber":  18675,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797609340388)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.50.35719",
+        "EventIdentifier":  1033,
+        "Message":  "Windows Installer installed the product. Product Name: Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.50.35719. Product Version: 14.50.35719. Product Language: 1033. Manufacturer: Microsoft Corporation. Installation success or error status: 0.",
+        "RecordNumber":  18674,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797609065383)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.57.0) - Current Channel (Broad)",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.57.0) - Current Channel (Broad)",
+        "RecordNumber":  9729,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797608486691)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: 9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "RecordNumber":  9720,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797393815179)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "Update for Windows Security platform - KB5007651 (Version 10.0.29700.1004) - Current Channel (Staged)",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: Update for Windows Security platform - KB5007651 (Version 10.0.29700.1004) - Current Channel (Staged)",
+        "RecordNumber":  9683,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797393808284)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.20.0) - Current Channel (Broad)",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.20.0) - Current Channel (Broad)",
+        "RecordNumber":  9681,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797386888428)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: 9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "RecordNumber":  9665,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797386570300)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: 9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "RecordNumber":  9661,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797386128686)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: 9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "RecordNumber":  9657,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797385634777)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: 9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "RecordNumber":  9648,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797380208609)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "vs_FileTracker_Singleton",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: vs_FileTracker_Singleton. Product Version: 16.10.31303. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18180,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797380203659)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft Visual Studio Setup Configuration",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Microsoft Visual Studio Setup Configuration. Product Version: 3.6.2122.36397. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18174,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797380201979)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft Visual Studio Setup WMI Provider",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Microsoft Visual Studio Setup WMI Provider. Product Version: 3.6.2122.36397. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18168,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797380197849)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Universal CRT Redistributable",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Universal CRT Redistributable. Product Version: 10.0.26624. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18162,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797380187959)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft Visual C++ 2019 X86 Debug Runtime - 14.29.30139",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Microsoft Visual C++ 2019 X86 Debug Runtime - 14.29.30139. Product Version: 14.29.30139. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18156,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797380184812)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft Visual C++ 2019 X64 Debug Runtime - 14.29.30139",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Microsoft Visual C++ 2019 X64 Debug Runtime - 14.29.30139. Product Version: 14.29.30139. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18150,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797380167111)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "vcpp_crt.redist.clickonce",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: vcpp_crt.redist.clickonce. Product Version: 14.29.30139. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18141,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375287350)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Application Verifier x64 External Package",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Application Verifier x64 External Package. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft. Removal success or error status: 0.",
+        "RecordNumber":  18091,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375278215)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Kits Configuration Installer",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Kits Configuration Installer. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft. Removal success or error status: 0.",
+        "RecordNumber":  18085,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375276569)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows App Certification Kit SupportedApiList x86",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows App Certification Kit SupportedApiList x86. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18079,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375275374)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows App Certification Kit x64",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows App Certification Kit x64. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18073,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375253394)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows App Certification Kit Native Components",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows App Certification Kit Native Components. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18067,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375246838)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK EULA",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK EULA. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporations. Removal success or error status: 0.",
+        "RecordNumber":  18061,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375245471)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "MSI Development Tools",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: MSI Development Tools. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18055,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375244171)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Signing Tools",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Signing Tools. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18049,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375239907)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18043,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375236084)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK for Windows Store Apps",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK for Windows Store Apps. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18037,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375233463)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK for Windows Store Apps Metadata",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK for Windows Store Apps Metadata. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18031,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375231826)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK for Windows Store Apps Tools",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK for Windows Store Apps Tools. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18025,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375220152)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Modern Versioned Developer Tools",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Modern Versioned Developer Tools. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18019,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375217846)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Modern Non-Versioned Developer Tools",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Modern Non-Versioned Developer Tools. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18013,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375215739)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "WinAppDeploy",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: WinAppDeploy. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18007,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375213018)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK for Windows Store Managed Apps Libs",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK for Windows Store Managed Apps Libs. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  18001,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375211364)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK for Windows Store Apps Contracts",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK for Windows Store Apps Contracts. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17995,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375209851)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Facade Windows WinMD Versioned",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Facade Windows WinMD Versioned. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17989,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375208087)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Universal General MIDI DLS Extension SDK",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Universal General MIDI DLS Extension SDK. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17983,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375206652)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Universal CRT Redistributable",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Universal CRT Redistributable. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17977,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375201774)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Universal CRT Headers Libraries and Sources",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Universal CRT Headers Libraries and Sources. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17971,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375181446)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Universal CRT Tools x86",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Universal CRT Tools x86. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17965,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375180388)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Universal CRT Tools x64",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Universal CRT Tools x64. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17959,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375179164)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "WinRT Intellisense UAP - en-us",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: WinRT Intellisense UAP - en-us. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17953,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375176174)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "WinRT Intellisense Mobile - en-us",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: WinRT Intellisense Mobile - en-us. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17947,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375174860)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "WinRT Intellisense Desktop - en-us",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: WinRT Intellisense Desktop - en-us. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17941,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375170425)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "WinRT Intellisense IoT - en-us",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: WinRT Intellisense IoT - en-us. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17935,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375169305)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "WinRT Intellisense PPI - en-us",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: WinRT Intellisense PPI - en-us. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17929,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375168052)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows IoT Extension SDK Contracts",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows IoT Extension SDK Contracts. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17923,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375166728)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows IoT Extension SDK",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows IoT Extension SDK. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17917,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375165274)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows Team Extension SDK",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows Team Extension SDK. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17911,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375163689)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows Team Extension SDK Contracts",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows Team Extension SDK Contracts. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17905,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375162619)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows Mobile Extension SDK Contracts",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows Mobile Extension SDK Contracts. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17898,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375161402)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows Mobile Extension SDK",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows Mobile Extension SDK. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17893,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375158872)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Universal CRT Extension SDK",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Universal CRT Extension SDK. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17887,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375157558)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows Desktop Extension SDK Contracts",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows Desktop Extension SDK Contracts. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17881,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375156145)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows Desktop Extension SDK",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows Desktop Extension SDK. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17875,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375154910)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK for Windows Store Apps Headers",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK for Windows Store Apps Headers. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17869,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375027012)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK for Windows Store Apps Libs",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK for Windows Store Apps Libs. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17863,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375000098)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Redistributables",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Redistributables. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17857,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374997788)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK DirectX x86 Remote",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK DirectX x86 Remote. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17851,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374994690)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK DirectX x64 Remote",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK DirectX x64 Remote. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17845,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374991302)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK for Windows Store Apps DirectX x86 Remote",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK for Windows Store Apps DirectX x86 Remote. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17839,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374989054)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "WinRT Intellisense UAP - Other Languages",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: WinRT Intellisense UAP - Other Languages. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17833,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374975464)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "WinRT Intellisense Desktop - Other Languages",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: WinRT Intellisense Desktop - Other Languages. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17827,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374956073)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "WinRT Intellisense IoT - Other Languages",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: WinRT Intellisense IoT - Other Languages. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17818,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374954210)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "WinRT Intellisense PPI - Other Languages",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: WinRT Intellisense PPI - Other Languages. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17812,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374953096)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Desktop Headers x86",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Desktop Headers x86. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17806,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374889509)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Desktop Libs x86",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Desktop Libs x86. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17798,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374872627)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Desktop Tools x86",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Desktop Tools x86. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17792,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374866138)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Desktop Headers x64",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Desktop Headers x64. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17786,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374864631)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Desktop Libs x64",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Desktop Libs x64. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17780,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374850101)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Desktop Tools x64",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Desktop Tools x64. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17774,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374844818)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Desktop Headers arm",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Desktop Headers arm. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17768,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374843303)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Desktop Libs arm",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Desktop Libs arm. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17761,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374816131)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Epic Online Services",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Epic Online Services. Product Version: 2.0.28.0. Product Language: 1033. Manufacturer: Epic Games, Inc.. Removal success or error status: 0.",
+        "RecordNumber":  17755,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374663310)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "SDK ARM Additions",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: SDK ARM Additions. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17748,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374660954)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK ARM Desktop Tools",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK ARM Desktop Tools. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17742,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374657215)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "SDK ARM Redistributables",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: SDK ARM Redistributables. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17736,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374655501)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Desktop Tools arm64",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Desktop Tools arm64. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17730,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374649336)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Desktop Headers arm64",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Desktop Headers arm64. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17724,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797374647513)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Windows SDK Desktop Libs arm64",
+        "EventIdentifier":  1034,
+        "Message":  "Windows Installer removed the product. Product Name: Windows SDK Desktop Libs arm64. Product Version: 10.1.19041.685. Product Language: 1033. Manufacturer: Microsoft Corporation. Removal success or error status: 0.",
+        "RecordNumber":  17718,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797373702442)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3730\r\nFaulting application start time: 0x1DD8CE379ECD5A2\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: WER-REPORT-ID-2\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17687,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797373645783)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x471C\r\nFaulting application start time: 0x1DD8CE35910299C\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 5ccdf879-964f-4fa9-b848-a2b6ea88a09f\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17685,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797373591157)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4F80\r\nFaulting application start time: 0x1DD8CE3383F2ED2\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 42c560d2-232f-412e-bae7-df5f08cfc498\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17683,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797373535754)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x1CC8\r\nFaulting application start time: 0x1DD8CE31821A8A7\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 09eef8f8-03d5-4dcd-b1af-308f4ea46817\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17681,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797373481870)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x35A8\r\nFaulting application start time: 0x1DD8CE2F5DB9EBC\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 849e06a1-ba1e-4506-b725-782e3978fa74\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17679,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797373424279)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3C4C\r\nFaulting application start time: 0x1DD8CE2D24CFF67\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 4003e058-e5ca-4994-9ea6-caa196a09e07\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17677,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797373361311)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4CAC\r\nFaulting application start time: 0x1DD8CE2A26CED1C\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 645429dc-71c2-417e-9015-a13fcaa62b14\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17675,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797373280672)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x58CC\r\nFaulting application start time: 0x1DD8CE267E5FD52\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 6faf0331-cd76-4330-b9f7-29328c2c5bcd\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17668,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797373164995)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x26F4\r\nFaulting application start time: 0x1DD8CE215E50880\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 2e582849-7cb8-4e9c-9e60-7e40b1f57b63\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17666,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797373018298)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x58D0\r\nFaulting application start time: 0x1DD8CE1BA343B5C\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 4ceb7aa6-ff79-4329-b973-5b92438bc1e5\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17664,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797372851369)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x2C84\r\nFaulting application start time: 0x1DD8CE15E6B4EEE\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: e31561c6-fa7b-4629-950e-cef60d9acf25\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17659,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797372706500)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x1C58\r\nFaulting application start time: 0x1DD8CE0FA917069\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 0e949026-e126-42be-9813-e55a72533913\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17655,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797372467070)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x491C\r\nFaulting application start time: 0x1DD8CE0705757E5\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: f382e941-6e3e-4b1d-91ed-eed2af2c5679\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17646,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797372323837)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4740\r\nFaulting application start time: 0x1DD8CE01F891E19\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 913aa52b-0891-4d06-b211-95f2ebd8088c\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17640,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797372186668)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x53AC\r\nFaulting application start time: 0x1DD8CDFCB8F34F6\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 3d7d687e-d086-4d3c-bbc0-836e6c9692f2\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17638,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797372044890)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x480C\r\nFaulting application start time: 0x1DD8CDF74353252\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 3a0cfdd3-d68d-4a5c-872c-bae4c0e9e7fd\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17636,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797371897677)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x11D8\r\nFaulting application start time: 0x1DD8CDF1F6BC0A1\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: e928b9cb-2edd-422f-8ac3-1d5c53457036\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17634,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797371753181)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3ABC\r\nFaulting application start time: 0x1DD8CDEC9DCD1A1\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 7c7933ff-c789-4e3a-b338-bfdfb7754076\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17632,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797371610176)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x5458\r\nFaulting application start time: 0x1DD8CDE732A199B\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 1eed8a12-c480-4839-b25b-38ba3d1ff84b\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17630,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797371466342)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x2F54\r\nFaulting application start time: 0x1DD8CDE1F661DCA\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 1d4946ae-64f8-4f9e-80d1-86d81266ebe9\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17628,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797371321788)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3FAC\r\nFaulting application start time: 0x1DD8CDDC3C01AEC\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: f0b8ef4e-2550-4873-8812-76444d82dd91\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17626,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797371168443)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4980\r\nFaulting application start time: 0x1DD8CDD69021C8D\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 1fd69728-928e-4233-ac33-009d510c9555\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17624,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797371016783)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4F2C\r\nFaulting application start time: 0x1DD8CDD106F8B9F\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 9a8f64ba-4145-498a-902f-1a8522a11e89\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17622,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797370870542)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x45D0\r\nFaulting application start time: 0x1DD8CDCB828683C\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: c13b6696-c834-481d-acc7-d4f6f8a1de3a\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17620,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797370718363)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4D98\r\nFaulting application start time: 0x1DD8CDC5CD24C8B\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: b0b80dc7-abde-41e3-9a40-ddafb65a515f\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17618,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797370566005)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x378C\r\nFaulting application start time: 0x1DD8CDC021D4445\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 43d26369-ac09-4953-98ca-613019360a0d\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17616,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797370413715)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x1C54\r\nFaulting application start time: 0x1DD8CDBA682401D\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 4b68c2fe-e0f6-489b-8efb-fe7dd0f88846\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17614,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797370263978)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3748\r\nFaulting application start time: 0x1DD8CDB4AC02E8B\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 4d32e8f8-1c4a-4ee7-baec-cdc29ec0fef9\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17612,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797370106604)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4254\r\nFaulting application start time: 0x1DD8CDAF146F1A8\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 54659f69-86b1-4326-9580-1f735e8821c3\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17610,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797369956619)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x49EC\r\nFaulting application start time: 0x1DD8CDA942044FB\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 335157c7-42cb-483e-9a6d-c55f8aa42f06\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17608,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797369803491)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0xFE8\r\nFaulting application start time: 0x1DD8CDA381C346C\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 4f0cbcc6-c026-49cb-aaeb-3383def00f19\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17606,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797369645270)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x43D0\r\nFaulting application start time: 0x1DD8CD9D8D1B360\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 0e06f89b-ccbd-4ab9-bce5-e233d3797d41\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17604,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797369483544)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x52A8\r\nFaulting application start time: 0x1DD8CD96A0777C6\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 31f1a34f-f71d-4d3b-8844-7fc8d2b6369b\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17602,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797369284138)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3BB4\r\nFaulting application start time: 0x1DD8CD8F7FAAA5F\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 33dec336-535d-477f-bfae-ff8ccf0d4dc1\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17600,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797369094085)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4CA0\r\nFaulting application start time: 0x1DD8CD883759E28\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 8b6da1be-6843-45be-a4c0-7d9e9c66ab71\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17598,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797368892217)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x347C\r\nFaulting application start time: 0x1DD8CD80836E452\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 22a18d61-40bc-4e6d-8cde-2aa22a27d112\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17596,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797368660105)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x22F0\r\nFaulting application start time: 0x1DD8CD7877A45CB\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: e6d5858d-50a6-45f1-875a-b09bc9810409\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17592,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797368462451)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x28D4\r\nFaulting application start time: 0x1DD8CD704D0B20E\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 4d35ad0d-6744-4403-a843-e22bdbd860a3\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17588,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797368184465)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3B48\r\nFaulting application start time: 0x1DD8CD64E2A1569\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 78ad0d3a-d5cf-4bea-9928-8f09bb31ec78\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17586,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797367806492)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x15B0\r\nFaulting application start time: 0x1DD8CD59AEBB233\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: f98d5a93-b4c7-461b-9596-b11308e08810\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17582,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797367655624)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x55D0\r\nFaulting application start time: 0x1DD8CD54FBD3B0A\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: c9ca2ca3-77c6-49c0-a312-eefafd19b036\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17579,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797367555999)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x45F8\r\nFaulting application start time: 0x1DD8CD525C4F220\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 4ed1d7f5-8e95-4955-88a8-9396400ab96d\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17574,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797367490550)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x1B8C\r\nFaulting application start time: 0x1DD8CD4F8B11BD6\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 62bd75b3-295b-408e-b789-5849c767be4b\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17572,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797367414015)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3C6C\r\nFaulting application start time: 0x1DD8CD4C96B0B5A\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: eb050026-34a9-4c7b-be0d-3516d3a54191\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17570,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797367332635)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x1974\r\nFaulting application start time: 0x1DD8CD49D54B544\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: a50f33d0-fe99-4fe3-8051-17b2e0900687\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17568,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797367259326)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x56A4\r\nFaulting application start time: 0x1DD8CD4753D1534\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: dcc2de4e-7cd9-45a3-b8d2-b565ab567ff8\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17566,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797367193782)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3D58\r\nFaulting application start time: 0x1DD8CD44E44B3E7\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 9341b1c6-0274-4ed1-9992-2983b0fd4e5c\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17564,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797367130097)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4A48\r\nFaulting application start time: 0x1DD8CD424C8D7B5\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 770fa44d-d0df-44b9-9e27-50d96d4e74f5\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17562,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797367060974)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x40D0\r\nFaulting application start time: 0x1DD8CD3FF1CC2CA\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 43d4c13c-bcd5-47fe-9ce7-9f3e86031942\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17525,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366992647)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x39B0\r\nFaulting application start time: 0x1DD8CD3DA3E00E9\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 22b0282f-fbd8-4665-bd75-ee01fa5e23f3\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17518,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366937172)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x1D28\r\nFaulting application start time: 0x1DD8CD3B7453AD0\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 9b4c52f0-7131-4c66-858f-97e6d13a863a\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17515,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366876369)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4378\r\nFaulting application start time: 0x1DD8CD3961851E0\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 171492b3-2c65-4a93-a053-b63bc0022dc6\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17512,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366821391)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0xD6C\r\nFaulting application start time: 0x1DD8CD374BCA930\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: d429a2f6-db7f-4dfc-9827-1e24344c52dc\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17510,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366765820)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x31C4\r\nFaulting application start time: 0x1DD8CD35448F706\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 20a45bd3-f3ab-4d79-8f74-621db26aca72\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17506,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366711687)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x2FB4\r\nFaulting application start time: 0x1DD8CD3341A0B4A\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 3a5e2dc7-5153-48d4-9cbf-51676c8e3f33\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17504,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366657630)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x524C\r\nFaulting application start time: 0x1DD8CD3138C1B68\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 9d75d1dd-338e-4f14-a7eb-ba4914ff783a\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17502,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366603109)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x2640\r\nFaulting application start time: 0x1DD8CD2F3968A6D\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 47af5d91-f85a-4cc4-90d0-216b31ae4458\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17500,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366549726)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x2AD8\r\nFaulting application start time: 0x1DD8CD2D3B9A091\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 64a6c231-ff6d-46f4-a56f-6bc922d43a7d\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17498,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366496012)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x2108\r\nFaulting application start time: 0x1DD8CD2B3A51430\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 659b754b-483b-4fbb-a620-323f38d08b9e\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17496,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366442282)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x26D8\r\nFaulting application start time: 0x1DD8CD2928B715C\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 0bafaaf7-f9a5-42d9-ac8f-3faec2655ab8\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17494,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366387015)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x53C\r\nFaulting application start time: 0x1DD8CD271EC46D8\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 3dc2f5ef-6c9b-41ea-ac4b-25e8b8a6e437\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17492,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366331674)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4414\r\nFaulting application start time: 0x1DD8CD251E4ACE2\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: d6689c7c-6e8e-4891-93ab-655dcfd0786c\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17490,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366278469)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x350C\r\nFaulting application start time: 0x1DD8CD2317DD2EB\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: a2d59bfe-7445-4822-b1e7-cc719dbd66b6\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17488,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366223810)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x17C8\r\nFaulting application start time: 0x1DD8CD2114729FE\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 75a96de6-4f16-486b-bac5-e259454486ce\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17486,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366169657)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3D1C\r\nFaulting application start time: 0x1DD8CD1F17B783E\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: ff009522-98e2-4478-9b66-9c251e6679c8\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17484,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366116093)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4574\r\nFaulting application start time: 0x1DD8CD1D1634F2E\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: e5a68c82-562a-4134-aca5-03fbc8a2edc2\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17482,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366062713)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x22B8\r\nFaulting application start time: 0x1DD8CD1B094E3FA\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: f11b0941-3ccd-4fac-91f7-9560b7bfc07a\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17480,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797366007269)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4DD8\r\nFaulting application start time: 0x1DD8CD18FEE0E78\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 1f464f32-459c-47d3-a934-45155d1fa6ae\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17478,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365952933)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x2E70\r\nFaulting application start time: 0x1DD8CD1702737E4\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: bac9c4e6-11bc-4c3a-b3da-4c6de1fc35a2\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17476,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365899167)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x30F8\r\nFaulting application start time: 0x1DD8CD14FF285BC\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 77ebb96c-e1c5-4374-8365-f65cb3d94610\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17474,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365844411)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3D18\r\nFaulting application start time: 0x1DD8CD12DA1E0E6\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: a450a017-0672-433f-993c-b12a37deb9a5\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17471,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365786429)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x2D84\r\nFaulting application start time: 0x1DD8CD10C8620C2\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 79829b55-9b46-4707-afa0-ea9b1eaed5ae\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17469,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365732143)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x2E78\r\nFaulting application start time: 0x1DD8CD0EC44A8D4\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 88145cb3-3259-4596-b6cf-b3ba13a71c8e\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17467,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365677820)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x2CCC\r\nFaulting application start time: 0x1DD8CD0CAB13FF0\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: e80c03a5-ec35-48f7-be1e-6f05affd5e22\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17465,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365621280)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4FFC\r\nFaulting application start time: 0x1DD8CD0A93109F2\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 820f5089-aa3a-43d8-b9da-37c7690a9a2c\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17462,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365565432)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x402C\r\nFaulting application start time: 0x1DD8CD0887570EE\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: b1d4ff17-820d-471c-9ec6-fcb2895af887\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17459,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365510479)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3F44\r\nFaulting application start time: 0x1DD8CD0674CD2E7\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: e0a4a050-86bc-4dbd-87a8-06416632e30f\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17457,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365454744)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x2B3C\r\nFaulting application start time: 0x1DD8CD04758F68F\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 643b48ec-37c6-467d-b9d2-562d3c6e819e\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17455,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365401819)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3D88\r\nFaulting application start time: 0x1DD8CD02620C0DC\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: d6adb57e-fbd7-40b2-ad9e-c3116ab34dde\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17453,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365344861)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4F50\r\nFaulting application start time: 0x1DD8CD00363929A\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 1ebf76fa-93ee-4440-aa87-e0c468509e42\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17451,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365286050)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x24B4\r\nFaulting application start time: 0x1DD8CCFE0D08B8C\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: d038de7c-1da6-4057-bd6f-8f13cf75916b\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17448,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365228494)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4374\r\nFaulting application start time: 0x1DD8CCFBAB6B9F3\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 7cde651d-e202-4e9f-a7b9-2fdb46754eac\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17446,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365159313)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3F10\r\nFaulting application start time: 0x1DD8CCF85057375\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 4f39e453-60a5-45bc-9e9a-d6aaedfa2a94\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17444,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365155933)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "9WZDNCRFJBMP-MICROSOFT.WINDOWSSTORE",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: 9WZDNCRFJBMP-MICROSOFT.WINDOWSSTORE",
+        "RecordNumber":  9590,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797365068660)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x3568\r\nFaulting application start time: 0x1DD8CCF4F88BF7D\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 6f087de7-7c8c-412e-befb-4a570e597137\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17434,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797364972449)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x4C0C\r\nFaulting application start time: 0x1DD8CCF0F49627B\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 353fbc8e-6927-44dc-b9e2-65b28ab7ba5d\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17410,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797364881014)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "9PC1H9VN18CM-Microsoft.StartExperiencesApp",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: 9PC1H9VN18CM-Microsoft.StartExperiencesApp",
+        "RecordNumber":  9577,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797364875862)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: 9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "RecordNumber":  9574,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797364860872)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x5014\r\nFaulting application start time: 0x1DD8CCED3244F99\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 9660fbc1-be93-46d8-83e0-faadc88decf2\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17406,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797364759091)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x580\r\nFaulting application start time: 0x1DD8CCE94E77A74\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: a076e3d4-bdc5-4bc9-bf0b-a33b4dac00d0\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17402,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797364124574)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "Microsoft Corporation AudioProcessingObject Driver Update (1.0.4.55794)",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: Microsoft Corporation AudioProcessingObject Driver Update (1.0.4.55794)",
+        "RecordNumber":  9553,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797364020436)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "2026-12 Security Update (KB5143579) (26200.10251)",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: 2026-12 Security Update (KB5143579) (26200.10251)",
+        "RecordNumber":  9544,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797363966139)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft GameInput",
+        "EventIdentifier":  1035,
+        "Message":  "Windows Installer reconfigured the product. Product Name: Microsoft GameInput. Product Version: 10.1.26100.6879. Product Language: 1033. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.",
+        "RecordNumber":  17352,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797363584689)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft GameInput",
+        "EventIdentifier":  1035,
+        "Message":  "Windows Installer reconfigured the product. Product Name: Microsoft GameInput. Product Version: 10.1.26100.6879. Product Language: 1033. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.",
+        "RecordNumber":  17251,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797362260993)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "NVIDIA Display Driver Update (32.0.16.1088)",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: NVIDIA Display Driver Update (32.0.16.1088)",
+        "RecordNumber":  9208,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797362063977)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "Intel Corporation Bluetooth Driver Update (24.40.11.1)",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: Intel Corporation Bluetooth Driver Update (24.40.11.1)",
+        "RecordNumber":  9206,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797362057835)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "Logitech USB Driver Update (1.1.84.7627)",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: Logitech USB Driver Update (1.1.84.7627)",
+        "RecordNumber":  9204,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797362028516)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "2026-12 .NET Framework Security Update (KB5137282)",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: 2026-12 .NET Framework Security Update (KB5137282)",
+        "RecordNumber":  9199,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797360459313)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: 9NRZT3Q9R3DL-Microsoft.WindowsAppRuntime.2",
+        "RecordNumber":  9188,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797360357769)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.11.0) - Current Channel (Broad)",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.11.0) - Current Channel (Broad)",
+        "RecordNumber":  9182,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797359725453)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "nvcontainer.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nFaulting module name: nvcontainer.exe, version: 1.48.3660.2504, time stamp: 0x68d67c21\r\nException code: 0xc0000409\r\nFault offset: 0x00000000000d9d05\r\nFaulting process id: 0x2784\r\nFaulting application start time: 0x1DD8CC2E09C44C8\r\nFaulting application path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nFaulting module path: C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe\r\nReport Id: 37610b82-fd9d-4fff-8a67-3164dbfe40e1\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17150,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797359657919)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft GameInput",
+        "EventIdentifier":  1035,
+        "Message":  "Windows Installer reconfigured the product. Product Name: Microsoft GameInput. Product Version: 10.1.26100.6879. Product Language: 1033. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.",
+        "RecordNumber":  17147,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797356242087)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "2026-12 .NET Framework Security Update (KB5137282)",
+        "EventIdentifier":  20,
+        "Message":  "Installation Failure: Windows failed to install the following update with error 0xC1800109: 2026-12 .NET Framework Security Update (KB5137282).",
+        "RecordNumber":  9007,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797350502786)\/",
+        "SourceName":  "Application Error",
+        "ProductName":  "LibHWInfo.exe",
+        "EventIdentifier":  1000,
+        "Message":  "Faulting application name: LibHWInfo.exe, version: 0.0.0.0, time stamp: 0x67dbb317\r\nFaulting module name: nvml.dll, version: 8.17.15.9186, time stamp: 0x696f31e8\r\nException code: 0xc0000005\r\nFault offset: 0x00000000000ed340\r\nFaulting process id: 0x4B9C\r\nFaulting application start time: 0x1DD8CA9818FA963\r\nFaulting application path: C:\\Program Files\\Tt\\Tool\\LibHWInfo.exe\r\nFaulting module path: C:\\WINDOWS\\system32\\DriverStore\\FileRepository\\nvmdi.inf_amd64_210156e74c27f99d\\nvml.dll\r\nReport Id: WER-REPORT-ID-1\r\nFaulting package full name: \r\nFaulting package-relative application ID: ",
+        "RecordNumber":  17075,
+        "User":  "THISPC\\USER"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797350441712)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.10.0) - Current Channel (Broad)",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.10.0) - Current Channel (Broad)",
+        "RecordNumber":  8984,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797350435369)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "Windows Malicious Software Removal Tool x64 - v5.148 (KB890830)",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: Windows Malicious Software Removal Tool x64 - v5.148 (KB890830)",
+        "RecordNumber":  8983,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797349831791)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.10.0) - Current Channel (Broad)",
+        "EventIdentifier":  20,
+        "Message":  "Installation Failure: Windows failed to install the following update with error 0x80240016: Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.10.0) - Current Channel (Broad).",
+        "RecordNumber":  8973,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797348962241)\/",
+        "SourceName":  "Microsoft-Windows-WindowsUpdateClient",
+        "ProductName":  "Update for Windows Security platform - KB5007651 (Version 10.0.29628.1000)",
+        "EventIdentifier":  19,
+        "Message":  "Installation Successful: Windows successfully installed the following update: Update for Windows Security platform - KB5007651 (Version 10.0.29628.1000)",
+        "RecordNumber":  8939,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797348065463)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft GameInput",
+        "EventIdentifier":  1035,
+        "Message":  "Windows Installer reconfigured the product. Product Name: Microsoft GameInput. Product Version: 10.1.26100.6879. Product Language: 1033. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.",
+        "RecordNumber":  16908,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797348056758)\/",
+        "SourceName":  "EventLog",
+        "ProductName":  "Windows",
+        "EventIdentifier":  6008,
+        "Message":  "The previous system shutdown at 9:15:21 AM on ‎12/‎15/‎2026 was unexpected.",
+        "RecordNumber":  8765,
+        "User":  ""
+    },
+    {
+        "TimeGenerated":  "\/Date(1797347731787)\/",
+        "SourceName":  "MsiInstaller",
+        "ProductName":  "Microsoft GameInput",
+        "EventIdentifier":  1035,
+        "Message":  "Windows Installer reconfigured the product. Product Name: Microsoft GameInput. Product Version: 10.1.26100.6879. Product Language: 1033. Manufacturer: Microsoft Corporation. Reconfiguration success or error status: 0.",
+        "RecordNumber":  16870,
+        "User":  "NT AUTHORITY\\SYSTEM"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797347721024)\/",
+        "SourceName":  "EventLog",
+        "ProductName":  "Windows",
+        "EventIdentifier":  6008,
+        "Message":  "The previous system shutdown at 3:17:14 PM on ‎1/‎30/‎2026 was unexpected.",
+        "RecordNumber":  8612,
+        "User":  ""
+    }
+]

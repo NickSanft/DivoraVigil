@@ -1,0 +1,9 @@
+\Processor Information(*)\% Processor Time
+\Processor Information(*)\% Processor Performance
+\Processor Information(*)\Processor Frequency
+\Processor Information(*)\% Processor Utility
+\Processor Information(_Total)\% Performance Limit
+\Processor Information(_Total)\Performance Limit Flags
+\Process(*)\% Processor Time
+\Process(*)\IO Data Operations/sec
+\Process(*)\ID Process

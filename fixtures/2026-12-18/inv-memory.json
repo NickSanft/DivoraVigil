@@ -1,0 +1,22 @@
+﻿[
+    {
+        "BankLabel":  "BANK 1",
+        "DeviceLocator":  "ChannelA-DIMM1",
+        "Capacity":  17179869184,
+        "Speed":  2133,
+        "ConfiguredClockSpeed":  2133,
+        "ConfiguredVoltage":  1200,
+        "Manufacturer":  "04CD",
+        "PartNumber":  "F4-3200C16-16GVS    "
+    },
+    {
+        "BankLabel":  "BANK 3",
+        "DeviceLocator":  "ChannelB-DIMM1",
+        "Capacity":  17179869184,
+        "Speed":  2133,
+        "ConfiguredClockSpeed":  2133,
+        "ConfiguredVoltage":  1200,
+        "Manufacturer":  "04CD",
+        "PartNumber":  "F4-3200C16-16GVS    "
+    }
+]

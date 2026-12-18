@@ -1,0 +1,16 @@
+﻿[
+    {
+        "DriveLetter":  "C",
+        "FileSystem":  "NTFS",
+        "Size":  1998499868672,
+        "SizeRemaining":  1495422812160,
+        "HealthStatus":  "Healthy"
+    },
+    {
+        "DriveLetter":  "D",
+        "FileSystem":  "NTFS",
+        "Size":  2000381014016,
+        "SizeRemaining":  1989938724864,
+        "HealthStatus":  "Healthy"
+    }
+]

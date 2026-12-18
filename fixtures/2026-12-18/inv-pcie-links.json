@@ -1,0 +1,74 @@
+﻿[
+    {
+        "Name":  "Renesas USB 3.0 eXtensible Host Controller - 1.0 (Microsoft)",
+        "InstanceId":  "PCI\\VEN_1912\u0026DEV_0014\u0026SUBSYS_00141912\u0026REV_03\\4\u00261739EEDF\u00260\u00260009",
+        "CurWidth":  1,
+        "MaxWidth":  1,
+        "CurSpeed":  2,
+        "MaxSpeed":  2,
+        "Parent":  "PCI\\VEN_8086\u0026DEV_1905\u0026SUBSYS_7C711462\u0026REV_05\\3\u002611583659\u00260\u002609"
+    },
+    {
+        "Name":  "NVIDIA GeForce RTX 3080",
+        "InstanceId":  "PCI\\VEN_10DE\u0026DEV_2206\u0026SUBSYS_38921462\u0026REV_A1\\4\u00262980A2F1\u00260\u00260008",
+        "CurWidth":  8,
+        "MaxWidth":  16,
+        "CurSpeed":  3,
+        "MaxSpeed":  4,
+        "Parent":  "PCI\\VEN_8086\u0026DEV_1901\u0026SUBSYS_7C711462\u0026REV_05\\3\u002611583659\u00260\u002608"
+    },
+    {
+        "Name":  "Standard NVM Express Controller",
+        "InstanceId":  "PCI\\VEN_1BB1\u0026DEV_5016\u0026SUBSYS_50161BB1\u0026REV_01\\4\u002625878B7C\u00260\u002600E8",
+        "CurWidth":  4,
+        "MaxWidth":  4,
+        "CurSpeed":  3,
+        "MaxSpeed":  4,
+        "Parent":  "PCI\\VEN_8086\u0026DEV_06B0\u0026SUBSYS_7C711462\u0026REV_F0\\3\u002611583659\u00260\u0026E8"
+    },
+    {
+        "Name":  "Intel(R) Gigabit CT Desktop Adapter",
+        "InstanceId":  "PCI\\VEN_8086\u0026DEV_10D3\u0026SUBSYS_A01F8086\u0026REV_00\\4\u00267368FA\u00260\u002600DC",
+        "CurWidth":  1,
+        "MaxWidth":  1,
+        "CurSpeed":  1,
+        "MaxSpeed":  1,
+        "Parent":  "PCI\\VEN_8086\u0026DEV_06AC\u0026SUBSYS_72708086\u0026REV_F0\\3\u002611583659\u00260\u0026DC"
+    },
+    {
+        "Name":  "Sound Blaster Audio Controller",
+        "InstanceId":  "PCI\\VEN_1102\u0026DEV_0012\u0026SUBSYS_01911102\u0026REV_01\\4\u0026C9FF2AE\u00260\u002600E6",
+        "CurWidth":  1,
+        "MaxWidth":  1,
+        "CurSpeed":  1,
+        "MaxSpeed":  1,
+        "Parent":  "PCI\\VEN_8086\u0026DEV_06BE\u0026SUBSYS_7C711462\u0026REV_F0\\3\u002611583659\u00260\u0026E6"
+    },
+    {
+        "Name":  "ASMedia USB 3.20 eXtensible Host Controller - 1.10 (Microsoft)",
+        "InstanceId":  "PCI\\VEN_1B21\u0026DEV_3241\u0026SUBSYS_7C711462\u0026REV_00\\4\u0026172E7E96\u00260\u002600E0",
+        "CurWidth":  2,
+        "MaxWidth":  2,
+        "CurSpeed":  3,
+        "MaxSpeed":  3,
+        "Parent":  "PCI\\VEN_8086\u0026DEV_06B8\u0026SUBSYS_7C711462\u0026REV_F0\\3\u002611583659\u00260\u0026E0"
+    },
+    {
+        "Name":  "Realtek PCIe 2.5GbE Family Controller",
+        "InstanceId":  "PCI\\VEN_10EC\u0026DEV_8125\u0026SUBSYS_7C711462\u0026REV_04\\4\u0026220F3B21\u00260\u002600E5",
+        "CurWidth":  1,
+        "MaxWidth":  1,
+        "CurSpeed":  2,
+        "MaxSpeed":  2,
+        "Parent":  "PCI\\VEN_8086\u0026DEV_06BD\u0026SUBSYS_7C711462\u0026REV_F0\\3\u002611583659\u00260\u0026E5"
+    },
+    {
+        "Name":  "High Definition Audio Controller",
+        "InstanceId":  "PCI\\VEN_10DE\u0026DEV_1AEF\u0026SUBSYS_38921462\u0026REV_A1\\4\u00262980A2F1\u00260\u00260108",
+        "CurWidth":  8,
+        "MaxWidth":  16,
+        "CurSpeed":  3,
+        "MaxSpeed":  4,
+        "Parent":  "PCI\\VEN_8086\u0026DEV_1901\u0026SUBSYS_7C711462\u0026REV_05\\3\u002611583659\u00260\u002608"
+    }
+]

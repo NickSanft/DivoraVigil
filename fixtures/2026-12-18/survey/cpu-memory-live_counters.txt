@@ -1,0 +1,94 @@
+﻿=== Get-Counter sample: 40 samples x 2 s, started 2026-12-18T09:58:16.0869770-06:00 ===
+Elapsed: 86 s; samples collected: 40
+
+--- Summary per counter (min / avg / max / last) ---
+
+Counter                                                 N         Min           Avg           Max         Last
+-------                                                 -         ---           ---           ---         ----
+\processor(_total)\% processor time                    40     25.5966       42.2184       65.3116      42.8205
+\processor(_total)\% dpc time                          40      0.3467        0.6883        1.3859       0.4238
+\processor(_total)\% interrupt time                    40      0.1928        0.9517        1.5065       0.8477
+\processor(_total)\% privileged time                   40      8.8373       16.3555       25.6773      13.2546
+\processor(_total)\interrupts/sec                      40  13001.8615    18198.1881    27329.4899   16814.9016
+\processor(_total)\dpcs queued/sec                     40   2353.1115     2895.4213     3636.5296    2780.4672
+\processor information(_total)\% processor performance 40     21.6446       28.9146       37.8849      27.1477
+\processor information(_total)\% processor utility     40      9.5576       12.6262       17.4533       12.541
+\processor information(_total)\% of maximum frequency  40          45          66.1            80           74
+\processor information(_total)\processor frequency     40        1685      2477.375          2975         2785
+\processor information(_total)\% performance limit     40         100           100           100          100
+\processor information(_total)\parking status          40           0             0             0            0
+\system\processor queue length                         40           0         0.075             1            0
+\system\context switches/sec                           40  16378.1257    28024.9466    42374.3877   27950.5719
+\system\threads                                        40        4742       4857.35          5202         4799
+\system\processes                                      40         271         276.4           285          279
+\memory\available mbytes                               40       20561      20652.95         20789        20575
+\memory\pages/sec                                      40      1.9701      180.4685     2264.6382     658.0258
+\memory\page faults/sec                                40  11981.2645    37100.9358    62524.9658   34519.0006
+\memory\page reads/sec                                 40      1.4856       44.3317      466.1034      60.1342
+\memory\pages input/sec                                40      1.9701      180.4685     2264.6382     658.0258
+\memory\% committed bytes in use                       40     38.6711       39.0749       39.4537      39.3866
+\memory\committed bytes                                40 14084911104 14231976345.6   14369959936  14345515008
+\memory\commit limit                                   40 36422311936   36422311936   36422311936  36422311936
+\memory\pool nonpaged bytes                            40   674488320   677267660.8     681463808    678989824
+\memory\pool paged bytes                               40   920498176     921753088     922963968    922038272
+\memory\cache bytes                                    40   485507072   491661414.4     502034432    499568640
+\memory\modified page list bytes                       40   269430784     291372544     310439936    291860480
+\memory\standby cache normal priority bytes            40 15860723712 15879058534.4   15890673664  15890526208
+\memory\free & zero page list bytes                    40  4740960256  4843099443.2    4988768256   4742086656
+\paging file(_total)\% usage                           40      0.0366        0.0366        0.0366       0.0366
+\physicaldisk(_total)\avg. disk sec/transfer           40      0.0004         0.006        0.0176       0.0016
+\physicaldisk(_total)\current disk queue length        40           0         0.175             4            0
+\physicaldisk(_total)\% idle time                      40     86.0939       92.7741       97.1537      93.8091
+\physicaldisk(_total)\disk bytes/sec                   40 332680.0513  1800700.9187 11252070.0364 5547519.6443
+\physicaldisk(0 d:)\avg. disk sec/transfer             40           0             0        0.0006            0
+\physicaldisk(1 c:)\avg. disk sec/transfer             40      0.0004         0.006         0.018       0.0016
+\physicaldisk(0 d:)\current disk queue length          40           0             0             0            0
+\physicaldisk(1 c:)\current disk queue length          40           0         0.175             4            0
+\physicaldisk(0 d:)\% idle time                        40     85.0709       99.6148      100.0554     100.0105
+\physicaldisk(1 c:)\% idle time                        40     73.9794       85.9335       94.2592      87.6078
+
+
+
+
+--- Raw time series (Processor Time, % of Max Freq, Perf, DPC, Interrupt, Queue, AvailMB, Pages/sec, Disk sec/Transfer) ---
+09:58:22  % processor time=52.0487; % dpc time=0.6579; % interrupt time=0.8901; % processor performance=27.4581; % of maximum frequency=72; processor frequency=2690; % performance limit=100; processor queue length=0; available mbytes=20608; pages/sec=2264.6382; avg. disk sec/transfer=0.0006; 
+09:58:24  % processor time=41.9344; % dpc time=0.463; % interrupt time=1.1189; % processor performance=29.6652; % of maximum frequency=76; processor frequency=2830; % performance limit=100; processor queue length=0; available mbytes=20581; pages/sec=645.7635; avg. disk sec/transfer=0.0008; 
+09:58:26  % processor time=39.635; % dpc time=0.3867; % interrupt time=1.1988; % processor performance=30.7667; % of maximum frequency=78; processor frequency=2930; % performance limit=100; processor queue length=0; available mbytes=20604; pages/sec=34.1522; avg. disk sec/transfer=0.0015; 
+09:58:28  % processor time=38.2071; % dpc time=0.7347; % interrupt time=0.7347; % processor performance=29.718; % of maximum frequency=77; processor frequency=2875; % performance limit=100; processor queue length=0; available mbytes=20661; pages/sec=24.7403; avg. disk sec/transfer=0.0013; 
+09:58:30  % processor time=25.5966; % dpc time=0.5403; % interrupt time=0.5017; % processor performance=33.1483; % of maximum frequency=60; processor frequency=2245; % performance limit=100; processor queue length=0; available mbytes=20638; pages/sec=36.0525; avg. disk sec/transfer=0.0089; 
+09:58:32  % processor time=45.2513; % dpc time=0.9659; % interrupt time=1.4296; % processor performance=29.9984; % of maximum frequency=69; processor frequency=2590; % performance limit=100; processor queue length=1; available mbytes=20687; pages/sec=7.9113; avg. disk sec/transfer=0.0065; 
+09:58:34  % processor time=32.8625; % dpc time=0.6548; % interrupt time=1.1941; % processor performance=27.3418; % of maximum frequency=57; processor frequency=2165; % performance limit=100; processor queue length=0; available mbytes=20698; pages/sec=45.3425; avg. disk sec/transfer=0.0147; 
+09:58:36  % processor time=31.3967; % dpc time=0.6191; % interrupt time=0.4256; % processor performance=32.7894; % of maximum frequency=69; processor frequency=2580; % performance limit=100; processor queue length=0; available mbytes=20655; pages/sec=2.9713; avg. disk sec/transfer=0.0162; 
+09:58:38  % processor time=27.1563; % dpc time=0.9687; % interrupt time=0.5812; % processor performance=30.9329; % of maximum frequency=75; processor frequency=2810; % performance limit=100; processor queue length=0; available mbytes=20663; pages/sec=129.4119; avg. disk sec/transfer=0.0073; 
+09:58:40  % processor time=30.879; % dpc time=0.6568; % interrupt time=0.9273; % processor performance=32.1829; % of maximum frequency=70; processor frequency=2640; % performance limit=100; processor queue length=0; available mbytes=20723; pages/sec=65.2659; avg. disk sec/transfer=0.002; 
+09:58:42  % processor time=41.8538; % dpc time=1.0425; % interrupt time=1.2355; % processor performance=28.8155; % of maximum frequency=62; processor frequency=2330; % performance limit=100; processor queue length=0; available mbytes=20761; pages/sec=78.5795; avg. disk sec/transfer=0.0142; 
+09:58:45  % processor time=39.1485; % dpc time=0.5035; % interrupt time=0.8134; % processor performance=30.3856; % of maximum frequency=72; processor frequency=2690; % performance limit=100; processor queue length=1; available mbytes=20716; pages/sec=21.8048; avg. disk sec/transfer=0.0105; 
+09:58:47  % processor time=39.35; % dpc time=0.6584; % interrupt time=0.7746; % processor performance=32.5265; % of maximum frequency=63; processor frequency=2390; % performance limit=100; processor queue length=1; available mbytes=20789; pages/sec=5.9482; avg. disk sec/transfer=0.0084; 
+09:58:49  % processor time=65.3116; % dpc time=0.9271; % interrupt time=1.5065; % processor performance=25.599; % of maximum frequency=48; processor frequency=1830; % performance limit=100; processor queue length=0; available mbytes=20720; pages/sec=11.3692; avg. disk sec/transfer=0.0067; 
+09:58:51  % processor time=54.4198; % dpc time=1.3859; % interrupt time=0.8084; % processor performance=25.0576; % of maximum frequency=53; processor frequency=2000; % performance limit=100; processor queue length=0; available mbytes=20743; pages/sec=1.9701; avg. disk sec/transfer=0.0033; 
+09:58:53  % processor time=53.0342; % dpc time=1.354; % interrupt time=1.3154; % processor performance=25.6958; % of maximum frequency=53; processor frequency=1990; % performance limit=100; processor queue length=0; available mbytes=20695; pages/sec=15.3527; avg. disk sec/transfer=0.0176; 
+09:58:55  % processor time=48.2422; % dpc time=0.8087; % interrupt time=1.0783; % processor performance=25.803; % of maximum frequency=52; processor frequency=1965; % performance limit=100; processor queue length=0; available mbytes=20690; pages/sec=183.2914; avg. disk sec/transfer=0.0045; 
+09:58:57  % processor time=56.3489; % dpc time=0.7327; % interrupt time=1.0412; % processor performance=23.618; % of maximum frequency=57; processor frequency=2145; % performance limit=100; processor queue length=0; available mbytes=20666; pages/sec=63.1668; avg. disk sec/transfer=0.0038; 
+09:58:59  % processor time=53.1112; % dpc time=0.539; % interrupt time=1.1934; % processor performance=25.5294; % of maximum frequency=69; processor frequency=2580; % performance limit=100; processor queue length=0; available mbytes=20685; pages/sec=224.6901; avg. disk sec/transfer=0.0059; 
+09:59:01  % processor time=48.0642; % dpc time=0.5822; % interrupt time=0.7763; % processor performance=24.1016; % of maximum frequency=53; processor frequency=1990; % performance limit=100; processor queue length=0; available mbytes=20652; pages/sec=4.9661; avg. disk sec/transfer=0.0021; 
+09:59:03  % processor time=41.5193; % dpc time=0.5031; % interrupt time=0.6967; % processor performance=25.3915; % of maximum frequency=54; processor frequency=2045; % performance limit=100; processor queue length=0; available mbytes=20656; pages/sec=149.1273; avg. disk sec/transfer=0.0064; 
+09:59:05  % processor time=40.3616; % dpc time=1.2328; % interrupt time=1.2328; % processor performance=29.5559; % of maximum frequency=54; processor frequency=2030; % performance limit=100; processor queue length=0; available mbytes=20662; pages/sec=17.7429; avg. disk sec/transfer=0.0149; 
+09:59:07  % processor time=32.0417; % dpc time=0.4257; % interrupt time=0.8514; % processor performance=35.5935; % of maximum frequency=73; processor frequency=2730; % performance limit=100; processor queue length=0; available mbytes=20627; pages/sec=193.6464; avg. disk sec/transfer=0.0007; 
+09:59:09  % processor time=42.5077; % dpc time=0.7738; % interrupt time=0.8899; % processor performance=27.5632; % of maximum frequency=79; processor frequency=2940; % performance limit=100; processor queue length=0; available mbytes=20561; pages/sec=60.9079; avg. disk sec/transfer=0.0095; 
+09:59:11  % processor time=40.5644; % dpc time=0.5393; % interrupt time=0.8089; % processor performance=27.1358; % of maximum frequency=68; processor frequency=2550; % performance limit=100; processor queue length=0; available mbytes=20620; pages/sec=51.7594; avg. disk sec/transfer=0.0066; 
+09:59:13  % processor time=28.9853; % dpc time=0.4644; % interrupt time=0.8901; % processor performance=32.9459; % of maximum frequency=45; processor frequency=1685; % performance limit=100; processor queue length=0; available mbytes=20647; pages/sec=28.2305; avg. disk sec/transfer=0.005; 
+09:59:15  % processor time=40.0691; % dpc time=0.5399; % interrupt time=1.0798; % processor performance=30.3781; % of maximum frequency=67; processor frequency=2500; % performance limit=100; processor queue length=0; available mbytes=20629; pages/sec=99.672; avg. disk sec/transfer=0.0076; 
+09:59:17  % processor time=41.0026; % dpc time=0.6555; % interrupt time=0.7712; % processor performance=29.4129; % of maximum frequency=60; processor frequency=2275; % performance limit=100; processor queue length=0; available mbytes=20651; pages/sec=65.1601; avg. disk sec/transfer=0.004; 
+09:59:19  % processor time=34.2642; % dpc time=0.6183; % interrupt time=1.1207; % processor performance=30.5959; % of maximum frequency=63; processor frequency=2350; % performance limit=100; processor queue length=0; available mbytes=20616; pages/sec=255.1448; avg. disk sec/transfer=0.0006; 
+09:59:21  % processor time=26.9587; % dpc time=0.3856; % interrupt time=0.1928; % processor performance=35.0107; % of maximum frequency=74; processor frequency=2765; % performance limit=100; processor queue length=0; available mbytes=20624; pages/sec=1473.9667; avg. disk sec/transfer=0.0004; 
+09:59:23  % processor time=50.1803; % dpc time=0.5009; % interrupt time=1.3486; % processor performance=28.0388; % of maximum frequency=60; processor frequency=2260; % performance limit=100; processor queue length=0; available mbytes=20654; pages/sec=18.7443; avg. disk sec/transfer=0.0014; 
+09:59:25  % processor time=35.2152; % dpc time=0.774; % interrupt time=0.8127; % processor performance=31.4988; % of maximum frequency=72; processor frequency=2685; % performance limit=100; processor queue length=0; available mbytes=20655; pages/sec=34.1733; avg. disk sec/transfer=0.004; 
+09:59:27  % processor time=28.846; % dpc time=0.3859; % interrupt time=0.5788; % processor performance=37.8849; % of maximum frequency=80; processor frequency=2975; % performance limit=100; processor queue length=0; available mbytes=20628; pages/sec=9.3802; avg. disk sec/transfer=0.0011; 
+09:59:29  % processor time=34.75; % dpc time=0.501; % interrupt time=0.8479; % processor performance=28.5189; % of maximum frequency=79; processor frequency=2935; % performance limit=100; processor queue length=0; available mbytes=20647; pages/sec=3.9453; avg. disk sec/transfer=0.0018; 
+09:59:31  % processor time=41.139; % dpc time=0.3467; % interrupt time=1.3868; % processor performance=30.5258; % of maximum frequency=79; processor frequency=2940; % performance limit=100; processor queue length=0; available mbytes=20704; pages/sec=40.4349; avg. disk sec/transfer=0.0104; 
+09:59:33  % processor time=53.6627; % dpc time=0.9638; % interrupt time=0.8481; % processor performance=27.7071; % of maximum frequency=75; processor frequency=2800; % performance limit=100; processor queue length=0; available mbytes=20610; pages/sec=3.9457; avg. disk sec/transfer=0.0016; 
+09:59:35  % processor time=58.5526; % dpc time=0.8498; % interrupt time=1.4292; % processor performance=21.6446; % of maximum frequency=66; processor frequency=2455; % performance limit=100; processor queue length=0; available mbytes=20568; pages/sec=172.032; avg. disk sec/transfer=0.0061; 
+09:59:37  % processor time=50.2647; % dpc time=0.6559; % interrupt time=0.8103; % processor performance=26.0432; % of maximum frequency=72; processor frequency=2690; % performance limit=100; processor queue length=0; available mbytes=20566; pages/sec=2.469; avg. disk sec/transfer=0.0173; 
+09:59:39  % processor time=61.179; % dpc time=0.8104; % interrupt time=1.0805; % processor performance=22.8584; % of maximum frequency=65; processor frequency=2435; % performance limit=100; processor queue length=0; available mbytes=20583; pages/sec=12.8425; avg. disk sec/transfer=0.0019; 
+09:59:41  % processor time=42.8205; % dpc time=0.4238; % interrupt time=0.8477; % processor performance=27.1477; % of maximum frequency=74; processor frequency=2785; % performance limit=100; processor queue length=0; available mbytes=20575; pages/sec=658.0258; avg. disk sec/transfer=0.0016; 
+=== done 2026-12-18T09:59:45.2287785-06:00 ===

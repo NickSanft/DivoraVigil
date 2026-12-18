@@ -1,0 +1,303 @@
+﻿[
+    {
+        "DeviceName":  "Xvdd SCSI Miniport",
+        "DriverProviderName":  "Xbox",
+        "DriverVersion":  "10.0.22030.2",
+        "DriverDate":  "\/Date(1796428800000)\/",
+        "InfName":  "oem15.inf"
+    },
+    {
+        "DeviceName":  "Voice Clarity",
+        "DriverProviderName":  "Microsoft Corporation",
+        "DriverVersion":  "1.0.4.55794",
+        "DriverDate":  "\/Date(1792108800000)\/",
+        "InfName":  "oem111.inf"
+    },
+    {
+        "DeviceName":  "NVIDIA Virtual Audio Device (Wave Extensible) (WDM)",
+        "DriverProviderName":  "NVIDIA",
+        "DriverVersion":  "4.65.0.12",
+        "DriverDate":  "\/Date(1747094400000)\/",
+        "InfName":  "oem14.inf"
+    },
+    {
+        "DeviceName":  "Usb Software Root",
+        "DriverProviderName":  "Focusrite Audio Engineering, Ltd.",
+        "DriverVersion":  "4.65.5.658",
+        "DriverDate":  "\/Date(1591056000000)\/",
+        "InfName":  "oem88.inf"
+    },
+    {
+        "DeviceName":  "Steam Streaming Speakers",
+        "DriverProviderName":  "Valve Corporation",
+        "DriverVersion":  "17.56.13.764",
+        "DriverDate":  "\/Date(1500508800000)\/",
+        "InfName":  "oem93.inf"
+    },
+    {
+        "DeviceName":  "Steam Streaming Microphone",
+        "DriverProviderName":  "Valve Corporation",
+        "DriverVersion":  "8.33.15.17",
+        "DriverDate":  "\/Date(1501200000000)\/",
+        "InfName":  "oem4.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) Ethernet Connection (11) I219-V",
+        "DriverProviderName":  "Intel",
+        "DriverVersion":  "12.19.2.45",
+        "DriverDate":  "\/Date(1643500800000)\/",
+        "InfName":  "oem68.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) SPI (flash) Controller - 06A4",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.31.2",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem94.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) SMBus - 06A3",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.31.2",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem94.inf"
+    },
+    {
+        "DeviceName":  "Realtek High Definition Audio",
+        "DriverProviderName":  "Realtek Semiconductor Corp.",
+        "DriverVersion":  "6.0.8988.1",
+        "DriverDate":  "\/Date(1594684800000)\/",
+        "InfName":  "oem29.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) Watchdog Timer Driver (Intel(R) WDT)",
+        "DriverProviderName":  "Intel",
+        "DriverVersion":  "11.7.0.1000",
+        "DriverDate":  "\/Date(1505779200000)\/",
+        "InfName":  "oem107.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) LPC Controller (Z490) - 0685",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.31.2",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem94.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) PCI Express Root Port #9 - 06B0",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.31.2",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem94.inf"
+    },
+    {
+        "DeviceName":  "Sound BlasterX AE-5 Plus",
+        "DriverProviderName":  "CREATIVE",
+        "DriverVersion":  "6.0.105.58",
+        "DriverDate":  "\/Date(1616457600000)\/",
+        "InfName":  "oem100.inf"
+    },
+    {
+        "DeviceName":  "Sound Blaster Audio Controller",
+        "DriverProviderName":  "CREATIVE",
+        "DriverVersion":  "6.0.105.58",
+        "DriverDate":  "\/Date(1616457600000)\/",
+        "InfName":  "oem100.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) PCI Express Root Port #7 - 06BE",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.31.2",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem94.inf"
+    },
+    {
+        "DeviceName":  "Realtek PCIe 2.5GbE Family Controller",
+        "DriverProviderName":  "Realtek",
+        "DriverVersion":  "10.54.1111.2021",
+        "DriverDate":  "\/Date(1636588800000)\/",
+        "InfName":  "oem31.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) PCI Express Root Port #6 - 06BD",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.31.2",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem94.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) PCI Express Root Port #1 - 06B8",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.31.2",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem94.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) PCI Express Root Port #21 - 06AC",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.31.2",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem94.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) PCI Express Root Port #17 - 06C0",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.31.2",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem94.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) Management Engine WMI Provider",
+        "DriverProviderName":  "Intel",
+        "DriverVersion":  "2408.5.4.0",
+        "DriverDate":  "\/Date(1708473600000)\/",
+        "InfName":  "oem90.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) iCLS Client",
+        "DriverProviderName":  "Intel",
+        "DriverVersion":  "1.71.99.0",
+        "DriverDate":  "\/Date(1701820800000)\/",
+        "InfName":  "oem26.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) Dynamic Application Loader Host Interface",
+        "DriverProviderName":  "Intel",
+        "DriverVersion":  "1.44.2023.710",
+        "DriverDate":  "\/Date(1689033600000)\/",
+        "InfName":  "oem43.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) Management Engine Interface #1",
+        "DriverProviderName":  "Intel",
+        "DriverVersion":  "2131.1.4.0",
+        "DriverDate":  "\/Date(1627344000000)\/",
+        "InfName":  "oem98.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) Wi-Fi 6 AX201 160MHz",
+        "DriverProviderName":  "Intel",
+        "DriverVersion":  "23.30.0.6",
+        "DriverDate":  "\/Date(1705795200000)\/",
+        "InfName":  "oem89.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) Shared SRAM - 06EF",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.31.2",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem94.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) Wireless Bluetooth(R)",
+        "DriverProviderName":  "Intel Corporation",
+        "DriverVersion":  "24.40.11.1",
+        "DriverDate":  "\/Date(1782950400000)\/",
+        "InfName":  "oem67.inf"
+    },
+    {
+        "DeviceName":  "G600",
+        "DriverProviderName":  "Logitech",
+        "DriverVersion":  "1.1.84.7627",
+        "DriverDate":  "\/Date(1772150400000)\/",
+        "InfName":  "oem53.inf"
+    },
+    {
+        "DeviceName":  "Razer Control Device",
+        "DriverProviderName":  "Razer Inc",
+        "DriverVersion":  "10.0.15063.0",
+        "DriverDate":  "\/Date(1659484800000)\/",
+        "InfName":  "oem1.inf"
+    },
+    {
+        "DeviceName":  "Razer Huntsman Elite",
+        "DriverProviderName":  "Razer Inc",
+        "DriverVersion":  "10.0.15063.0",
+        "DriverDate":  "\/Date(1597708800000)\/",
+        "InfName":  "oem42.inf"
+    },
+    {
+        "DeviceName":  "Razer Huntsman Elite",
+        "DriverProviderName":  "Razer Inc",
+        "DriverVersion":  "6.2.9200.16547",
+        "DriverDate":  "\/Date(1483315200000)\/",
+        "InfName":  "oem92.inf"
+    },
+    {
+        "DeviceName":  "HID-compliant consumer control device",
+        "DriverProviderName":  "Razer Inc",
+        "DriverVersion":  "10.0.15063.0",
+        "DriverDate":  "\/Date(1597708800000)\/",
+        "InfName":  "oem64.inf"
+    },
+    {
+        "DeviceName":  "Razer Huntsman Elite",
+        "DriverProviderName":  "Razer Inc",
+        "DriverVersion":  "10.0.15063.0",
+        "DriverDate":  "\/Date(1597708800000)\/",
+        "InfName":  "oem60.inf"
+    },
+    {
+        "DeviceName":  "Razer Huntsman Elite",
+        "DriverProviderName":  "Razer Inc",
+        "DriverVersion":  "10.0.15063.0",
+        "DriverDate":  "\/Date(1597708800000)\/",
+        "InfName":  "oem19.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) Thermal Subsystem - 06F9",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.31.2",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem99.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) Gaussian Mixture Model - 1911",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.7.3",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem103.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) PCIe Controller (x8) - 1905",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.7.4",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem87.inf"
+    },
+    {
+        "DeviceName":  "NVIDIA High Definition Audio",
+        "DriverProviderName":  "NVIDIA Corporation",
+        "DriverVersion":  "1.4.6.6",
+        "DriverDate":  "\/Date(1787616000000)\/",
+        "InfName":  "oem20.inf"
+    },
+    {
+        "DeviceName":  "NVIDIA GeForce RTX 3080",
+        "DriverProviderName":  "NVIDIA",
+        "DriverVersion":  "32.0.16.2147",
+        "DriverDate":  "\/Date(1795824000000)\/",
+        "InfName":  "oem11.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) PCIe Controller (x16) - 1901",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.7.4",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem87.inf"
+    },
+    {
+        "DeviceName":  "Intel(R) Host Bridge/DRAM Registers - 9B33",
+        "DriverProviderName":  "INTEL",
+        "DriverVersion":  "10.1.30.4",
+        "DriverDate":  "\/Date(-45964800000)\/",
+        "InfName":  "oem86.inf"
+    },
+    {
+        "DeviceName":  "Software Root",
+        "DriverProviderName":  "Focusrite Audio Engineering Ltd.",
+        "DriverVersion":  "4.25.0.335",
+        "DriverDate":  "\/Date(1478649600000)\/",
+        "InfName":  "oem6.inf"
+    }
+]

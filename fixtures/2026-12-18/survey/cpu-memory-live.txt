@@ -1,0 +1,2169 @@
+﻿cpu-memory-live survey  started 2026-12-18T09:58:51.6279113-06:00  user=USER  elevated=False
+
+==================== Win32_Processor (Get-CimInstance) ====================
+
+
+Name                          : Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz
+Manufacturer                  : GenuineIntel
+NumberOfCores                 : 10
+NumberOfEnabledCore           : 10
+NumberOfLogicalProcessors     : 20
+MaxClockSpeed                 : 3701
+CurrentClockSpeed             : 3701
+ExtClock                      : 100
+LoadPercentage                : 82
+L2CacheSize                   : 2560
+L3CacheSize                   : 20480
+VirtualizationFirmwareEnabled : False
+ThreadCount                   : 20
+Status                        : OK
+ProcessorId                   : BFEBFBFF000A0655
+Revision                      : 
+SocketDesignation             : U3E1
+
+
+
+
+
+==================== Registry HKLM CentralProcessor\0 (~MHz = nominal) ====================
+
+
+ProcessorNameString      : Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz
+~MHz                     : 3696
+Identifier               : Intel64 Family 6 Model 165 Stepping 5
+VendorIdentifier         : GenuineIntel
+Update Revision          : {224, 0, 0, 0}
+Previous Update Revision : {202, 0, 0, 0}
+
+
+
+
+Microcode Update Revision (hex bytes): E0 00 00 00
+
+
+==================== Win32_OperatingSystem uptime + memory ====================
+
+
+Caption                   : Microsoft Windows 11 Pro
+Version                   : 10.0.26200
+BuildNumber               : 26200
+LastBootUpTime            : 12/15/2026 1:45:34 PM
+LocalDateTime             : 12/18/2026 9:58:53 AM
+UptimeDays                : 2.84
+TotalVisibleMemGB         : 31.92
+FreePhysMemGB             : 20.22
+TotalVirtualMemGB         : 33.92
+FreeVirtualMemGB          : 20.72
+SizeStoredInPagingFilesGB : 2
+FreeSpaceInPagingFilesGB  : 2
+NumberOfProcesses         : 275
+
+
+
+
+
+==================== Win32_ComputerSystem ====================
+
+
+Manufacturer              : Micro-Star International Co., Ltd.
+Model                     : MS-7C71
+SystemType                : x64-based PC
+NumberOfProcessors        : 1
+NumberOfLogicalProcessors : 20
+TotalPhysicalMemoryGB     : 31.92
+AutomaticManagedPagefile  : True
+HypervisorPresent         : True
+
+
+
+
+
+==================== Win32_PageFileUsage / Win32_PageFileSetting ====================
+
+Name            AllocatedBaseSize CurrentUsage PeakUsage TempPageFile
+----            ----------------- ------------ --------- ------------
+C:\pagefile.sys              2048            0        67        False
+
+
+
+
+
+==================== Win32_PhysicalMemory (RAM modules) ====================
+
+BankLabel DeviceLocator  GB Speed ConfiguredClockSpeed ConfiguredVoltage MinVoltage MaxVoltage Manufacturer PartNumber          
+--------- -------------  -- ----- -------------------- ----------------- ---------- ---------- ------------ ----------          
+BANK 1    ChannelA-DIMM1 16  2133                 2133              1200          0          0 04CD         F4-3200C16-16GVS    
+BANK 3    ChannelB-DIMM1 16  2133                 2133              1200          0          0 04CD         F4-3200C16-16GVS    
+
+
+
+Module count: 2; total GB: 32
+
+
+==================== Win32_PhysicalMemoryArray (slots) ====================
+
+
+MemoryDevices         : 4
+MaxCapacityGB         : 64
+MemoryErrorCorrection : 3
+
+
+
+
+
+==================== powercfg /getactivescheme ====================
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+
+
+==================== powercfg /list ====================
+
+Existing Power Schemes (* Active)
+-----------------------------------
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced) *
+Power Scheme GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c  (High performance)
+Power Scheme GUID: a1841308-3541-4fab-bc81-f71556f20b4a  (Power saver)
+
+
+==================== powercfg /q SCHEME_CURRENT SUB_PROCESSOR (read-only query, incl. hidden aliases where shown) ====================
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+  GUID Alias: SCHEME_BALANCED
+  Subgroup GUID: 54533251-82be-4824-96c1-47b60b740d00  (Processor power management)
+    GUID Alias: SUB_PROCESSOR
+    Power Setting GUID: 893dee8e-2bef-41e0-89c6-b55d0929964c  (Minimum processor state)
+      GUID Alias: PROCTHROTTLEMIN
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000005
+    Current DC Power Setting Index: 0x00000005
+
+    Power Setting GUID: bc5038f7-23e0-4960-96da-33abaf5935ec  (Maximum processor state)
+      GUID Alias: PROCTHROTTLEMAX
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+
+
+==================== powercfg /qh SCHEME_CURRENT SUB_PROCESSOR (hidden settings incl. core parking) ====================
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+  GUID Alias: SCHEME_BALANCED
+  Subgroup GUID: 54533251-82be-4824-96c1-47b60b740d00  (Processor power management)
+    GUID Alias: SUB_PROCESSOR
+    Power Setting GUID: 06cadf0e-64ed-448a-8927-ce7bf90eb35d  (Processor performance increase threshold)
+      GUID Alias: PERFINCTHRESHOLD
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x0000003c
+    Current DC Power Setting Index: 0x0000005a
+
+    Power Setting GUID: 06cadf0e-64ed-448a-8927-ce7bf90eb35e  (Processor performance increase threshold for Processor Power Efficiency Class 1)
+      GUID Alias: PERFINCTHRESHOLD1
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x0000003c
+    Current DC Power Setting Index: 0x0000005a
+
+    Power Setting GUID: 0cc5b647-c1df-4637-891a-dec35c318583  (Processor performance core parking min cores)
+      GUID Alias: CPMINCORES
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+    Power Setting GUID: 0cc5b647-c1df-4637-891a-dec35c318584  (Processor performance core parking min cores for Processor Power Efficiency Class 1)
+      GUID Alias: CPMINCORES1
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 12a0ab44-fe28-4fa9-b3bd-4b64f44960a6  (Processor performance decrease threshold)
+      GUID Alias: PERFDECTHRESHOLD
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000014
+    Current DC Power Setting Index: 0x0000001e
+
+    Power Setting GUID: 12a0ab44-fe28-4fa9-b3bd-4b64f44960a7  (Processor performance decrease threshold for Processor Power Efficiency Class 1)
+      GUID Alias: PERFDECTHRESHOLD1
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000014
+    Current DC Power Setting Index: 0x0000001e
+
+    Power Setting GUID: 12fd031f-53d2-4bf4-ac6d-c699fc9538c7  (Hybrid containment zone important utility percentage)
+      GUID Alias: HETEROCONTAINMENTHYBRIDIMPUTILTHRESHOLD
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0xffffffff
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 1a98ad09-af22-42ca-8e61-f0a5802c270a  (Processor Restriction Count)
+      GUID Alias: RESTRICTIONCOUNT
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000040
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Processor Restriction Count
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 1facfc65-a930-4bc5-9f38-504ec097bbc0  (Initial performance for Processor Power Efficiency Class 1 when unparked)
+      GUID Alias: HETEROCLASS1INITIALPERF
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000032
+    Current DC Power Setting Index: 0x00000032
+
+    Power Setting GUID: 2430ab6f-a520-44a2-9601-f7f23b5134b1  (Processor performance core parking concurrency threshold)
+      GUID Alias: CPCONCURRENCY
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000061
+    Current DC Power Setting Index: 0x00000061
+
+    Power Setting GUID: 2ddd5a84-5a71-437e-912a-db0b8c788732  (Processor performance core parking increase time)
+      GUID Alias: CPINCREASETIME
+      Minimum Possible Setting: 0x00000001
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Time check intervals
+    Current AC Power Setting Index: 0x00000003
+    Current DC Power Setting Index: 0x00000003
+
+    Power Setting GUID: 36687f9e-e3a5-4dbf-b1dc-15eb381c6863  (Processor energy performance preference policy)
+      GUID Alias: PERFEPP
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000021
+    Current DC Power Setting Index: 0x00000032
+
+    Power Setting GUID: 36687f9e-e3a5-4dbf-b1dc-15eb381c6864  (Processor energy performance preference policy for Processor Power Efficiency Class 1)
+      GUID Alias: PERFEPP1
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000021
+    Current DC Power Setting Index: 0x00000032
+
+    Power Setting GUID: 36687f9e-e3a5-4dbf-b1dc-15eb381c6865  (Processor energy performance preference policy for Processor Power Efficiency Class 2)
+      GUID Alias: PERFEPP2
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000021
+    Current DC Power Setting Index: 0x00000032
+
+    Power Setting GUID: 3b04d4fd-1cc7-4f23-ab1c-d1337819c4bb  (Allow Throttle States)
+      GUID Alias: THROTTLING
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Off
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: On
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Automatic
+    Current AC Power Setting Index: 0x00000002
+    Current DC Power Setting Index: 0x00000002
+
+    Power Setting GUID: 4009efa7-e72d-4cba-9edf-91084ea8cbc3  (Processor performance increase time for Processor Power Efficiency Class 1)
+      GUID Alias: HETEROINCREASETIME
+      Minimum Possible Setting: 0x00000001
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Time check intervals
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000001
+
+    Power Setting GUID: 40fbefc7-2e9d-4d25-a185-0cfd8574bac6  (Processor performance decrease policy)
+      GUID Alias: PERFDECPOL
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Ideal
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Single
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Rocket
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 40fbefc7-2e9d-4d25-a185-0cfd8574bac7  (Processor performance decrease policy for Processor Power Efficiency Class 1)
+      GUID Alias: PERFDECPOL1
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Ideal
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Single
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Rocket
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 43f278bc-0f8a-46d0-8b31-9a23e615d713  (Long running threads' processor architecture lower limit)
+      GUID Alias: LONGTHREADARCHCLASSLOWERTHRESHOLD
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x000000ff
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Processor Architecture Class
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 447235c7-6a8d-4cc0-8e24-9eaf70b96e2b  (Processor performance core parking parked performance state)
+      GUID Alias: CPPERF
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: No Preference
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Deepest Performance State
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Lightest Performance State
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 447235c7-6a8d-4cc0-8e24-9eaf70b96e2c  (Processor performance core parking parked performance state for Processor Power Efficiency Class 1)
+      GUID Alias: CPPERF1
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: No Preference
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Deepest Performance State
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Lightest Performance State
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 45bcc044-d885-43e2-8605-ee0ec6e96b59  (Processor performance boost policy)
+      GUID Alias: PERFBOOSTPOL
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x0000003c
+    Current DC Power Setting Index: 0x00000028
+
+    Power Setting GUID: 465e1f50-b610-473a-ab58-00d1077dc418  (Processor performance increase policy)
+      GUID Alias: PERFINCPOL
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Ideal
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Single
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Rocket
+      Possible Setting Index: 003
+      Possible Setting Friendly Name: IdealAggressive
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 465e1f50-b610-473a-ab58-00d1077dc419  (Processor performance increase policy for Processor Power Efficiency Class 1)
+      GUID Alias: PERFINCPOL1
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Ideal
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Single
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Rocket
+      Possible Setting Index: 003
+      Possible Setting Friendly Name: IdealAggressive
+    Current AC Power Setting Index: 0x00000003
+    Current DC Power Setting Index: 0x00000003
+
+    Power Setting GUID: 4b70f900-cdd9-4e66-aa26-ae8417f98173  (Latency sensitivity hint processor energy performance preference)
+      GUID Alias: LATENCYHINTEPP
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+    Power Setting GUID: 4b70f900-cdd9-4e66-aa26-ae8417f98174  (Latency sensitivity hint processor energy performance preference for Processor Power Efficiency Class 1)
+      GUID Alias: LATENCYHINTEPP1
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+    Power Setting GUID: 4b70f900-cdd9-4e66-aa26-ae8417f98175  (Latency sensitivity hint processor energy performance preference for Processor Power Efficiency Class 2)
+      GUID Alias: LATENCYHINTEPP2
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+    Power Setting GUID: 4b92d758-5a24-4851-a470-815d78aee119  (Processor idle demote threshold)
+      GUID Alias: IDLEDEMOTE
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000028
+    Current DC Power Setting Index: 0x00000014
+
+    Power Setting GUID: 4bdaf4e9-d103-46d7-a5f0-6280121616ef  (Processor performance core parking distribution threshold)
+      GUID Alias: CPDISTRIBUTION
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x0000005a
+    Current DC Power Setting Index: 0x0000005a
+
+    Power Setting GUID: 4d2b0152-7d5c-498b-88e2-34345392a2c5  (Processor performance time check interval)
+      GUID Alias: PERFCHECK
+      Minimum Possible Setting: 0x00000001
+      Maximum Possible Setting: 0x00001388
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Milliseconds
+    Current AC Power Setting Index: 0x0000001e
+    Current DC Power Setting Index: 0x0000001e
+
+    Power Setting GUID: 4e4450b3-6179-4e91-b8f1-5bb9938f81a1  (Processor duty cycling)
+      GUID Alias: PERFDUTYCYCLING
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Disabled
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Enabled
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 53824d46-87bd-4739-aa1b-aa793fac36d6  (Short running threads' processor architecture lower limit)
+      GUID Alias: SHORTTHREADARCHCLASSLOWERTHRESHOLD
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x000000ff
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Processor Architecture Class
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 5ba7419a-295c-4b02-841b-66799388d6da  (WPS minimum efficiency score for small cores)
+      GUID Alias: WPSMINEFFICIENCYTHRESHOLD
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x000000ff
+      Possible Settings increment: 0x00000001
+      Possible Settings units: WPS score
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 5d76a2ca-e8c0-402f-a133-2158492d58ad  (Processor idle disable)
+      GUID Alias: IDLEDISABLE
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Enable idle
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Disable idle
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 603fe9ce-8d01-4b48-a968-1d706c28fd5c  (Processor resource priority)
+      GUID Alias: RESOURCEPRIORITY
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+    Power Setting GUID: 603fe9ce-8d01-4b48-a968-1d706c28fd5d  (Processor resource priority for Processor Power Efficiency Class 1)
+      GUID Alias: RESOURCEPRIORITY1
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+    Power Setting GUID: 603fe9ce-8d01-4b48-a968-1d706c28fd5e  (Processor resource priority for Processor Power Efficiency Class 2)
+      GUID Alias: RESOURCEPRIORITY2
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+    Power Setting GUID: 60fbe21b-efd9-49f2-b066-8674d8e9f423  (Hetero containment policy.)
+      GUID Alias: HETEROCONTAINMENTPOLICY
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Disabled
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Enabled
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000001
+
+    Power Setting GUID: 616cdaa5-695e-4545-97ad-97dc2d1bdd88  (Latency sensitivity hint min unparked cores/packages)
+      GUID Alias: LATENCYHINTUNPARK
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000032
+    Current DC Power Setting Index: 0x00000032
+
+    Power Setting GUID: 616cdaa5-695e-4545-97ad-97dc2d1bdd89  (Latency sensitivity hint min unparked cores/packages for Processor Power Efficiency Class 1)
+      GUID Alias: LATENCYHINTUNPARK1
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 619b7505-003b-4e82-b7a6-4dd29c300971  (Latency sensitivity hint processor performance)
+      GUID Alias: LATENCYHINTPERF
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000063
+    Current DC Power Setting Index: 0x00000063
+
+    Power Setting GUID: 619b7505-003b-4e82-b7a6-4dd29c300972  (Latency sensitivity hint processor performance for Processor Power Efficiency Class 1)
+      GUID Alias: LATENCYHINTPERF1
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000032
+    Current DC Power Setting Index: 0x00000032
+
+    Power Setting GUID: 619b7505-003b-4e82-b7a6-4dd29c300973  (Latency sensitivity hint processor performance for Processor Power Efficiency Class 2)
+      GUID Alias: LATENCYHINTPERF2
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000032
+    Current DC Power Setting Index: 0x00000032
+
+    Power Setting GUID: 64fcee6b-5b1f-45a4-a76a-19b2c36ee290  (Processor performance increase time for a containment zone)
+      GUID Alias: HETEROCONTAINMENTINCREASETIME
+      Minimum Possible Setting: 0x00000001
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Time check intervals
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000001
+
+    Power Setting GUID: 6788488b-1b90-4d11-8fa7-973e470dff47  (Processor hybrid containment concurrency threshold)
+      GUID Alias: HETEROHYBRIDCONTAINMENTTHRESHOLD
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 69439b22-221b-4830-bd34-f7bcece24583  (Processor efficiency containment concurrency threshold)
+      GUID Alias: HETEROEFFICIENCYCONTAINMENTTHRESHOLD
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 6c2993b0-8f48-481f-bcc6-00dd2742aa06  (Processor idle threshold scaling)
+      GUID Alias: IDLESCALING
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Disable scaling
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Enable scaling
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 6ece9e1f-b6dd-42bf-b1b7-5a512b10c092  (Efficiency containment zone important utility percentage)
+      GUID Alias: HETEROCONTAINMENTEFFICIENCYIMPUTILTHRESHOLD
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0xffffffff
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 6ff13aeb-7897-4356-9999-dd9930af065f  (Processor performance decrease time for a containment zone.)
+      GUID Alias: HETEROCONTAINMENTDECREASETIME
+      Minimum Possible Setting: 0x00000001
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Time check intervals
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000001
+
+    Power Setting GUID: 71021b41-c749-4d21-be74-a00f335d582b  (Processor performance core parking decrease policy)
+      GUID Alias: CPDECREASEPOL
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Ideal number of cores
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Single core
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: All possible cores
+      Possible Setting Index: 003
+      Possible Setting Friendly Name: One eighth cores
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 75b0ae3f-bce0-45a7-8c89-c9611c25e100  (Maximum processor frequency)
+      GUID Alias: PROCFREQMAX
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0xffffffff
+      Possible Settings increment: 0x00000001
+      Possible Settings units: MHz
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 75b0ae3f-bce0-45a7-8c89-c9611c25e101  (Maximum processor frequency for Processor Power Efficiency Class 1)
+      GUID Alias: PROCFREQMAX1
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0xffffffff
+      Possible Settings increment: 0x00000001
+      Possible Settings units: MHz
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 75b0ae3f-bce0-45a7-8c89-c9611c25e102  (Maximum processor frequency for Processor Power Efficiency Class 2)
+      GUID Alias: PROCFREQMAX2
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0xffffffff
+      Possible Settings increment: 0x00000001
+      Possible Settings units: MHz
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 7b224883-b3cc-4d79-819f-8374152cbe7c  (Processor idle promote threshold)
+      GUID Alias: IDLEPROMOTE
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x0000003c
+    Current DC Power Setting Index: 0x00000028
+
+    Power Setting GUID: 7d24baa7-0b84-480f-840c-1b0743c00f5f  (Processor performance history count)
+      GUID Alias: PERFHISTORY
+      Minimum Possible Setting: 0x00000001
+      Maximum Possible Setting: 0x00000080
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Time check intervals
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000001
+
+    Power Setting GUID: 7d24baa7-0b84-480f-840c-1b0743c00f60  (Processor performance history count for Processor Power Efficiency Class 1)
+      GUID Alias: PERFHISTORY1
+      Minimum Possible Setting: 0x00000001
+      Maximum Possible Setting: 0x00000080
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Time check intervals
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000001
+
+    Power Setting GUID: 7f2492b6-60b1-45e5-ae55-773f8cd5caec  (Processor performance decrease time for Processor Power Efficiency Class 1)
+      GUID Alias: HETERODECREASETIME
+      Minimum Possible Setting: 0x00000001
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Time check intervals
+    Current AC Power Setting Index: 0x00000003
+    Current DC Power Setting Index: 0x00000003
+
+    Power Setting GUID: 7f2f5cfa-f10c-4823-b5e1-e93ae85f46b5  (Heterogeneous policy in effect)
+      GUID Alias: HETEROPOLICY
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Use heterogeneous policy 0
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Use heterogeneous policy 1
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Use heterogeneous policy 2
+      Possible Setting Index: 003
+      Possible Setting Friendly Name: Use heterogeneous policy 3
+      Possible Setting Index: 004
+      Possible Setting Friendly Name: Use heterogeneous policy 4
+    Current AC Power Setting Index: 0x00000004
+    Current DC Power Setting Index: 0x00000004
+
+    Power Setting GUID: 828423eb-8662-4344-90f7-52bf15870f5a  (Short running threads' processor architecture upper limit)
+      GUID Alias: SHORTTHREADARCHCLASSUPPERTHRESHOLD
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x000000ff
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Processor Architecture Class
+    Current AC Power Setting Index: 0x000000ff
+    Current DC Power Setting Index: 0x000000ff
+
+    Power Setting GUID: 893dee8e-2bef-41e0-89c6-b55d0929964c  (Minimum processor state)
+      GUID Alias: PROCTHROTTLEMIN
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000005
+    Current DC Power Setting Index: 0x00000005
+
+    Power Setting GUID: 893dee8e-2bef-41e0-89c6-b55d0929964d  (Minimum processor state for Processor Power Efficiency Class 1)
+      GUID Alias: PROCTHROTTLEMIN1
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000005
+    Current DC Power Setting Index: 0x00000005
+
+    Power Setting GUID: 893dee8e-2bef-41e0-89c6-b55d0929964e  (Minimum processor state for Processor Power Efficiency Class 2)
+      GUID Alias: PROCTHROTTLEMIN2
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000005
+    Current DC Power Setting Index: 0x00000005
+
+    Power Setting GUID: 8baa4a8a-14c6-4451-8e8b-14bdbd197537  (Processor performance autonomous mode)
+      GUID Alias: PERFAUTONOMOUS
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Disabled
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Enabled
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000001
+
+    Power Setting GUID: 93b8b6dc-0698-4d1c-9ee4-0644e900c85d  (Heterogeneous thread scheduling policy)
+      GUID Alias: SCHEDPOLICY
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: All processors
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Performant processors
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Prefer performant processors
+      Possible Setting Index: 003
+      Possible Setting Friendly Name: Efficient processors
+      Possible Setting Index: 004
+      Possible Setting Friendly Name: Prefer efficient processors
+      Possible Setting Index: 005
+      Possible Setting Friendly Name: Automatic
+    Current AC Power Setting Index: 0x00000005
+    Current DC Power Setting Index: 0x00000005
+
+    Power Setting GUID: 943c8cb6-6f93-4227-ad87-e9a3feec08d1  (Processor performance core parking overutilization threshold)
+      GUID Alias: CPOVERUTIL
+      Minimum Possible Setting: 0x00000005
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000055
+    Current DC Power Setting Index: 0x00000055
+
+    Power Setting GUID: 94d3a615-a899-4ac5-ae2b-e4d8f634367f  (System cooling policy)
+      GUID Alias: SYSCOOLPOL
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Passive
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Active
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 97cfac41-2217-47eb-992d-618b1977c907  (Processor performance core parking soft park latency)
+      GUID Alias: SOFTPARKLATENCY
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0xffffffff
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Microseconds
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: 984cf492-3bed-4488-a8f9-4286c97bf5aa  (Processor performance increase time)
+      GUID Alias: PERFINCTIME
+      Minimum Possible Setting: 0x00000001
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Time check intervals
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000001
+
+    Power Setting GUID: 984cf492-3bed-4488-a8f9-4286c97bf5ab  (Processor performance increase time for Processor Power Efficiency Class 1)
+      GUID Alias: PERFINCTIME1
+      Minimum Possible Setting: 0x00000001
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Time check intervals
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000001
+
+    Power Setting GUID: 9943e905-9a30-4ec1-9b99-44dd3b76f7a2  (Processor idle state maximum)
+      GUID Alias: IDLESTATEMAX
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000014
+      Possible Settings increment: 0x00000001
+      Possible Settings units: State Type
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: b000397d-9b0b-483d-98c9-692a6060cfbf  (Processor performance level increase threshold for Processor Power Efficiency Class 1 processor count increase)
+      GUID Alias: HETEROINCREASETHRESHOLD
+    Current AC Power Setting Index: 0x000000ff
+    Current DC Power Setting Index: 0x000000ff
+
+    Power Setting GUID: b000397d-9b0b-483d-98c9-692a6060cfc0  (Processor performance level increase threshold for Processor Power Efficiency Class 2 processor count increase)
+      GUID Alias: HETEROINCREASETHRESHOLD1
+    Current AC Power Setting Index: 0x000000ff
+    Current DC Power Setting Index: 0x000000ff
+
+    Power Setting GUID: b0deaf6b-59c0-4523-8a45-ca7f40244114  (Module unpark policy)
+      GUID Alias: MODULEUNPARKPOLICY
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Disabled
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Round robin
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Sequential
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000001
+
+    Power Setting GUID: b28a6829-c5f7-444e-8f61-10e24e85c532  (Smt threads unpark policy)
+      GUID Alias: SMTUNPARKPOLICY
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Core
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Core per Thread
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Round robin
+      Possible Setting Index: 003
+      Possible Setting Friendly Name: Sequential
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: b669a5e9-7b1d-4132-baaa-49190abcfeb6  (Complex unpark policy)
+      GUID Alias: COMPLEXUNPARKPOLICY
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Disabled
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Round robin
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Sequential
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: bae08b81-2d5e-4688-ad6a-13243356654b  (Heterogeneous short running thread scheduling policy)
+      GUID Alias: SHORTSCHEDPOLICY
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: All processors
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Performant processors
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Prefer performant processors
+      Possible Setting Index: 003
+      Possible Setting Friendly Name: Efficient processors
+      Possible Setting Index: 004
+      Possible Setting Friendly Name: Prefer efficient processors
+      Possible Setting Index: 005
+      Possible Setting Friendly Name: Automatic
+    Current AC Power Setting Index: 0x00000005
+    Current DC Power Setting Index: 0x00000005
+
+    Power Setting GUID: bc5038f7-23e0-4960-96da-33abaf5935ec  (Maximum processor state)
+      GUID Alias: PROCTHROTTLEMAX
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+    Power Setting GUID: bc5038f7-23e0-4960-96da-33abaf5935ed  (Maximum processor state for Processor Power Efficiency Class 1)
+      GUID Alias: PROCTHROTTLEMAX1
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+    Power Setting GUID: bc5038f7-23e0-4960-96da-33abaf5935ee  (Maximum processor state for Processor Power Efficiency Class 2)
+      GUID Alias: PROCTHROTTLEMAX2
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+    Power Setting GUID: be337238-0d82-4146-a960-4f3749d470c7  (Processor performance boost mode)
+      GUID Alias: PERFBOOSTMODE
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Disabled
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Enabled
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Aggressive
+      Possible Setting Index: 003
+      Possible Setting Friendly Name: Efficient Enabled
+      Possible Setting Index: 004
+      Possible Setting Friendly Name: Efficient Aggressive
+      Possible Setting Index: 005
+      Possible Setting Friendly Name: Aggressive At Guaranteed
+      Possible Setting Index: 006
+      Possible Setting Friendly Name: Efficient Aggressive At Guaranteed
+    Current AC Power Setting Index: 0x00000002
+    Current DC Power Setting Index: 0x00000002
+
+    Power Setting GUID: bf903d33-9d24-49d3-a468-e65e0325046a  (Long running threads' processor architecture upper limit)
+      GUID Alias: LONGTHREADARCHCLASSUPPERTHRESHOLD
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x000000ff
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Processor Architecture Class
+    Current AC Power Setting Index: 0x000000ff
+    Current DC Power Setting Index: 0x000000ff
+
+    Power Setting GUID: c4581c31-89ab-4597-8e2b-9c9cab440e6b  (Processor idle time check)
+      GUID Alias: IDLECHECK
+      Minimum Possible Setting: 0x00000001
+      Maximum Possible Setting: 0x00030d40
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Microseconds
+    Current AC Power Setting Index: 0x0000c350
+    Current DC Power Setting Index: 0x0000c350
+
+    Power Setting GUID: c7be0679-2817-4d69-9d02-519a537ed0c6  (Processor performance core parking increase policy)
+      GUID Alias: CPINCREASEPOL
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Ideal number of cores
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Single core
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: All possible cores
+      Possible Setting Index: 003
+      Possible Setting Friendly Name: One eighth cores
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: cfeda3d0-7697-4566-a922-a9086cd49dfa  (Processor autonomous activity window)
+      GUID Alias: PERFAUTONOMOUSWINDOW
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x4bb2a980
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Microseconds
+    Current AC Power Setting Index: 0x00007530
+    Current DC Power Setting Index: 0x00007530
+
+    Power Setting GUID: d8edeb9b-95cf-4f95-a73c-b061973693c8  (Processor performance decrease time)
+      GUID Alias: PERFDECTIME
+      Minimum Possible Setting: 0x00000001
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Time check intervals
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000001
+
+    Power Setting GUID: d8edeb9b-95cf-4f95-a73c-b061973693c9  (Processor performance decrease time for Processor Power Efficiency Class 1)
+      GUID Alias: PERFDECTIME1
+      Minimum Possible Setting: 0x00000001
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Time check intervals
+    Current AC Power Setting Index: 0x00000002
+    Current DC Power Setting Index: 0x00000002
+
+    Power Setting GUID: d92998c2-6a48-49ca-85d4-8cceec294570  (Short vs. long running thread threshold)
+      GUID Alias: SHORTTHREADRUNTIMETHRESHOLD
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x000186a0
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Microseconds
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: dfd10d17-d5eb-45dd-877a-9a34ddd15c82  (Processor performance core parking decrease time)
+      GUID Alias: CPDECREASETIME
+      Minimum Possible Setting: 0x00000001
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Time check intervals
+    Current AC Power Setting Index: 0x0000000a
+    Current DC Power Setting Index: 0x0000000a
+
+    Power Setting GUID: e0007330-f589-42ed-a401-5ddb10e785d3  (Processor performance core parking utility distribution)
+      GUID Alias: DISTRIBUTEUTIL
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Disabled
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Enabled
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: ea062031-0e34-4ff1-9b6d-eb1059334028  (Processor performance core parking max cores)
+      GUID Alias: CPMAXCORES
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+    Power Setting GUID: ea062031-0e34-4ff1-9b6d-eb1059334029  (Processor performance core parking max cores for Processor Power Efficiency Class 1)
+      GUID Alias: CPMAXCORES1
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+    Power Setting GUID: f735a673-2066-4f80-a0c5-ddee0cf1bf5d  (Processor performance core parking concurrency headroom threshold)
+      GUID Alias: CPHEADROOM
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000014
+    Current DC Power Setting Index: 0x00000014
+
+    Power Setting GUID: f8861c27-95e7-475c-865b-13c0cb3f9d6b  (Processor performance level decrease threshold for Processor Power Efficiency Class 1 processor count decrease)
+      GUID Alias: HETERODECREASETHRESHOLD
+    Current AC Power Setting Index: 0x000000ff
+    Current DC Power Setting Index: 0x000000ff
+
+    Power Setting GUID: f8861c27-95e7-475c-865b-13c0cb3f9d6c  (Processor performance level decrease threshold for Processor Power Efficiency Class 2 processor count decrease)
+      GUID Alias: HETERODECREASETHRESHOLD1
+    Current AC Power Setting Index: 0x000000ff
+    Current DC Power Setting Index: 0x000000ff
+
+    Power Setting GUID: fddc842b-8364-4edc-94cf-c17f60de1c80  (A floor performance for Processor Power Efficiency Class 0 when there are Processor Power Efficiency Class 1 processors unparked)
+      GUID Alias: HETEROCLASS0FLOORPERF
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0x00000064
+      Possible Settings increment: 0x00000001
+      Possible Settings units: %
+    Current AC Power Setting Index: 0x00000064
+    Current DC Power Setting Index: 0x00000064
+
+
+
+==================== powercfg /q SCHEME_CURRENT SUB_SLEEP + SUB_PCIEXPRESS + SUB_DISK (context) ====================
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+  GUID Alias: SCHEME_BALANCED
+  Subgroup GUID: 501a4d13-42af-4429-9fd1-a8218c268e20  (PCI Express)
+    GUID Alias: SUB_PCIEXPRESS
+    Power Setting GUID: ee12f906-d277-404b-b6da-e5fa1a576df5  (Link State Power Management)
+      GUID Alias: ASPM
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Off
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Moderate power savings
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Maximum power savings
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000002
+
+
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+  GUID Alias: SCHEME_BALANCED
+  Subgroup GUID: 0012ee47-9041-4b5d-9b77-535fba8b1442  (Hard disk)
+    GUID Alias: SUB_DISK
+    Power Setting GUID: 6738e2c4-e8a5-4a42-b16a-e040e769756e  (Turn off hard disk after)
+      GUID Alias: DISKIDLE
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0xffffffff
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Seconds
+    Current AC Power Setting Index: 0x000004b0
+    Current DC Power Setting Index: 0x00000258
+
+
+
+==================== powercfg /availablesleepstates ====================
+The following sleep states are available on this system:
+    Standby (S3)
+    Hibernate
+    Fast Startup
+
+The following sleep states are not available on this system:
+    Standby (S1)
+	The system firmware does not support this standby state.
+
+    Standby (S2)
+	The system firmware does not support this standby state.
+
+    Standby (S0 Low Power Idle)
+	The system firmware does not support this standby state.
+
+    Hybrid Sleep
+	The hypervisor does not support this standby state.
+
+
+
+==================== Power overlay (PowerSchemePersonality / ActiveOverlay) registry read ====================
+
+
+ActivePowerScheme          : 381b4222-f694-41f0-9685-ff5bb260df2e
+ActiveOverlayAcPowerScheme : 
+ActiveOverlayDcPowerScheme : 
+
+
+
+
+
+
+HibernateEnabled        : 
+HibernateEnabledDefault : 1
+CsEnabled               : 
+PlatformAoAcOverride    : 
+
+
+
+
+
+==================== Thermal: MSAcpi_ThermalZoneTemperature (root\wmi) ====================
+ERROR (CIM): Microsoft.Management.Infrastructure.CimException: Access denied 
+
+ERROR (WMI): System.Management.ManagementException: Access denied 
+
+
+==================== Thermal: Get-Counter Thermal Zone Information ====================
+
+Path                                                                     CookedValue C(from K)
+----                                                                     ----------- ---------
+\\THISPC\thermal zone information(\_tz.tz00)\temperature                        301      27.9
+\\THISPC\thermal zone information(\_tz.tz00)\high precision temperature        3010    2736.8
+\\THISPC\thermal zone information(\_tz.tz00)\% passive limit                    100    -173.1
+\\THISPC\thermal zone information(\_tz.tz00)\throttle reasons                     0    -273.2
+
+
+
+\Thermal Zone Information(\_TZ.TZ00)\High Precision Temperature
+\Thermal Zone Information(\_TZ.TZ00)\Throttle Reasons
+\Thermal Zone Information(\_TZ.TZ00)\% Passive Limit
+\Thermal Zone Information(\_TZ.TZ00)\Temperature
+
+
+==================== Thermal: Win32_TemperatureProbe (cimv2) ====================
+count=2
+
+
+Name           CurrentReading Status
+----           -------------- ------
+Numeric Sensor                OK    
+Numeric Sensor                OK    
+
+
+
+
+==================== Win32_PerfFormattedData_Counters_ThermalZoneInformation ====================
+
+Name      Temperature HighPrecisionTemperature PercentPassiveLimit ThrottleReasons
+----      ----------- ------------------------ ------------------- ---------------
+\_TZ.TZ00         301                     3010                 100               0
+
+
+
+
+==================== Win32_PerfFormattedData_Counters_ProcessorInformation (per-core snapshot) ====================
+
+Name     PercentProcessorTime PercentProcessorPerformance PercentofMaximumFrequency ProcessorFrequency PercentPerformanceLimit ParkingStatus PercentIdleTime PercentC1Time PercentC2Time
+----     -------------------- --------------------------- ------------------------- ------------------ ----------------------- ------------- --------------- ------------- -------------
+0,0                        40                          33                       100               3701                     100             0              59             0            77
+0,1                         5                          33                        94               3500                     100             0              94            17            76
+0,10                       16                          33                       100               3701                     100             0              83             0            89
+0,11                       64                          33                        83               3100                     100             0              41            24             6
+0,12                       52                          34                       100               3701                     100             0              53            17            42
+0,13                        0                          33                        67               2500                     100             0             100             0            96
+0,14                       16                          34                        67               2500                     100             0              83             0            80
+0,15                        5                          32                        72               2700                     100             0              94            21            74
+0,16                        0                          33                       100               3701                     100             0             100             0            89
+0,17                        0                          33                        72               2700                     100             0             112             0            97
+0,18                       64                          33                        83               3100                     100             0              35            20            11
+0,19                        5                          34                       100               3701                     100             0              94             0            96
+0,2                        88                          33                        72               2700                     100             0              11            12             0
+0,3                        10                          33                        59               2200                     100             0              89             0            92
+0,4                        22                          33                        67               2500                     100             0              77             0            80
+0,5                         0                          32                        67               2500                     100             0             100             0            98
+0,6                        22                          33                       100               3701                     100             0              77             0            82
+0,7                        10                          33                        72               2700                     100             0              89             0            98
+0,8                        22                          33                        67               2500                     100             0              77             0            89
+0,9                        16                          32                        67               2500                     100             0              83             0            94
+0,_Total                   22                          33                        80               2995                     100             0              78             5            73
+_Total                     22                          33                        80               2995                     100             0              78             5            73
+
+
+
+
+static section done 2026-12-18T09:59:13.0720678-06:00
+
+
+#################### APPENDED: cpu-memory-live_counters.txt ####################
+=== Get-Counter sample: 40 samples x 2 s, started 2026-12-18T09:58:16.0869770-06:00 ===
+Elapsed: 86 s; samples collected: 40
+
+--- Summary per counter (min / avg / max / last) ---
+
+Counter                                                 N         Min           Avg           Max         Last
+-------                                                 -         ---           ---           ---         ----
+\processor(_total)\% processor time                    40     25.5966       42.2184       65.3116      42.8205
+\processor(_total)\% dpc time                          40      0.3467        0.6883        1.3859       0.4238
+\processor(_total)\% interrupt time                    40      0.1928        0.9517        1.5065       0.8477
+\processor(_total)\% privileged time                   40      8.8373       16.3555       25.6773      13.2546
+\processor(_total)\interrupts/sec                      40  13001.8615    18198.1881    27329.4899   16814.9016
+\processor(_total)\dpcs queued/sec                     40   2353.1115     2895.4213     3636.5296    2780.4672
+\processor information(_total)\% processor performance 40     21.6446       28.9146       37.8849      27.1477
+\processor information(_total)\% processor utility     40      9.5576       12.6262       17.4533       12.541
+\processor information(_total)\% of maximum frequency  40          45          66.1            80           74
+\processor information(_total)\processor frequency     40        1685      2477.375          2975         2785
+\processor information(_total)\% performance limit     40         100           100           100          100
+\processor information(_total)\parking status          40           0             0             0            0
+\system\processor queue length                         40           0         0.075             1            0
+\system\context switches/sec                           40  16378.1257    28024.9466    42374.3877   27950.5719
+\system\threads                                        40        4742       4857.35          5202         4799
+\system\processes                                      40         271         276.4           285          279
+\memory\available mbytes                               40       20561      20652.95         20789        20575
+\memory\pages/sec                                      40      1.9701      180.4685     2264.6382     658.0258
+\memory\page faults/sec                                40  11981.2645    37100.9358    62524.9658   34519.0006
+\memory\page reads/sec                                 40      1.4856       44.3317      466.1034      60.1342
+\memory\pages input/sec                                40      1.9701      180.4685     2264.6382     658.0258
+\memory\% committed bytes in use                       40     38.6711       39.0749       39.4537      39.3866
+\memory\committed bytes                                40 14084911104 14231976345.6   14369959936  14345515008
+\memory\commit limit                                   40 36422311936   36422311936   36422311936  36422311936
+\memory\pool nonpaged bytes                            40   674488320   677267660.8     681463808    678989824
+\memory\pool paged bytes                               40   920498176     921753088     922963968    922038272
+\memory\cache bytes                                    40   485507072   491661414.4     502034432    499568640
+\memory\modified page list bytes                       40   269430784     291372544     310439936    291860480
+\memory\standby cache normal priority bytes            40 15860723712 15879058534.4   15890673664  15890526208
+\memory\free & zero page list bytes                    40  4740960256  4843099443.2    4988768256   4742086656
+\paging file(_total)\% usage                           40      0.0366        0.0366        0.0366       0.0366
+\physicaldisk(_total)\avg. disk sec/transfer           40      0.0004         0.006        0.0176       0.0016
+\physicaldisk(_total)\current disk queue length        40           0         0.175             4            0
+\physicaldisk(_total)\% idle time                      40     86.0939       92.7741       97.1537      93.8091
+\physicaldisk(_total)\disk bytes/sec                   40 332680.0513  1800700.9187 11252070.0364 5547519.6443
+\physicaldisk(0 d:)\avg. disk sec/transfer             40           0             0        0.0006            0
+\physicaldisk(1 c:)\avg. disk sec/transfer             40      0.0004         0.006         0.018       0.0016
+\physicaldisk(0 d:)\current disk queue length          40           0             0             0            0
+\physicaldisk(1 c:)\current disk queue length          40           0         0.175             4            0
+\physicaldisk(0 d:)\% idle time                        40     85.0709       99.6148      100.0554     100.0105
+\physicaldisk(1 c:)\% idle time                        40     73.9794       85.9335       94.2592      87.6078
+
+
+
+
+--- Raw time series (Processor Time, % of Max Freq, Perf, DPC, Interrupt, Queue, AvailMB, Pages/sec, Disk sec/Transfer) ---
+09:58:22  % processor time=52.0487; % dpc time=0.6579; % interrupt time=0.8901; % processor performance=27.4581; % of maximum frequency=72; processor frequency=2690; % performance limit=100; processor queue length=0; available mbytes=20608; pages/sec=2264.6382; avg. disk sec/transfer=0.0006; 
+09:58:24  % processor time=41.9344; % dpc time=0.463; % interrupt time=1.1189; % processor performance=29.6652; % of maximum frequency=76; processor frequency=2830; % performance limit=100; processor queue length=0; available mbytes=20581; pages/sec=645.7635; avg. disk sec/transfer=0.0008; 
+09:58:26  % processor time=39.635; % dpc time=0.3867; % interrupt time=1.1988; % processor performance=30.7667; % of maximum frequency=78; processor frequency=2930; % performance limit=100; processor queue length=0; available mbytes=20604; pages/sec=34.1522; avg. disk sec/transfer=0.0015; 
+09:58:28  % processor time=38.2071; % dpc time=0.7347; % interrupt time=0.7347; % processor performance=29.718; % of maximum frequency=77; processor frequency=2875; % performance limit=100; processor queue length=0; available mbytes=20661; pages/sec=24.7403; avg. disk sec/transfer=0.0013; 
+09:58:30  % processor time=25.5966; % dpc time=0.5403; % interrupt time=0.5017; % processor performance=33.1483; % of maximum frequency=60; processor frequency=2245; % performance limit=100; processor queue length=0; available mbytes=20638; pages/sec=36.0525; avg. disk sec/transfer=0.0089; 
+09:58:32  % processor time=45.2513; % dpc time=0.9659; % interrupt time=1.4296; % processor performance=29.9984; % of maximum frequency=69; processor frequency=2590; % performance limit=100; processor queue length=1; available mbytes=20687; pages/sec=7.9113; avg. disk sec/transfer=0.0065; 
+09:58:34  % processor time=32.8625; % dpc time=0.6548; % interrupt time=1.1941; % processor performance=27.3418; % of maximum frequency=57; processor frequency=2165; % performance limit=100; processor queue length=0; available mbytes=20698; pages/sec=45.3425; avg. disk sec/transfer=0.0147; 
+09:58:36  % processor time=31.3967; % dpc time=0.6191; % interrupt time=0.4256; % processor performance=32.7894; % of maximum frequency=69; processor frequency=2580; % performance limit=100; processor queue length=0; available mbytes=20655; pages/sec=2.9713; avg. disk sec/transfer=0.0162; 
+09:58:38  % processor time=27.1563; % dpc time=0.9687; % interrupt time=0.5812; % processor performance=30.9329; % of maximum frequency=75; processor frequency=2810; % performance limit=100; processor queue length=0; available mbytes=20663; pages/sec=129.4119; avg. disk sec/transfer=0.0073; 
+09:58:40  % processor time=30.879; % dpc time=0.6568; % interrupt time=0.9273; % processor performance=32.1829; % of maximum frequency=70; processor frequency=2640; % performance limit=100; processor queue length=0; available mbytes=20723; pages/sec=65.2659; avg. disk sec/transfer=0.002; 
+09:58:42  % processor time=41.8538; % dpc time=1.0425; % interrupt time=1.2355; % processor performance=28.8155; % of maximum frequency=62; processor frequency=2330; % performance limit=100; processor queue length=0; available mbytes=20761; pages/sec=78.5795; avg. disk sec/transfer=0.0142; 
+09:58:45  % processor time=39.1485; % dpc time=0.5035; % interrupt time=0.8134; % processor performance=30.3856; % of maximum frequency=72; processor frequency=2690; % performance limit=100; processor queue length=1; available mbytes=20716; pages/sec=21.8048; avg. disk sec/transfer=0.0105; 
+09:58:47  % processor time=39.35; % dpc time=0.6584; % interrupt time=0.7746; % processor performance=32.5265; % of maximum frequency=63; processor frequency=2390; % performance limit=100; processor queue length=1; available mbytes=20789; pages/sec=5.9482; avg. disk sec/transfer=0.0084; 
+09:58:49  % processor time=65.3116; % dpc time=0.9271; % interrupt time=1.5065; % processor performance=25.599; % of maximum frequency=48; processor frequency=1830; % performance limit=100; processor queue length=0; available mbytes=20720; pages/sec=11.3692; avg. disk sec/transfer=0.0067; 
+09:58:51  % processor time=54.4198; % dpc time=1.3859; % interrupt time=0.8084; % processor performance=25.0576; % of maximum frequency=53; processor frequency=2000; % performance limit=100; processor queue length=0; available mbytes=20743; pages/sec=1.9701; avg. disk sec/transfer=0.0033; 
+09:58:53  % processor time=53.0342; % dpc time=1.354; % interrupt time=1.3154; % processor performance=25.6958; % of maximum frequency=53; processor frequency=1990; % performance limit=100; processor queue length=0; available mbytes=20695; pages/sec=15.3527; avg. disk sec/transfer=0.0176; 
+09:58:55  % processor time=48.2422; % dpc time=0.8087; % interrupt time=1.0783; % processor performance=25.803; % of maximum frequency=52; processor frequency=1965; % performance limit=100; processor queue length=0; available mbytes=20690; pages/sec=183.2914; avg. disk sec/transfer=0.0045; 
+09:58:57  % processor time=56.3489; % dpc time=0.7327; % interrupt time=1.0412; % processor performance=23.618; % of maximum frequency=57; processor frequency=2145; % performance limit=100; processor queue length=0; available mbytes=20666; pages/sec=63.1668; avg. disk sec/transfer=0.0038; 
+09:58:59  % processor time=53.1112; % dpc time=0.539; % interrupt time=1.1934; % processor performance=25.5294; % of maximum frequency=69; processor frequency=2580; % performance limit=100; processor queue length=0; available mbytes=20685; pages/sec=224.6901; avg. disk sec/transfer=0.0059; 
+09:59:01  % processor time=48.0642; % dpc time=0.5822; % interrupt time=0.7763; % processor performance=24.1016; % of maximum frequency=53; processor frequency=1990; % performance limit=100; processor queue length=0; available mbytes=20652; pages/sec=4.9661; avg. disk sec/transfer=0.0021; 
+09:59:03  % processor time=41.5193; % dpc time=0.5031; % interrupt time=0.6967; % processor performance=25.3915; % of maximum frequency=54; processor frequency=2045; % performance limit=100; processor queue length=0; available mbytes=20656; pages/sec=149.1273; avg. disk sec/transfer=0.0064; 
+09:59:05  % processor time=40.3616; % dpc time=1.2328; % interrupt time=1.2328; % processor performance=29.5559; % of maximum frequency=54; processor frequency=2030; % performance limit=100; processor queue length=0; available mbytes=20662; pages/sec=17.7429; avg. disk sec/transfer=0.0149; 
+09:59:07  % processor time=32.0417; % dpc time=0.4257; % interrupt time=0.8514; % processor performance=35.5935; % of maximum frequency=73; processor frequency=2730; % performance limit=100; processor queue length=0; available mbytes=20627; pages/sec=193.6464; avg. disk sec/transfer=0.0007; 
+09:59:09  % processor time=42.5077; % dpc time=0.7738; % interrupt time=0.8899; % processor performance=27.5632; % of maximum frequency=79; processor frequency=2940; % performance limit=100; processor queue length=0; available mbytes=20561; pages/sec=60.9079; avg. disk sec/transfer=0.0095; 
+09:59:11  % processor time=40.5644; % dpc time=0.5393; % interrupt time=0.8089; % processor performance=27.1358; % of maximum frequency=68; processor frequency=2550; % performance limit=100; processor queue length=0; available mbytes=20620; pages/sec=51.7594; avg. disk sec/transfer=0.0066; 
+09:59:13  % processor time=28.9853; % dpc time=0.4644; % interrupt time=0.8901; % processor performance=32.9459; % of maximum frequency=45; processor frequency=1685; % performance limit=100; processor queue length=0; available mbytes=20647; pages/sec=28.2305; avg. disk sec/transfer=0.005; 
+09:59:15  % processor time=40.0691; % dpc time=0.5399; % interrupt time=1.0798; % processor performance=30.3781; % of maximum frequency=67; processor frequency=2500; % performance limit=100; processor queue length=0; available mbytes=20629; pages/sec=99.672; avg. disk sec/transfer=0.0076; 
+09:59:17  % processor time=41.0026; % dpc time=0.6555; % interrupt time=0.7712; % processor performance=29.4129; % of maximum frequency=60; processor frequency=2275; % performance limit=100; processor queue length=0; available mbytes=20651; pages/sec=65.1601; avg. disk sec/transfer=0.004; 
+09:59:19  % processor time=34.2642; % dpc time=0.6183; % interrupt time=1.1207; % processor performance=30.5959; % of maximum frequency=63; processor frequency=2350; % performance limit=100; processor queue length=0; available mbytes=20616; pages/sec=255.1448; avg. disk sec/transfer=0.0006; 
+09:59:21  % processor time=26.9587; % dpc time=0.3856; % interrupt time=0.1928; % processor performance=35.0107; % of maximum frequency=74; processor frequency=2765; % performance limit=100; processor queue length=0; available mbytes=20624; pages/sec=1473.9667; avg. disk sec/transfer=0.0004; 
+09:59:23  % processor time=50.1803; % dpc time=0.5009; % interrupt time=1.3486; % processor performance=28.0388; % of maximum frequency=60; processor frequency=2260; % performance limit=100; processor queue length=0; available mbytes=20654; pages/sec=18.7443; avg. disk sec/transfer=0.0014; 
+09:59:25  % processor time=35.2152; % dpc time=0.774; % interrupt time=0.8127; % processor performance=31.4988; % of maximum frequency=72; processor frequency=2685; % performance limit=100; processor queue length=0; available mbytes=20655; pages/sec=34.1733; avg. disk sec/transfer=0.004; 
+09:59:27  % processor time=28.846; % dpc time=0.3859; % interrupt time=0.5788; % processor performance=37.8849; % of maximum frequency=80; processor frequency=2975; % performance limit=100; processor queue length=0; available mbytes=20628; pages/sec=9.3802; avg. disk sec/transfer=0.0011; 
+09:59:29  % processor time=34.75; % dpc time=0.501; % interrupt time=0.8479; % processor performance=28.5189; % of maximum frequency=79; processor frequency=2935; % performance limit=100; processor queue length=0; available mbytes=20647; pages/sec=3.9453; avg. disk sec/transfer=0.0018; 
+09:59:31  % processor time=41.139; % dpc time=0.3467; % interrupt time=1.3868; % processor performance=30.5258; % of maximum frequency=79; processor frequency=2940; % performance limit=100; processor queue length=0; available mbytes=20704; pages/sec=40.4349; avg. disk sec/transfer=0.0104; 
+09:59:33  % processor time=53.6627; % dpc time=0.9638; % interrupt time=0.8481; % processor performance=27.7071; % of maximum frequency=75; processor frequency=2800; % performance limit=100; processor queue length=0; available mbytes=20610; pages/sec=3.9457; avg. disk sec/transfer=0.0016; 
+09:59:35  % processor time=58.5526; % dpc time=0.8498; % interrupt time=1.4292; % processor performance=21.6446; % of maximum frequency=66; processor frequency=2455; % performance limit=100; processor queue length=0; available mbytes=20568; pages/sec=172.032; avg. disk sec/transfer=0.0061; 
+09:59:37  % processor time=50.2647; % dpc time=0.6559; % interrupt time=0.8103; % processor performance=26.0432; % of maximum frequency=72; processor frequency=2690; % performance limit=100; processor queue length=0; available mbytes=20566; pages/sec=2.469; avg. disk sec/transfer=0.0173; 
+09:59:39  % processor time=61.179; % dpc time=0.8104; % interrupt time=1.0805; % processor performance=22.8584; % of maximum frequency=65; processor frequency=2435; % performance limit=100; processor queue length=0; available mbytes=20583; pages/sec=12.8425; avg. disk sec/transfer=0.0019; 
+09:59:41  % processor time=42.8205; % dpc time=0.4238; % interrupt time=0.8477; % processor performance=27.1477; % of maximum frequency=74; processor frequency=2785; % performance limit=100; processor queue length=0; available mbytes=20575; pages/sec=658.0258; avg. disk sec/transfer=0.0016; 
+=== done 2026-12-18T09:59:45.2287785-06:00 ===
+
+
+
+#################### APPENDED: cpu-memory-live_procs.txt ####################
+process survey started 2026-12-18T10:00:09.5611600-06:00
+
+==================== Get-Process CPU delta over 10 s (two samples) ====================
+Elapsed 10.03 s; logical CPUs 20; processes where CPU was null (access denied, typically SYSTEM/protected): 166 of 282
+
+
+Name                             Id DeltaCPUsec PctOfOneCore PctOfAllCores TotalCPUsec StartTime             
+----                             -- ----------- ------------ ------------- ----------- ---------             
+claude                        13792        3.86         38.5          1.92        77.7 12/18/2026 9:52:52 AM 
+LibHWInfo                     29236        3.22         32.1           1.6         116 12/18/2026 9:53:48 AM 
+claude                         7712        2.08         20.7          1.04       190.8 12/18/2026 9:48:22 AM 
+claude                        19324        1.61           16           0.8        88.9 12/18/2026 9:48:20 AM 
+TT RGB Plus                    5924        1.59         15.9          0.79        79.1 12/18/2026 9:53:41 AM 
+CefSharp.BrowserSubprocess    28324        1.58         15.7          0.79       112.9 12/18/2026 9:40:40 AM 
+jetbrains-toolbox             22968        0.72          7.2          0.36        58.5 12/18/2026 9:40:33 AM 
+CefSharp.BrowserSubprocess    11876        0.62          6.2          0.31        31.3 12/18/2026 9:40:36 AM 
+powershell                    20268        0.44          4.4          0.22         3.4 12/18/2026 10:00:07 AM
+claude                        20796        0.33          3.3          0.16       133.4 12/18/2026 9:48:16 AM 
+chrome                         4188         0.3            3          0.15         5.4 12/18/2026 9:49:06 AM 
+powershell                    23948        0.27          2.6          0.13         7.2 12/18/2026 9:59:41 AM 
+chrome                        22500        0.23          2.3          0.12       100.1 12/18/2026 9:49:04 AM 
+OneDrive.Sync.Service          2976        0.09          0.9          0.05        69.8 12/18/2026 9:46:21 AM 
+Razer Synapse 3               10800        0.06          0.6          0.03        14.9 12/18/2026 9:40:31 AM 
+jetbrainsd                    15180        0.06          0.6          0.03         3.2 12/18/2026 9:40:57 AM 
+svchost                        7652        0.05          0.5          0.02        10.1 12/18/2026 9:40:23 AM 
+Razer Central                  9888        0.03          0.3          0.02        17.7 12/18/2026 9:40:33 AM 
+claude                        16456        0.03          0.3          0.02         3.5 12/18/2026 9:48:30 AM 
+Razer Synapse Service Process 11136        0.03          0.3          0.02         7.9 12/18/2026 9:40:23 AM 
+RuntimeBroker                 11976        0.03          0.3          0.02         8.4 12/18/2026 9:40:25 AM 
+chrome                        11436        0.02          0.2          0.01        76.3 12/18/2026 9:40:36 AM 
+backgroundTaskHost            25936        0.02          0.2          0.01         2.3 12/18/2026 9:47:57 AM 
+GitHubDesktop                 21716        0.02          0.2          0.01        40.5 12/18/2026 9:48:11 AM 
+RuntimeBroker                 13876        0.02          0.2          0.01         1.5 12/18/2026 9:40:27 AM 
+
+
+
+Sum of visible delta CPU sec: 17.39  => 8.7 % of all cores
+
+
+==================== Grouped by process name (delta CPU, 10 s) ====================
+
+Name                          Count DeltaCPUsec PctOfAllCores
+----                          ----- ----------- -------------
+claude                           10        7.93          3.95
+LibHWInfo                         1        3.22          1.61
+CefSharp.BrowserSubprocess        5         2.2           1.1
+TT RGB Plus                       1        1.59          0.79
+jetbrains-toolbox                 1        0.72          0.36
+powershell                        2        0.71          0.35
+chrome                           19        0.59          0.29
+OneDrive.Sync.Service             1        0.09          0.04
+Razer Synapse 3                   1        0.06          0.03
+jetbrainsd                        1        0.06          0.03
+svchost                           8        0.05          0.02
+RuntimeBroker                     5        0.05          0.02
+GitHubDesktop                     4        0.04          0.02
+Razer Central                     1        0.03          0.01
+Razer Synapse Service Process     1        0.03          0.01
+
+
+
+
+==================== Perf counter \Process(*)\% Processor Time (one 3 s sample; includes protected processes) ====================
+ERROR: The data in one of the performance counter samples is not valid. View the Status property for each PerformanceCounterSample object to make sure it contains valid data.
+
+
+==================== Top 20 by WorkingSet64 (MB) ====================
+
+ProcessName                Id WS_MB Private_MB PeakWS_MB HandleCount Threads
+-----------                -- ----- ---------- --------- ----------- -------
+chrome                   5116   598        539       797         705      31
+chrome                  22500   560        492       875         687      35
+claude                   7712   469        387       545         516      35
+explorer                11380   422        328       496        5150     144
+MsMpEng                  4972   351        362      2394        1422      87
+chrome                  11436   344        208       448        2085      44
+claude                  20796   329        163       383        1571      83
+jetbrains-toolbox       22968   325        323       410        1375      67
+Razer Synapse Service    9900   248        148       249        3840      60
+claude                  13792   221        247       240         264      30
+StartMenuExperienceHost 13704   211        132       231        1372      24
+Razer Synapse 3         10800   191        120       191        2996      59
+chrome                   2524   186        117       366         398      34
+PhoneExperienceHost     28124   184         89       189        1408      23
+chrome                  12360   179        366       205         869      50
+NVDisplay.Container     21108   176        147       216         765      32
+Razer Central            9888   160        136       164        1757      31
+chrome                   4188   158         87       217         404      34
+SearchHost               2900   151         87       177        1027      22
+claude                  19324   149        229       151         756      45
+
+
+
+
+==================== Top 20 by PrivateMemorySize64 (MB) ====================
+
+ProcessName                Id Private_MB WS_MB PagedPool_KB NonPagedPool_KB HandleCount StartTime            
+-----------                -- ---------- ----- ------------ --------------- ----------- ---------            
+chrome                   5116        539   598          832              59         705 12/18/2026 9:50:26 AM
+chrome                  22500        492   560          905              76         687 12/18/2026 9:49:04 AM
+claude                   7712        387   469          706              65         516 12/18/2026 9:48:22 AM
+chrome                  12360        366   179         1531              52         869 12/18/2026 9:40:36 AM
+MsMpEng                  4972        362   351          748             260        1422                      
+explorer                11380        328   422         2751             126        5150 12/18/2026 9:40:23 AM
+jetbrains-toolbox       22968        323   325          450              78        1375 12/18/2026 9:40:33 AM
+dwm                      9536        323   115         1423              76        1583                      
+claude                  13792        247   221          860              69         264 12/18/2026 9:52:52 AM
+claude                  19324        229   149         1362              40         756 12/18/2026 9:48:20 AM
+chrome                  11436        208   344         1483              78        2085 12/18/2026 9:40:36 AM
+claude                  20796        163   329         1659              81        1571 12/18/2026 9:48:16 AM
+Razer Synapse Service    9900        148   248         1051             394        3840                      
+NVDisplay.Container     21108        147   176          398              32         765                      
+msedgewebview2          18668        138    84         1440              29         593 12/18/2026 9:40:26 AM
+Razer Central            9888        136   160         1408              88        1757 12/18/2026 9:40:33 AM
+StartMenuExperienceHost 13704        132   211         1701              59        1372 12/18/2026 9:40:24 AM
+jetbrainsd              15180        125    98          481              29         489 12/18/2026 9:40:57 AM
+GitHubDesktop           21716        120   110         1098              32         647 12/18/2026 9:48:11 AM
+Razer Synapse 3         10800        120   191         1541             215        2996 12/18/2026 9:40:31 AM
+
+
+
+
+==================== Grouped memory by process name (Private MB sum) ====================
+
+Name                       Count Private_MB WS_MB Handles
+----                       ----- ---------- ----- -------
+chrome                        19       2218  2774    9236
+claude                        10       1171  1799    5145
+svchost                       94        656  1937   34031
+MsMpEng                        1        362   351    1422
+powershell                     5        343   421    3380
+explorer                       1        328   422    5150
+dwm                            1        323   115    1583
+jetbrains-toolbox              1        323   325    1375
+msedgewebview2                 6        261   406    3006
+GitHubDesktop                  4        250   392    2308
+NVDisplay.Container            2        174   238    1462
+CefSharp.BrowserSubprocess     5        156   269    3316
+Razer Synapse Service          1        148   248    3840
+Razer Central                  1        136   160    1757
+StartMenuExperienceHost        1        132   211    1372
+jetbrainsd                     1        125    98     489
+msedge                         5        122   262    2520
+Razer Synapse 3                1        120   191    2996
+GameManagerService             1        103   135    2499
+PhoneExperienceHost            1         89   184    1408
+
+
+
+
+==================== Top 20 by HandleCount ====================
+
+ProcessName                   Id HandleCount Threads Private_MB StartTime            
+-----------                   -- ----------- ------- ---------- ---------            
+System                         4        5771     467          0                      
+explorer                   11380        5150     144        328 12/18/2026 9:40:23 AM
+Razer Synapse Service       9900        3840      60        148                      
+Razer Synapse 3            10800        2996      59        120 12/18/2026 9:40:31 AM
+GameManagerService          4908        2499      19        103                      
+chrome                     11436        2085      44        208 12/18/2026 9:40:36 AM
+lsass                       1588        1838      13         13                      
+Razer Central               9888        1757      31        136 12/18/2026 9:40:33 AM
+svchost                     1720        1730      13         13                      
+svchost                     1852        1642      11         10                      
+dwm                         9536        1583      61        323                      
+claude                     20796        1571      83        163 12/18/2026 9:48:16 AM
+CefSharp.BrowserSubprocess 28324        1538      22         84 12/18/2026 9:40:40 AM
+MsMpEng                     4972        1422      87        362                      
+PhoneExperienceHost        28124        1408      23         89 12/18/2026 9:40:50 AM
+jetbrains-toolbox          22968        1375      67        323 12/18/2026 9:40:33 AM
+StartMenuExperienceHost    13704        1372      24        132 12/18/2026 9:40:24 AM
+msedge                     27220        1366      55         43 12/18/2026 9:40:38 AM
+svchost                    10824        1276      16         13                      
+RazerCentralService         4792        1275      16         46                      
+
+
+
+
+==================== Top 15 by thread count ====================
+
+ProcessName              Id Threads HandleCount
+-----------              -- ------- -----------
+System                    4     467        5771
+Memory Compression     3024     210           0
+explorer              11380     144        5150
+MsMpEng                4972      87        1422
+claude                20796      83        1571
+TT RGB Plus            5924      80        1163
+jetbrains-toolbox     22968      67        1375
+nvcontainer            4520      65         921
+dwm                    9536      61        1583
+Razer Synapse Service  9900      60        3840
+Idle                      0      60           0
+Razer Synapse 3       10800      59        2996
+GitHubDesktop         21716      58         647
+msedge                27220      55        1366
+msedgewebview2        14968      51        1264
+
+
+
+
+==================== Totals ====================
+Processes: 275; total handles: 136842; total threads: 4832
+
+Sum private MB: 9084; sum WS MB: 14470
+
+
+==================== Win32_Process (CIM) - access check: CommandLine/Owner visibility for top private-bytes procs ====================
+Win32_Process rows: 290; rows with CommandLine visible: 119
+
+
+Name                  ProcessId ParentProcessId Private_MB HandleCount ThreadCount Created                Cmd                                                                                                           
+----                  --------- --------------- ---------- ----------- ----------- -------                ---                                                                                                           
+chrome.exe                 5116           11436        542         705          33 12/18/2026 9:50:26 AM  "C:\Program Files\Google\Chrome\Application\chrome.exe" --type=renderer --no-pre-read-main-dll --video-capture
+chrome.exe                22500           11436        492         687          35 12/18/2026 9:49:04 AM  "C:\Program Files\Google\Chrome\Application\chrome.exe" --type=renderer --no-pre-read-main-dll --video-capture
+claude.exe                 7712           20796        384         516          35 12/18/2026 9:48:22 AM  "C:\Program Files\WindowsApps\Claude_19.28495.1.0_x64__pzs8sxrjxfjjc\app\Claude.exe" --type=renderer --user-da
+chrome.exe                12360           11436        366         869          50 12/18/2026 9:40:36 AM  "C:\Program Files\Google\Chrome\Application\chrome.exe" --type=gpu-process --gpu-recent-crash-count=0 --no-pre
+MsMpEng.exe                4972            1536        351        1325          87 12/15/2026 1:45:50 PM  <null>                                                                                                        
+explorer.exe              11380           24044        328        5146         144 12/18/2026 9:40:23 AM  C:\WINDOWS\Explorer.EXE                                                                                       
+jetbrains-toolbox.exe     22968           11380        323        1375          67 12/18/2026 9:40:33 AM  "C:\Users\USER\AppData\Local\JetBrains\Toolbox\bin\jetbrains-toolbox.exe" --minimize                         
+dwm.exe                    9536           15524        323        1583          61 12/15/2026 11:13:43 PM <null>                                                                                                        
+claude.exe                13792           16456        255         271          30 12/18/2026 9:52:52 AM  "C:\Users\USER\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\claude-code\2.1.347\e269f208bade\claude.exe" --
+claude.exe                19324           20796        223         756          45 12/18/2026 9:48:20 AM  "C:\Program Files\WindowsApps\Claude_19.28495.1.0_x64__pzs8sxrjxfjjc\app\Claude.exe" --type=gpu-process --gpu-
+chrome.exe                11436           11380        208        2085          44 12/18/2026 9:40:36 AM  "C:\Program Files\Google\Chrome\Application\chrome.exe" --no-startup-window /prefetch:5                       
+claude.exe                20796           11380        163        1571          83 12/18/2026 9:48:16 AM  "C:\Program Files\WindowsApps\Claude_19.28495.1.0_x64__pzs8sxrjxfjjc\app\Claude.exe"                          
+
+
+
+
+process survey done 2026-12-18T10:00:28.6655152-06:00
+
+
+
+#################### APPENDED: cpu-memory-live_follow.txt ####################
+follow-up started 2026-12-18T10:03:19.5583091-06:00
+
+==================== Per-core Processor Information: 8 samples x 1 s (% Processor Time, % Processor Performance, % Processor Utility, Processor Frequency) ====================
+
+Inst     Time Perf Util FreqMHz Priv IntPerSec DPC PerfMax
+----     ---- ---- ---- ------- ---- --------- --- -------
+0,0      54.8 30.5 18.5    3701   23    1554.3 2.9    33.2
+0,1      19.3 30.2  7.2    2425  9.2    1100.5 1.2    33.1
+0,2      58.5 30.4 19.2    2325 29.6    1303.4 0.6    33.3
+0,3      17.4 30.2  5.2    2350  6.3     428.9 0.2    33.8
+0,4      54.3 30.4 17.6    2375 21.7     947.8   0    32.9
+0,5      19.3 30.2  5.9  2337.5  6.5     439.5   0    33.6
+0,6      49.7 30.3 15.6  2487.5 17.1      1020   0      33
+0,7        13 30.5  4.7    2425  4.4     349.4   0    34.2
+0,8      45.1 30.4 14.5    2350 17.5    1505.6 2.7    33.4
+0,9      36.8 30.3 11.7  2412.5  7.1     422.4   0    32.6
+0,10     56.3 30.3 17.6    2425  9.6     719.4 0.4      33
+0,11     25.6 30.4  8.2    2625  5.4     403.1 0.2    33.6
+0,12     56.8 30.3 17.7  2487.5 19.4       990   0    33.3
+0,13       13 30.3  4.6    2200    6     401.8   0      33
+0,14     50.6 30.3 16.1    2350 19.6     965.6 0.2    33.1
+0,15     18.3 30.3    6    2475  6.3     398.9   0    33.4
+0,16     52.1 30.6 16.1  2387.5 18.6     977.9 0.2    33.5
+0,17     21.1   30    7  2437.5    6     443.8 0.2    32.5
+0,18     59.5 30.6 18.7  2512.5 13.6     892.6 0.6    33.1
+0,19       18 30.1  5.5  2487.5  9.6     496.6 0.2    33.3
+_total     37 30.4 11.9  2478.8 12.8     15762 0.5    33.2
+0,_total   37 30.4 11.9  2478.8 12.8   15761.6 0.5    33.2
+
+
+
+Effective MHz while busy ~= Perf% x 3696 nominal / 100
+
+
+==================== Process(*) % Processor Time: 5 samples x 2 s averaged (SilentlyContinue; includes protected/service processes) ====================
+samples: 5
+
+
+Instance                   AvgPctOneCore AvgPctAllCores
+--------                   ------------- --------------
+_total                            1436.7          71.84
+idle                              1285.2          64.26
+updater                             99.7           4.98
+msmpeng                             52.7           2.64
+libhwinfo                           29.4           1.47
+searchfilterhost                    24.7           1.23
+tt rgb plus                           23           1.15
+system                              17.6           0.88
+searchindexer                       12.5           0.63
+razer synapse service               11.1           0.56
+searchprotocolhost                  10.8           0.54
+powershell                           8.6           0.43
+claude                               6.8           0.34
+wmiprvse                             5.2           0.26
+gamemanagerservice                   3.7           0.19
+cefsharp.browsersubprocess           3.7           0.19
+svchost                              1.8           0.09
+services                             1.4           0.07
+jetbrainsd                           0.9           0.05
+csrss                                0.8           0.04
+jetbrains-toolbox                    0.8           0.04
+lsass                                0.6           0.03
+onedrive.sync.service                0.6           0.03
+nvdisplay.container                  0.6           0.03
+vshelper                             0.5           0.02
+
+
+
+
+==================== Kernel-Processor-Power events (System log): IDs 37 (firmware-limited speed), 55 (capabilities), 26/35/34 ====================
+total events returned: 360; oldest: 06/11/2025 15:57:52; newest: 12/15/2026 13:45:41
+
+
+Name Count
+---- -----
+55     360
+
+
+
+ID 37 count: 0
+
+
+
+
+TimeCreated : 12/15/2026 1:45:41 PM
+Msg         : Processor 19 in group 0 exposes the following power management capabilities: Idle state type: ACPI Idle (C) States (2 state(s)) Performance state type: ACPI Performance (P) / Throttle (T) States Nominal Frequency (MHz): 3701 Maximum performance percentage: 100 Minimum performance percentage: 21 Minimum 
+              throttle percentage: 21
+
+TimeCreated : 12/15/2026 1:45:41 PM
+Msg         : Processor 17 in group 0 exposes the following power management capabilities: Idle state type: ACPI Idle (C) States (2 state(s)) Performance state type: ACPI Performance (P) / Throttle (T) States Nominal Frequency (MHz): 3701 Maximum performance percentage: 100 Minimum performance percentage: 21 Minimum 
+              throttle percentage: 21
+
+
+
+
+
+
+==================== Thermal events: Kernel-Power 86/125 / ACPI thermal (System log, last 400) ====================
+
+TimeCreated             Id Msg                                                                                                                                                                                                                                                       
+-----------             -- ---                                                                                                                                                                                                                                                       
+12/15/2026 1:45:38 PM  125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+12/15/2026 1:38:52 PM  125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+12/15/2026 12:33:38 PM 125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+12/15/2026 9:20:47 AM  125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+12/15/2026 9:15:09 AM  125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+1/30/2026 1:17:03 PM   125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+1/30/2026 12:26:05 PM  125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+1/29/2026 1:13:11 PM   125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+1/29/2026 1:11:18 PM   125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+1/29/2026 12:14:41 PM  125 ACPI thermal zone \_TZ.TZ00 has been enumerated. _PSV = 0K _TC1 = 0 _TC2 = 0 _TSP = 0ms _AC0 = 344K _AC1 = 328K _AC2 = 323K _AC3 = 318K _AC4 = 313K _AC5 = 0K _AC6 = 0K _AC7 = 0K _AC8 = 0K _AC9 = 0K _CRT = 392K _HOT = 0K minimum throttle = 0 _CR3 = 0K
+
+
+
+
+==================== Disk to drive letter mapping (Get-PhysicalDisk / Get-Disk / Get-Partition, read-only) ====================
+
+DeviceId FriendlyName                           MediaType BusType SizeGB HealthStatus OperationalStatus
+-------- ------------                           --------- ------- ------ ------------ -----------------
+1        Seagate FireCuda 520 SSD ZP2000GM30002 SSD       NVMe      1863 Healthy      OK               
+0        ST2000DM008-2FR102                     HDD       SATA      1863 Healthy      OK               
+
+
+
+
+DiskNumber PartitionNumber DriveLetter SizeGB
+---------- --------------- ----------- ------
+         0               2           D   1863
+         1               4           C   1861
+
+
+
+
+DriveLetter FileSystemLabel FileSystem SizeGB FreeGB FreePct
+----------- --------------- ---------- ------ ------ -------
+          C Windows         NTFS         1861   1377      74
+          D Hard Drive      NTFS         1863   1853    99.5
+
+
+
+
+==================== Parent process of CefSharp / LibHWInfo / TT RGB Plus (Win32_Process) ====================
+
+Name                              ProcessId ParentProcessId Parent                    Path                                                                                          
+----                              --------- --------------- ------                    ----                                                                                          
+RazerCentralService.exe                4792            1536 services.exe                                                                                                            
+GameManagerService.exe                 4908            1536 services.exe                                                                                                            
+Razer Synapse Service.exe              9900            1536 services.exe                                                                                                            
+Razer Synapse Service Process.exe     11136            9900 Razer Synapse Service.exe C:\Program Files (x86)\Razer\Synapse3\Service\..\UserProcess\Razer Synapse Service Process.exe
+Razer Synapse 3.exe                   10800           11380 explorer.exe              C:\Program Files (x86)\Razer\Synapse3\WPFUI\Framework\Razer Synapse 3 Host\Razer Synapse 3.exe
+Razer Central.exe                      9888            4792 RazerCentralService.exe   C:\Program Files (x86)\Razer\Razer Services\Razer Central\Razer Central.exe                   
+CefSharp.BrowserSubprocess.exe        14668            9888 Razer Central.exe         C:\Program Files (x86)\Razer\Razer Services\Razer Central\CefSharp.BrowserSubprocess.exe      
+CefSharp.BrowserSubprocess.exe        11876            9888 Razer Central.exe         C:\Program Files (x86)\Razer\Razer Services\Razer Central\CefSharp.BrowserSubprocess.exe      
+CefSharp.BrowserSubprocess.exe        28108            9888 Razer Central.exe         C:\Program Files (x86)\Razer\Razer Services\Razer Central\CefSharp.BrowserSubprocess.exe      
+CefSharp.BrowserSubprocess.exe        28316            9888 Razer Central.exe         C:\Program Files (x86)\Razer\Razer Services\Razer Central\CefSharp.BrowserSubprocess.exe      
+CefSharp.BrowserSubprocess.exe        28324            9888 Razer Central.exe         C:\Program Files (x86)\Razer\Razer Services\Razer Central\CefSharp.BrowserSubprocess.exe      
+TT RGB Plus.exe                        5924           11380 explorer.exe                                                                                                            
+LibHWInfo.exe                         29236            5924 TT RGB Plus.exe                                                                                                         
+
+
+
+
+==================== Memory: Win32_PerfFormattedData_PerfOS_Memory snapshot (CIM, non-admin check) ====================
+
+
+AvailableMBytes            : 20541
+CommittedBytes             : 14299693056
+CommitLimit                : 36422311936
+PercentCommittedBytesInUse : 39
+PoolNonpagedBytes          : 680443904
+PoolPagedBytes             : 928833536
+PoolNonpagedAllocs         : 0
+PagesPersec                : 0
+PageFaultsPersec           : 31391
+CacheBytes                 : 494649344
+SystemCodeTotalBytes       : 8192
+SystemDriverTotalBytes     : 105566208
+
+
+
+
+
+==================== Memory compression process + system info ====================
+
+  Id WS_MB
+  -- -----
+3024     6
+
+
+
+Get-MMAgent ERROR (expected non-admin?): Access is denied. 
+
+
+follow-up done 2026-12-18T10:03:53.8855061-06:00
+
+
+
+#################### APPENDED: cpu-memory-live_follow2.txt ####################
+follow-up 2 started 2026-12-18T10:05:28.6386783-06:00
+
+==================== Kernel-Processor-Power ID 55 history: distinct capability strings per boot (processor number stripped) ====================
+
+
+Events    : 360
+FirstSeen : 2025-06-11 15:57
+LastSeen  : 2026-12-15 13:45
+Caps      : Processor N exposes the following power management capabilities: Idle state type: ACPI Idle (C) States (2 state(s)) Performance state type: ACPI Performance (P) / Throttle (T) States Nominal Frequency (MHz): 3701 Maximum performance percentage: 100 Minimum performance percentage: 21 Minimum throttle 
+            percentage: 21
+
+
+
+
+Boots with ID 55: 2026-12-15 13:45, 2026-12-15 13:38, 2026-12-15 12:33, 2026-12-15 09:20, 2026-12-15 09:15, 2026-01-30 13:17, 2026-01-30 12:26, 2026-01-29 13:13, 2026-01-29 13:11, 2026-01-29 12:14, 2026-01-29 12:12, 2025-09-28 04:56, 2025-09-28 04:54, 2025-07-08 16:45, 2025-06-13 06:31, 2025-06-12 15:50, 2025-06-11 16:01, 2025-06-11 15:57
+
+
+==================== Processes of interest: updater, vmmem*, vmwp, wsl*, docker, vshelper (Get-Process + Win32_Process) ====================
+
+Name           ProcessId ParentProcessId Parent       Created               KernelSec UserSec Path                             Cmd                               
+----           --------- --------------- ------       -------               --------- ------- ----                             ---                               
+Secure System        288               4 System       12/15/2026 1:45:33 PM         0       0                                  <null>                            
+Registry             328               4 System       12/15/2026 1:45:33 PM      14.8       0                                  <null>                            
+LsaIso.exe          1568            1412 wininit.exe  12/15/2026 1:45:46 PM         1     0.1                                  <null>                            
+wslservice.exe      4956            1536 services.exe 12/15/2026 1:45:50 PM       0.3     0.4                                  <null>                            
+vmcompute.exe      19240            1536 services.exe 12/15/2026 3:05:26 PM       0.3     0.1                                  <null>                            
+updater.exe        18092            3096 svchost.exe  12/18/2026 9:40:20 AM       8.5  1458.5                                  <null>                            
+VSHelper.exe       26344            4924 VSSrv.exe    12/18/2026 9:40:23 AM       0.4     1.2 C:\WINDOWS\system32\VSHelper.exe "C:\WINDOWS\system32\VSHelper.exe"
+
+
+
+
+
+Id          : 18092
+ProcessName : updater
+CPU         : 
+StartTime   : 
+Path        : 
+Company     : 
+Description : 
+
+
+
+
+
+==================== Services matching updater (Get-CimInstance Win32_Service) ====================
+
+Name                                        State   StartMode ProcessId PathName                                                                                                                   
+----                                        -----   --------- --------- --------                                                                                                                   
+DropboxUpdaterInternalService136.0.7068.317 Stopped Auto              0 "C:\Program Files\Dropbox\DropboxUpdater\136.0.7068.317\updater.exe" --system --windows-service --service=update-internal  
+DropboxUpdaterService136.0.7068.317         Stopped Auto              0 "C:\Program Files\Dropbox\DropboxUpdater\136.0.7068.317\updater.exe" --system --windows-service --service=update           
+GoogleUpdaterInternalService160.0.8193.0    Stopped Auto              0 "C:\Program Files (x86)\Google\GoogleUpdater\160.0.8193.0\updater.exe" --system --windows-service --service=update-internal
+GoogleUpdaterService160.0.8193.0            Stopped Auto              0 "C:\Program Files (x86)\Google\GoogleUpdater\160.0.8193.0\updater.exe" --system --windows-service --service=update         
+HvHost                                      Running Manual         1032 C:\WINDOWS\system32\svchost.exe -k LocalSystemNetworkRestricted -p                                                         
+vmcompute                                   Running Manual        19240 C:\WINDOWS\system32\vmcompute.exe                                                                                          
+WSLService                                  Running Auto           4956 "C:\Program Files\WSL\wslservice.exe"                                                                                      
+
+
+
+
+==================== Hyper-V hypervisor counters (non-admin test) ====================
+
+CounterSetName                           
+--------------                           
+Hyper-V Hypervisor Virtual Processor     
+Hyper-V Hypervisor Partition             
+Hyper-V Hypervisor Root Virtual Processor
+Hyper-V Hypervisor Root Partition        
+Hyper-V Hypervisor                       
+Hyper-V Hypervisor Logical Processor     
+
+
+
+
+Path                                                                           Avg
+----                                                                           ---
+\\THISPC\hyper-v hypervisor logical processor(_total)\% total run time      34.73
+\\THISPC\hyper-v hypervisor logical processor(_total)\% hypervisor run time   1.6
+\\THISPC\hyper-v hypervisor logical processor(_total)\% guest run time      33.13
+\\THISPC\hyper-v hypervisor logical processor(_total)\% idle time           65.29
+\\THISPC\hyper-v hypervisor root virtual processor(_total)\% total run time 34.55
+\\THISPC\hyper-v hypervisor root virtual processor(_total)\% guest run time  33.2
+\\THISPC\hyper-v hypervisor\virtual processors                                 20
+\\THISPC\hyper-v hypervisor\partitions                                          1
+
+
+
+
+==================== Device Guard / VBS status (Win32_DeviceGuard, root\Microsoft\Windows\DeviceGuard) ====================
+
+
+VirtualizationBasedSecurityStatus : 2
+SecurityServicesConfigured        : {0}
+SecurityServicesRunning           : {0}
+VirtualMachineIsolation           : False
+RequiredSecurityProperties        : {0}
+
+
+
+
+
+==================== Optional features (Hyper-V / VMP / WSL) - read-only (may need admin) ====================
+Get-WindowsOptionalFeature ERROR: The requested operation requires elevation.
+
+
+
+Name                                    InstallState
+----                                    ------------
+VirtualMachinePlatform                             1
+HypervisorPlatform                                 2
+Microsoft-Windows-Subsystem-Linux                  1
+Microsoft-Hyper-V-All                              2
+Microsoft-Hyper-V                                  2
+Microsoft-Hyper-V-Tools-All                        2
+Microsoft-Hyper-V-Management-PowerShell            2
+Microsoft-Hyper-V-Hypervisor                       2
+Microsoft-Hyper-V-Services                         2
+Microsoft-Hyper-V-Management-Clients               2
+Containers-DisposableClientVM                      2
+Containers-Server-For-Application-Guard            2
+Containers                                         2
+Containers-HNS                                     2
+Containers-SDN                                     2
+
+
+
+(InstallState 1=Enabled 2=Disabled)
+
+
+==================== HWiNFO shared memory (Global\HWiNFO_SENS_SM2) read-only open test ====================
+HWiNFO_SENS_SM2 not available: Exception calling "OpenExisting" with "2" argument(s): "Unable to find the specified file."
+
+
+==================== Short re-check: % Processor Performance per core while idle-ish, 5 x 1 s (min/avg/max), plus total Processor Frequency ====================
+
+Path                                                      Min  Avg  Max
+----                                                      ---  ---  ---
+\processor information(0,0)\% processor performance      24.3 29.4 35.3
+\processor information(0,1)\% processor performance      24.3 29.1 35.5
+\processor information(0,10)\% processor performance     24.3 29.2 35.6
+\processor information(0,11)\% processor performance     24.3 30.3 35.2
+\processor information(0,12)\% processor performance     24.3 29.4 35.2
+\processor information(0,13)\% processor performance     24.4 29.7 36.1
+\processor information(0,14)\% processor performance     24.3 29.4 35.1
+\processor information(0,15)\% processor performance     24.3 30.1 36.2
+\processor information(0,16)\% processor performance     24.3 29.4 35.3
+\processor information(0,17)\% processor performance     24.3 29.2 35.5
+\processor information(0,18)\% processor performance     24.3 29.4   35
+\processor information(0,19)\% processor performance     24.3 29.6   36
+\processor information(0,2)\% processor performance      24.3 29.5 35.5
+\processor information(0,3)\% processor performance      24.3 29.2 35.2
+\processor information(0,4)\% processor performance      24.3 29.3 35.6
+\processor information(0,5)\% processor performance      24.3 29.5 35.8
+\processor information(0,6)\% processor performance      24.3 29.1 35.9
+\processor information(0,7)\% processor performance      24.3 29.8 36.1
+\processor information(0,8)\% processor performance      24.3 29.4   36
+\processor information(0,9)\% processor performance      24.3 29.4 35.2
+\processor information(0,_total)\% processor performance 24.3 29.4 35.5
+\processor information(_total)\% processor performance   24.3 29.4 35.5
+\processor information(_total)\processor frequency       2690 2917 3100
+\processor information(_total)\% processor time          26.3   34   40
+
+
+
+Across all logical CPUs x samples: max % Processor Performance = 36.2 (=> ~1339 MHz)
+
+
+follow-up 2 done 2026-12-18T10:05:51.4430941-06:00
+
+
+
+#################### APPENDED: cpu-memory-live_follow3.txt ####################
+follow-up 3 started 2026-12-18T10:07:29.6119546-06:00
+
+==================== updater.exe PID 18092 - CPU time growth (Win32_Process user/kernel time, two reads 5 s apart) ====================
+Created 12/18/2026 09:40:20; age 1635 s; total user 1576.2 s, kernel 9.8 s => lifetime avg 97 % of one core
+
+Last 5 s: user +5.16 s, kernel +0.02 s => 103.4 % of one core; WorkingSet MB 5.1; threads 2; handles 119
+
+
+==================== Scheduled tasks whose action runs updater.exe (Get-ScheduledTask / Get-ScheduledTaskInfo, read-only) ====================
+matching tasks: 3
+
+
+
+Task       : \OneDrive Reporting Task-S-1-5-21-0-0-0-1002
+State      : Ready
+Exec       : %localappdata%\Microsoft\OneDrive\OneDriveStandaloneUpdater.exe /reporting
+Triggers   : TimeTrigger
+RunAs      : USER
+LastRun    : 12/18/2026 9:46:19 AM
+LastResult : 0x0
+NextRun    : 12/18/2026 10:32:52 AM
+
+
+
+
+
+
+Task       : \OneDrive Standalone Update Task-S-1-5-21-0-0-0-1002
+State      : Ready
+Exec       : %localappdata%\Microsoft\OneDrive\OneDriveStandaloneUpdater.exe 
+Triggers   : TimeTrigger
+RunAs      : USER
+LastRun    : 12/18/2026 9:46:19 AM
+LastResult : 0x8004EE04
+NextRun    : 12/19/2026 10:12:08 AM
+
+
+
+
+
+
+Task       : \Microsoft\Windows\DirectX\DirectXDatabaseUpdater
+State      : Ready
+Exec       : %windir%\system32\directxdatabaseupdater.exe 
+Triggers   : LogonTrigger,Trigger
+RunAs      : SYSTEM
+LastRun    : 12/15/2026 9:33:21 AM
+LastResult : 0x0
+NextRun    : 
+
+
+
+
+
+Image Name                     PID Session Name        Session#    Mem Usage Status          User Name                                              CPU Time Window Title                                                            
+========================= ======== ================ =========== ============ =============== ================================================== ============ ========================================================================
+updater.exe                  18092 Services                   0      5,260 K Unknown         N/A                                                     0:26:30 N/A                                                                     
+
+
+==================== Timer resolution (NtQueryTimerResolution via P/Invoke, read-only; units 100 ns) ====================
+NTSTATUS=0  coarsest(min)=15.625 ms  finest(max)=0.5 ms  CURRENT=1 ms
+
+
+==================== C: NVMe vs D: HDD latency split, 15 x 2 s ====================
+
+Path                                              Min      Avg      Max
+----                                              ---      ---      ---
+\physicaldisk(_total)\% idle time              81.216  93.0104   97.875
+\physicaldisk(_total)\avg. disk queue length   0.0405   0.2108   0.6513
+\physicaldisk(_total)\avg. disk sec/read       0.0002   0.0007   0.0033
+\physicaldisk(_total)\avg. disk sec/write      0.0001   0.0012   0.0075
+\physicaldisk(_total)\disk reads/sec           1.9927 211.2307 661.2687
+\physicaldisk(_total)\disk writes/sec         36.6964 257.1409 902.7237
+\physicaldisk(0 d:)\% idle time              100.0141 100.0235 100.0486
+\physicaldisk(0 d:)\avg. disk queue length          0        0        0
+\physicaldisk(0 d:)\avg. disk sec/read              0        0        0
+\physicaldisk(0 d:)\avg. disk sec/write             0        0        0
+\physicaldisk(0 d:)\disk reads/sec                  0        0        0
+\physicaldisk(0 d:)\disk writes/sec                 0        0        0
+\physicaldisk(1 c:)\% idle time               62.4056  85.9974  95.7281
+\physicaldisk(1 c:)\avg. disk queue length     0.0405   0.2108   0.6513
+\physicaldisk(1 c:)\avg. disk sec/read         0.0002   0.0007   0.0033
+\physicaldisk(1 c:)\avg. disk sec/write        0.0001   0.0012   0.0075
+\physicaldisk(1 c:)\disk reads/sec             1.9927 211.2307 661.2687
+\physicaldisk(1 c:)\disk writes/sec           36.6964 257.1409 902.7237
+
+
+
+
+==================== Startup/sign-in context: earliest user-session process start times today (explorer/dwm/winlogon/csrss) ====================
+
+Name            ProcessId SessionId CreationDate          
+----            --------- --------- ------------          
+csrss.exe            1320         0 12/15/2026 1:45:44 PM 
+fontdrvhost.exe      1760         0 12/15/2026 1:45:48 PM 
+csrss.exe           17668         2 12/15/2026 11:13:42 PM
+winlogon.exe        15524         2 12/15/2026 11:13:42 PM
+fontdrvhost.exe     26504         2 12/15/2026 11:13:43 PM
+dwm.exe              9536         2 12/15/2026 11:13:43 PM
+sihost.exe          10796         2 12/18/2026 9:40:23 AM 
+explorer.exe        11380         2 12/18/2026 9:40:23 AM 
+
+
+
+
+follow-up 3 done 2026-12-18T10:08:14.3152735-06:00
+
+
+
+#################### APPENDED: cpu-memory-live_follow4.txt ####################
+follow-up 4 started 2026-12-18T10:08:48.2783755-06:00
+
+==================== Services hosted in svchost PID 3096 (parent of updater.exe) ====================
+
+Name     DisplayName    State  
+----     -----------    -----  
+Schedule Task Scheduler Running
+
+
+
+
+==================== QueryFullProcessImageName(PID 18092) with PROCESS_QUERY_LIMITED_INFORMATION (read-only) ====================
+OpenProcess failed, Win32 error 5
+
+
+==================== Scheduled tasks matching Google|Dropbox|Updater (names/paths visible to this user) ====================
+
+TaskPath                    TaskName                                                State Exec                                                                                              
+--------                    --------                                                ----- ----                                                                                              
+\                           <email-redacted> Ready C:\Program Files (x86)\Common Files\Adobe\OOBE\PDApp\UWA\UpdaterStartupUtility.exe -mode=scheduled
+\Microsoft\Windows\DirectX\ DirectXDatabaseUpdater                                  Ready %windir%\system32\directxdatabaseupdater.exe                                                      
+
+
+
+Total scheduled tasks visible: 209
+
+
+==================== Updater install folders present (file listing only) ====================
+C:\Program Files (x86)\Google\GoogleUpdater :
+
+
+Name                  LastWriteTime         
+----                  -------------         
+160.0.8193.0          12/15/2026 10:38:44 AM
+crx_cache             12/18/2026 9:41:00 AM 
+prefs.json            12/18/2026 9:46:30 AM 
+updater.log           12/18/2026 9:46:33 AM 
+updater.log.old       12/15/2026 12:47:07 PM
+updater_history.jsonl 12/18/2026 9:46:33 AM 
+
+
+
+C:\Program Files\Dropbox\DropboxUpdater :
+
+
+Name           LastWriteTime         
+----           -------------         
+136.0.7068.317 12/15/2026 10:37:56 AM
+crx_cache      12/15/2026 9:38:05 AM 
+prefs.json     12/15/2026 10:37:59 PM
+updater.log    12/15/2026 10:38:06 PM
+
+
+
+C:\Program Files (x86)\Microsoft\EdgeUpdater : not present
+
+
+follow-up 4 done 2026-12-18T10:08:55.9352376-06:00
+
+==================== GoogleUpdater updater.log tail (read-only) ====================
+[17876:10816:1218/094623.209:INFO:chrome\updater\update_service_impl_impl.cc:916] ForceInstall task complete: kSuccess
+[4192:27952:1218/094623.637:VERBOSE2:chrome\updater\ipc\update_service_proxy_win.cc:260] Run
+[4192:7148:1218/094623.638:VERBOSE1:chrome\updater\ipc\update_service_proxy_win.cc:1091] ~UpdateServiceProxyWinImpl
+[4192:19336:1218/094623.638:VERBOSE2:chrome\updater\ipc\proxy_impl_base_win.h:58] ~ProxyImplBase
+[16876:20104:1218/094623.640:VERBOSE2:chrome\updater\ipc\update_service_internal_proxy_win.cc:67] Run result 0.
+[4192:12972:1218/094623.640:VERBOSE2:chrome\updater\app\server\win\com_classes.cc:922] UpdaterInternalImpl::Run. IUpdaterInternalCallback::Run returned 0
+[16876:20908:1218/094623.640:VERBOSE1:chrome\updater\app\app.cc:52] Shutdown: 0
+[16876:20908:1218/094623.640:VERBOSE1:chrome\updater\ipc\update_service_internal_proxy_win.cc:150] ~UpdateServiceInternalProxyWinImpl
+[16876:21712:1218/094623.640:VERBOSE2:chrome\updater\ipc\proxy_impl_base_win.h:58] ~ProxyImplBase
+[16876:20908:1218/094623.642:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[16876:20908:1218/094623.642:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--wake) returned 0.
+[352:11428:1218/094623.649:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[352:11428:1218/094623.649:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+[4192:7148:1218/094630.125:VERBOSE2:chrome\updater\app\app_server.cc:187] TaskCompleted. Count: 1
+[4192:7148:1218/094630.125:VERBOSE2:chrome\updater\app\app_server_win.cc:369] Completed task, Microsoft::WRL::Module count: 1
+[17876:10816:1218/094630.436:VERBOSE2:chrome\updater\app\app_server.cc:187] TaskCompleted. Count: 1
+[17876:10816:1218/094630.436:VERBOSE2:chrome\updater\app\app_server_win.cc:369] Completed task, Microsoft::WRL::Module count: 1
+[17876:10816:1218/094633.638:VERBOSE2:chrome\updater\app\app_server.cc:187] TaskCompleted. Count: 0
+[17876:10816:1218/094633.638:VERBOSE2:chrome\updater\app\app_server_win.cc:263] Stop: COM server is shutting down.
+[17876:10816:1218/094633.638:VERBOSE2:chrome\updater\app\app_server_win.cc:369] Completed task, Microsoft::WRL::Module count: 0
+[17876:10816:1218/094633.638:VERBOSE1:chrome\updater\app\app.cc:52] Shutdown: 0
+[17876:10816:1218/094633.638:VERBOSE2:chrome\enterprise_companion\telemetry_logger\telemetry_logger.h:116] Flush
+[17876:21396:1218/094633.638:VERBOSE2:chrome\enterprise_companion\telemetry_logger\telemetry_logger.h:180] Transmit skipped in cool down period.
+[17876:5204:1218/094633.639:VERBOSE1:chrome\updater\prefs.cc:266] Prefs committed.
+[17876:10816:1218/094633.639:VERBOSE1:chrome\updater\prefs.cc:179] ~UpdaterPrefsImpl: C:\Program Files (x86)\Google\GoogleUpdater
+[17876:5204:1218/094633.639:VERBOSE1:chrome\enterprise_companion\telemetry_logger\telemetry_logger.h:142] ~TelemetryLogger
+[17876:3556:1218/094633.641:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[17876:3556:1218/094633.641:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--windows-service) returned 0.
+[26604:22928:1218/094633.648:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[26604:22928:1218/094633.648:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+[4192:7148:1218/094633.654:VERBOSE2:chrome\updater\app\app_server.cc:187] TaskCompleted. Count: 0
+[4192:7148:1218/094633.654:VERBOSE2:chrome\updater\app\app_server_win.cc:263] Stop: COM server is shutting down.
+[4192:7148:1218/094633.654:VERBOSE2:chrome\updater\app\app_server_win.cc:369] Completed task, Microsoft::WRL::Module count: 0
+[4192:7148:1218/094633.654:VERBOSE1:chrome\updater\app\app.cc:52] Shutdown: 0
+[4192:19336:1218/094633.654:VERBOSE1:chrome\updater\prefs.cc:266] Prefs committed.
+[4192:7148:1218/094633.654:VERBOSE1:chrome\updater\prefs.cc:179] ~UpdaterPrefsImpl: C:\Program Files (x86)\Google\GoogleUpdater\160.0.8193.0
+[4192:10060:1218/094633.656:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[4192:10060:1218/094633.656:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--windows-service) returned 0.
+[28080:2924:1218/094633.663:VERBOSE2:chrome\updater\event_history.cc:266] Emitted a UPDATER_PROCESS END event to the history log
+[28080:2924:1218/094633.663:VERBOSE1:chrome\updater\updater.cc:425] UpdaterMain (--crash-handler) returned 0.
+line count total: 3168
+
+==================== GoogleUpdater updater_history.jsonl tail ====================
+{"bound":"END","deviceUptime":"244851206942","eventId":"0","eventType":"UPDATER_PROCESS","exitCode":0,"pid":16876,"processToken":"PROCESS-TOKEN-1"}
+{"bound":"END","deviceUptime":"244851214546","eventId":"0","eventType":"UPDATER_PROCESS","exitCode":0,"pid":352,"processToken":"PROCESS-TOKEN-2"}
+{"bound":"END","deviceUptime":"244861205818","eventId":"0","eventType":"UPDATER_PROCESS","exitCode":0,"pid":17876,"processToken":"PROCESS-TOKEN-3"}
+{"bound":"END","deviceUptime":"244861213251","eventId":"0","eventType":"UPDATER_PROCESS","exitCode":0,"pid":26604,"processToken":"PROCESS-TOKEN-4"}
+{"bound":"END","deviceUptime":"244861221089","eventId":"0","eventType":"UPDATER_PROCESS","exitCode":0,"pid":4192,"processToken":"PROCESS-TOKEN-5"}
+{"bound":"END","deviceUptime":"244861228369","eventId":"0","eventType":"UPDATER_PROCESS","exitCode":0,"pid":28080,"processToken":"PROCESS-TOKEN-6"}
+
+==================== Search updater logs for PID 18092 ====================
+C:\Program Files (x86)\Google\GoogleUpdater\updater.log : matches=0
+C:\Program Files (x86)\Google\GoogleUpdater\updater_history.jsonl : matches=0
+C:\Program Files\Dropbox\DropboxUpdater\updater.log : matches=0
+
+==================== Files named updater.exe under Program Files / ProgramData (depth 5) ====================
+
+FullName                                                              Length LastWriteTime         Company       Product              Ver           
+--------                                                              ------ -------------         -------       -------              ---           
+C:\Program Files\Dropbox\DropboxUpdater\136.0.7068.317\updater.exe   7328184 10/26/2026 9:01:04 AM Dropbox, Inc. Dropbox Updater      136.0.7068.317
+C:\Program Files (x86)\Google\GoogleUpdater\160.0.8193.0\updater.exe 7782040 11/30/2026 1:47:45 AM Google LLC    Google Updater (x86) 160.0.8193.0  
+
+
+
+
+==================== Process perf counter for updater: Creating Process ID / ID Process / Elapsed Time / Private Bytes ====================
+
+Path                                                    CookedValue
+----                                                    -----------
+\\THISPC\process(updater)\id process                         18092
+\\THISPC\process(updater)\creating process id                 3096
+\\THISPC\process(updater)\elapsed time                1769.6498913
+\\THISPC\process(updater)\% user time             99.0423692360931
+\\THISPC\process(updater)\private bytes                    2129920
+\\THISPC\process(updater)\io other operations/sec                0
+\\THISPC\process(updater)\io read operations/sec                 0
+
+
+
+
+
+#################### NOTE: per-sample CSV of the 86 s counter run: C:\Users\USER\AppData\Local\Temp\claude\s\SESSION\scratchpad\survey\cpu-memory-live_counters.csv ; scripts in C:\Users\USER\AppData\Local\Temp\claude\s\SESSION\scratchpad\survey\scripts\cml_*.ps1 ####################

@@ -1,0 +1,4418 @@
+﻿[
+    {
+        "TimeGenerated":  "\/Date(1797606000000)\/",
+        "SystemStabilityIndex":  3.547,
+        "StartMeasurementDate":  "\/Date(1797606000000)\/",
+        "EndMeasurementDate":  "\/Date(1797609600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797602400000)\/",
+        "SystemStabilityIndex":  3.514,
+        "StartMeasurementDate":  "\/Date(1797602400000)\/",
+        "EndMeasurementDate":  "\/Date(1797606000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797598800000)\/",
+        "SystemStabilityIndex":  3.48,
+        "StartMeasurementDate":  "\/Date(1797598800000)\/",
+        "EndMeasurementDate":  "\/Date(1797602400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797595200000)\/",
+        "SystemStabilityIndex":  3.446,
+        "StartMeasurementDate":  "\/Date(1797595200000)\/",
+        "EndMeasurementDate":  "\/Date(1797598800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797591600000)\/",
+        "SystemStabilityIndex":  3.411,
+        "StartMeasurementDate":  "\/Date(1797591600000)\/",
+        "EndMeasurementDate":  "\/Date(1797595200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797588000000)\/",
+        "SystemStabilityIndex":  3.377,
+        "StartMeasurementDate":  "\/Date(1797588000000)\/",
+        "EndMeasurementDate":  "\/Date(1797591600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797584400000)\/",
+        "SystemStabilityIndex":  3.342,
+        "StartMeasurementDate":  "\/Date(1797584400000)\/",
+        "EndMeasurementDate":  "\/Date(1797588000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797580800000)\/",
+        "SystemStabilityIndex":  3.308,
+        "StartMeasurementDate":  "\/Date(1797580800000)\/",
+        "EndMeasurementDate":  "\/Date(1797584400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797577200000)\/",
+        "SystemStabilityIndex":  3.273,
+        "StartMeasurementDate":  "\/Date(1797577200000)\/",
+        "EndMeasurementDate":  "\/Date(1797580800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797573600000)\/",
+        "SystemStabilityIndex":  3.238,
+        "StartMeasurementDate":  "\/Date(1797573600000)\/",
+        "EndMeasurementDate":  "\/Date(1797577200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797570000000)\/",
+        "SystemStabilityIndex":  3.202,
+        "StartMeasurementDate":  "\/Date(1797570000000)\/",
+        "EndMeasurementDate":  "\/Date(1797573600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797566400000)\/",
+        "SystemStabilityIndex":  3.167,
+        "StartMeasurementDate":  "\/Date(1797566400000)\/",
+        "EndMeasurementDate":  "\/Date(1797570000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797562800000)\/",
+        "SystemStabilityIndex":  3.132,
+        "StartMeasurementDate":  "\/Date(1797562800000)\/",
+        "EndMeasurementDate":  "\/Date(1797566400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797559200000)\/",
+        "SystemStabilityIndex":  3.096,
+        "StartMeasurementDate":  "\/Date(1797559200000)\/",
+        "EndMeasurementDate":  "\/Date(1797562800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797555600000)\/",
+        "SystemStabilityIndex":  3.06,
+        "StartMeasurementDate":  "\/Date(1797555600000)\/",
+        "EndMeasurementDate":  "\/Date(1797559200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797552000000)\/",
+        "SystemStabilityIndex":  3.024,
+        "StartMeasurementDate":  "\/Date(1797552000000)\/",
+        "EndMeasurementDate":  "\/Date(1797555600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797548400000)\/",
+        "SystemStabilityIndex":  2.988,
+        "StartMeasurementDate":  "\/Date(1797548400000)\/",
+        "EndMeasurementDate":  "\/Date(1797552000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797544800000)\/",
+        "SystemStabilityIndex":  2.952,
+        "StartMeasurementDate":  "\/Date(1797544800000)\/",
+        "EndMeasurementDate":  "\/Date(1797548400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797541200000)\/",
+        "SystemStabilityIndex":  2.915,
+        "StartMeasurementDate":  "\/Date(1797541200000)\/",
+        "EndMeasurementDate":  "\/Date(1797544800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797537600000)\/",
+        "SystemStabilityIndex":  2.878,
+        "StartMeasurementDate":  "\/Date(1797537600000)\/",
+        "EndMeasurementDate":  "\/Date(1797541200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797534000000)\/",
+        "SystemStabilityIndex":  2.842,
+        "StartMeasurementDate":  "\/Date(1797534000000)\/",
+        "EndMeasurementDate":  "\/Date(1797537600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797530400000)\/",
+        "SystemStabilityIndex":  2.805,
+        "StartMeasurementDate":  "\/Date(1797530400000)\/",
+        "EndMeasurementDate":  "\/Date(1797534000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797526800000)\/",
+        "SystemStabilityIndex":  2.768,
+        "StartMeasurementDate":  "\/Date(1797526800000)\/",
+        "EndMeasurementDate":  "\/Date(1797530400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797523200000)\/",
+        "SystemStabilityIndex":  2.73,
+        "StartMeasurementDate":  "\/Date(1797523200000)\/",
+        "EndMeasurementDate":  "\/Date(1797526800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797519600000)\/",
+        "SystemStabilityIndex":  2.693,
+        "StartMeasurementDate":  "\/Date(1797519600000)\/",
+        "EndMeasurementDate":  "\/Date(1797523200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797516000000)\/",
+        "SystemStabilityIndex":  2.655,
+        "StartMeasurementDate":  "\/Date(1797516000000)\/",
+        "EndMeasurementDate":  "\/Date(1797519600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797512400000)\/",
+        "SystemStabilityIndex":  2.617,
+        "StartMeasurementDate":  "\/Date(1797512400000)\/",
+        "EndMeasurementDate":  "\/Date(1797516000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797508800000)\/",
+        "SystemStabilityIndex":  2.579,
+        "StartMeasurementDate":  "\/Date(1797508800000)\/",
+        "EndMeasurementDate":  "\/Date(1797512400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797505200000)\/",
+        "SystemStabilityIndex":  2.541,
+        "StartMeasurementDate":  "\/Date(1797505200000)\/",
+        "EndMeasurementDate":  "\/Date(1797508800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797501600000)\/",
+        "SystemStabilityIndex":  2.503,
+        "StartMeasurementDate":  "\/Date(1797501600000)\/",
+        "EndMeasurementDate":  "\/Date(1797505200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797498000000)\/",
+        "SystemStabilityIndex":  2.464,
+        "StartMeasurementDate":  "\/Date(1797498000000)\/",
+        "EndMeasurementDate":  "\/Date(1797501600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797494400000)\/",
+        "SystemStabilityIndex":  2.426,
+        "StartMeasurementDate":  "\/Date(1797494400000)\/",
+        "EndMeasurementDate":  "\/Date(1797498000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797490800000)\/",
+        "SystemStabilityIndex":  2.387,
+        "StartMeasurementDate":  "\/Date(1797490800000)\/",
+        "EndMeasurementDate":  "\/Date(1797494400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797487200000)\/",
+        "SystemStabilityIndex":  2.348,
+        "StartMeasurementDate":  "\/Date(1797487200000)\/",
+        "EndMeasurementDate":  "\/Date(1797490800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797483600000)\/",
+        "SystemStabilityIndex":  2.309,
+        "StartMeasurementDate":  "\/Date(1797483600000)\/",
+        "EndMeasurementDate":  "\/Date(1797487200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797480000000)\/",
+        "SystemStabilityIndex":  2.269,
+        "StartMeasurementDate":  "\/Date(1797480000000)\/",
+        "EndMeasurementDate":  "\/Date(1797483600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797476400000)\/",
+        "SystemStabilityIndex":  2.23,
+        "StartMeasurementDate":  "\/Date(1797476400000)\/",
+        "EndMeasurementDate":  "\/Date(1797480000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797472800000)\/",
+        "SystemStabilityIndex":  2.19,
+        "StartMeasurementDate":  "\/Date(1797472800000)\/",
+        "EndMeasurementDate":  "\/Date(1797476400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797469200000)\/",
+        "SystemStabilityIndex":  2.15,
+        "StartMeasurementDate":  "\/Date(1797469200000)\/",
+        "EndMeasurementDate":  "\/Date(1797472800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797465600000)\/",
+        "SystemStabilityIndex":  2.11,
+        "StartMeasurementDate":  "\/Date(1797465600000)\/",
+        "EndMeasurementDate":  "\/Date(1797469200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797462000000)\/",
+        "SystemStabilityIndex":  2.07,
+        "StartMeasurementDate":  "\/Date(1797462000000)\/",
+        "EndMeasurementDate":  "\/Date(1797465600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797458400000)\/",
+        "SystemStabilityIndex":  2.03,
+        "StartMeasurementDate":  "\/Date(1797458400000)\/",
+        "EndMeasurementDate":  "\/Date(1797462000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797454800000)\/",
+        "SystemStabilityIndex":  1.989,
+        "StartMeasurementDate":  "\/Date(1797454800000)\/",
+        "EndMeasurementDate":  "\/Date(1797458400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797451200000)\/",
+        "SystemStabilityIndex":  1.948,
+        "StartMeasurementDate":  "\/Date(1797451200000)\/",
+        "EndMeasurementDate":  "\/Date(1797454800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797447600000)\/",
+        "SystemStabilityIndex":  1.907,
+        "StartMeasurementDate":  "\/Date(1797447600000)\/",
+        "EndMeasurementDate":  "\/Date(1797451200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797444000000)\/",
+        "SystemStabilityIndex":  1.866,
+        "StartMeasurementDate":  "\/Date(1797444000000)\/",
+        "EndMeasurementDate":  "\/Date(1797447600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797440400000)\/",
+        "SystemStabilityIndex":  1.825,
+        "StartMeasurementDate":  "\/Date(1797440400000)\/",
+        "EndMeasurementDate":  "\/Date(1797444000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797436800000)\/",
+        "SystemStabilityIndex":  1.783,
+        "StartMeasurementDate":  "\/Date(1797436800000)\/",
+        "EndMeasurementDate":  "\/Date(1797440400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797433200000)\/",
+        "SystemStabilityIndex":  1.742,
+        "StartMeasurementDate":  "\/Date(1797433200000)\/",
+        "EndMeasurementDate":  "\/Date(1797436800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797429600000)\/",
+        "SystemStabilityIndex":  1.7,
+        "StartMeasurementDate":  "\/Date(1797429600000)\/",
+        "EndMeasurementDate":  "\/Date(1797433200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797426000000)\/",
+        "SystemStabilityIndex":  1.658,
+        "StartMeasurementDate":  "\/Date(1797426000000)\/",
+        "EndMeasurementDate":  "\/Date(1797429600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797422400000)\/",
+        "SystemStabilityIndex":  1.615,
+        "StartMeasurementDate":  "\/Date(1797422400000)\/",
+        "EndMeasurementDate":  "\/Date(1797426000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797418800000)\/",
+        "SystemStabilityIndex":  1.573,
+        "StartMeasurementDate":  "\/Date(1797418800000)\/",
+        "EndMeasurementDate":  "\/Date(1797422400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797415200000)\/",
+        "SystemStabilityIndex":  1.53,
+        "StartMeasurementDate":  "\/Date(1797415200000)\/",
+        "EndMeasurementDate":  "\/Date(1797418800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797411600000)\/",
+        "SystemStabilityIndex":  1.487,
+        "StartMeasurementDate":  "\/Date(1797411600000)\/",
+        "EndMeasurementDate":  "\/Date(1797415200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797408000000)\/",
+        "SystemStabilityIndex":  1.444,
+        "StartMeasurementDate":  "\/Date(1797408000000)\/",
+        "EndMeasurementDate":  "\/Date(1797411600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797404400000)\/",
+        "SystemStabilityIndex":  1.401,
+        "StartMeasurementDate":  "\/Date(1797404400000)\/",
+        "EndMeasurementDate":  "\/Date(1797408000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797400800000)\/",
+        "SystemStabilityIndex":  1.358,
+        "StartMeasurementDate":  "\/Date(1797400800000)\/",
+        "EndMeasurementDate":  "\/Date(1797404400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797397200000)\/",
+        "SystemStabilityIndex":  1.314,
+        "StartMeasurementDate":  "\/Date(1797397200000)\/",
+        "EndMeasurementDate":  "\/Date(1797400800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797393600000)\/",
+        "SystemStabilityIndex":  1.27,
+        "StartMeasurementDate":  "\/Date(1797393600000)\/",
+        "EndMeasurementDate":  "\/Date(1797397200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797390000000)\/",
+        "SystemStabilityIndex":  1.226,
+        "StartMeasurementDate":  "\/Date(1797390000000)\/",
+        "EndMeasurementDate":  "\/Date(1797393600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797386400000)\/",
+        "SystemStabilityIndex":  1.182,
+        "StartMeasurementDate":  "\/Date(1797386400000)\/",
+        "EndMeasurementDate":  "\/Date(1797390000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797382800000)\/",
+        "SystemStabilityIndex":  1.138,
+        "StartMeasurementDate":  "\/Date(1797382800000)\/",
+        "EndMeasurementDate":  "\/Date(1797386400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797379200000)\/",
+        "SystemStabilityIndex":  1.093,
+        "StartMeasurementDate":  "\/Date(1797379200000)\/",
+        "EndMeasurementDate":  "\/Date(1797382800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797375600000)\/",
+        "SystemStabilityIndex":  1.048,
+        "StartMeasurementDate":  "\/Date(1797375600000)\/",
+        "EndMeasurementDate":  "\/Date(1797379200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797372000000)\/",
+        "SystemStabilityIndex":  1.003,
+        "StartMeasurementDate":  "\/Date(1797372000000)\/",
+        "EndMeasurementDate":  "\/Date(1797375600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797368400000)\/",
+        "SystemStabilityIndex":  1.032,
+        "StartMeasurementDate":  "\/Date(1797368400000)\/",
+        "EndMeasurementDate":  "\/Date(1797372000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797364800000)\/",
+        "SystemStabilityIndex":  1.321,
+        "StartMeasurementDate":  "\/Date(1797364800000)\/",
+        "EndMeasurementDate":  "\/Date(1797368400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797361200000)\/",
+        "SystemStabilityIndex":  4.214,
+        "StartMeasurementDate":  "\/Date(1797361200000)\/",
+        "EndMeasurementDate":  "\/Date(1797364800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797357600000)\/",
+        "SystemStabilityIndex":  4.901,
+        "StartMeasurementDate":  "\/Date(1797357600000)\/",
+        "EndMeasurementDate":  "\/Date(1797361200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797354000000)\/",
+        "SystemStabilityIndex":  5.735,
+        "StartMeasurementDate":  "\/Date(1797354000000)\/",
+        "EndMeasurementDate":  "\/Date(1797357600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797350400000)\/",
+        "SystemStabilityIndex":  5.711,
+        "StartMeasurementDate":  "\/Date(1797350400000)\/",
+        "EndMeasurementDate":  "\/Date(1797354000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797346800000)\/",
+        "SystemStabilityIndex":  6.719,
+        "StartMeasurementDate":  "\/Date(1797346800000)\/",
+        "EndMeasurementDate":  "\/Date(1797350400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797343200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797343200000)\/",
+        "EndMeasurementDate":  "\/Date(1797346800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797339600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797339600000)\/",
+        "EndMeasurementDate":  "\/Date(1797343200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797336000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797336000000)\/",
+        "EndMeasurementDate":  "\/Date(1797339600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797332400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797332400000)\/",
+        "EndMeasurementDate":  "\/Date(1797336000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797328800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797328800000)\/",
+        "EndMeasurementDate":  "\/Date(1797332400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797325200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797325200000)\/",
+        "EndMeasurementDate":  "\/Date(1797328800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797321600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797321600000)\/",
+        "EndMeasurementDate":  "\/Date(1797325200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797318000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797318000000)\/",
+        "EndMeasurementDate":  "\/Date(1797321600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797314400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797314400000)\/",
+        "EndMeasurementDate":  "\/Date(1797318000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797310800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797310800000)\/",
+        "EndMeasurementDate":  "\/Date(1797314400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797307200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797307200000)\/",
+        "EndMeasurementDate":  "\/Date(1797310800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797303600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797303600000)\/",
+        "EndMeasurementDate":  "\/Date(1797307200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797300000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797300000000)\/",
+        "EndMeasurementDate":  "\/Date(1797303600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797296400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797296400000)\/",
+        "EndMeasurementDate":  "\/Date(1797300000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797292800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797292800000)\/",
+        "EndMeasurementDate":  "\/Date(1797296400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797289200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797289200000)\/",
+        "EndMeasurementDate":  "\/Date(1797292800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797285600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797285600000)\/",
+        "EndMeasurementDate":  "\/Date(1797289200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797282000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797282000000)\/",
+        "EndMeasurementDate":  "\/Date(1797285600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797278400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797278400000)\/",
+        "EndMeasurementDate":  "\/Date(1797282000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797274800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797274800000)\/",
+        "EndMeasurementDate":  "\/Date(1797278400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797271200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797271200000)\/",
+        "EndMeasurementDate":  "\/Date(1797274800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797267600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797267600000)\/",
+        "EndMeasurementDate":  "\/Date(1797271200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797264000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797264000000)\/",
+        "EndMeasurementDate":  "\/Date(1797267600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797260400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797260400000)\/",
+        "EndMeasurementDate":  "\/Date(1797264000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797256800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797256800000)\/",
+        "EndMeasurementDate":  "\/Date(1797260400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797253200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797253200000)\/",
+        "EndMeasurementDate":  "\/Date(1797256800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797249600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797249600000)\/",
+        "EndMeasurementDate":  "\/Date(1797253200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797246000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797246000000)\/",
+        "EndMeasurementDate":  "\/Date(1797249600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797242400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797242400000)\/",
+        "EndMeasurementDate":  "\/Date(1797246000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797238800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797238800000)\/",
+        "EndMeasurementDate":  "\/Date(1797242400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797235200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797235200000)\/",
+        "EndMeasurementDate":  "\/Date(1797238800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797231600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797231600000)\/",
+        "EndMeasurementDate":  "\/Date(1797235200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797228000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797228000000)\/",
+        "EndMeasurementDate":  "\/Date(1797231600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797224400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797224400000)\/",
+        "EndMeasurementDate":  "\/Date(1797228000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797220800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797220800000)\/",
+        "EndMeasurementDate":  "\/Date(1797224400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797217200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797217200000)\/",
+        "EndMeasurementDate":  "\/Date(1797220800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797213600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797213600000)\/",
+        "EndMeasurementDate":  "\/Date(1797217200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797210000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797210000000)\/",
+        "EndMeasurementDate":  "\/Date(1797213600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797206400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797206400000)\/",
+        "EndMeasurementDate":  "\/Date(1797210000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797202800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797202800000)\/",
+        "EndMeasurementDate":  "\/Date(1797206400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797199200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797199200000)\/",
+        "EndMeasurementDate":  "\/Date(1797202800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797195600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797195600000)\/",
+        "EndMeasurementDate":  "\/Date(1797199200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797192000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797192000000)\/",
+        "EndMeasurementDate":  "\/Date(1797195600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797188400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797188400000)\/",
+        "EndMeasurementDate":  "\/Date(1797192000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797184800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797184800000)\/",
+        "EndMeasurementDate":  "\/Date(1797188400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797181200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797181200000)\/",
+        "EndMeasurementDate":  "\/Date(1797184800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797177600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797177600000)\/",
+        "EndMeasurementDate":  "\/Date(1797181200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797174000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797174000000)\/",
+        "EndMeasurementDate":  "\/Date(1797177600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797170400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797170400000)\/",
+        "EndMeasurementDate":  "\/Date(1797174000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797166800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797166800000)\/",
+        "EndMeasurementDate":  "\/Date(1797170400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797163200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797163200000)\/",
+        "EndMeasurementDate":  "\/Date(1797166800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797159600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797159600000)\/",
+        "EndMeasurementDate":  "\/Date(1797163200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797156000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797156000000)\/",
+        "EndMeasurementDate":  "\/Date(1797159600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797152400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797152400000)\/",
+        "EndMeasurementDate":  "\/Date(1797156000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797148800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797148800000)\/",
+        "EndMeasurementDate":  "\/Date(1797152400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797145200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797145200000)\/",
+        "EndMeasurementDate":  "\/Date(1797148800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797141600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797141600000)\/",
+        "EndMeasurementDate":  "\/Date(1797145200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797138000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797138000000)\/",
+        "EndMeasurementDate":  "\/Date(1797141600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797134400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797134400000)\/",
+        "EndMeasurementDate":  "\/Date(1797138000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797130800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797130800000)\/",
+        "EndMeasurementDate":  "\/Date(1797134400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797127200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797127200000)\/",
+        "EndMeasurementDate":  "\/Date(1797130800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797123600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797123600000)\/",
+        "EndMeasurementDate":  "\/Date(1797127200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797120000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797120000000)\/",
+        "EndMeasurementDate":  "\/Date(1797123600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797116400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797116400000)\/",
+        "EndMeasurementDate":  "\/Date(1797120000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797112800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797112800000)\/",
+        "EndMeasurementDate":  "\/Date(1797116400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797109200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797109200000)\/",
+        "EndMeasurementDate":  "\/Date(1797112800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797105600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797105600000)\/",
+        "EndMeasurementDate":  "\/Date(1797109200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797102000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797102000000)\/",
+        "EndMeasurementDate":  "\/Date(1797105600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797098400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797098400000)\/",
+        "EndMeasurementDate":  "\/Date(1797102000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797094800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797094800000)\/",
+        "EndMeasurementDate":  "\/Date(1797098400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797091200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797091200000)\/",
+        "EndMeasurementDate":  "\/Date(1797094800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797087600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797087600000)\/",
+        "EndMeasurementDate":  "\/Date(1797091200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797084000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797084000000)\/",
+        "EndMeasurementDate":  "\/Date(1797087600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797080400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797080400000)\/",
+        "EndMeasurementDate":  "\/Date(1797084000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797076800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797076800000)\/",
+        "EndMeasurementDate":  "\/Date(1797080400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797073200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797073200000)\/",
+        "EndMeasurementDate":  "\/Date(1797076800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797069600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797069600000)\/",
+        "EndMeasurementDate":  "\/Date(1797073200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797066000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797066000000)\/",
+        "EndMeasurementDate":  "\/Date(1797069600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797062400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797062400000)\/",
+        "EndMeasurementDate":  "\/Date(1797066000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797058800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797058800000)\/",
+        "EndMeasurementDate":  "\/Date(1797062400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797055200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797055200000)\/",
+        "EndMeasurementDate":  "\/Date(1797058800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797051600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797051600000)\/",
+        "EndMeasurementDate":  "\/Date(1797055200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797048000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797048000000)\/",
+        "EndMeasurementDate":  "\/Date(1797051600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797044400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797044400000)\/",
+        "EndMeasurementDate":  "\/Date(1797048000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797040800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797040800000)\/",
+        "EndMeasurementDate":  "\/Date(1797044400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797037200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797037200000)\/",
+        "EndMeasurementDate":  "\/Date(1797040800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797033600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797033600000)\/",
+        "EndMeasurementDate":  "\/Date(1797037200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797030000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797030000000)\/",
+        "EndMeasurementDate":  "\/Date(1797033600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797026400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797026400000)\/",
+        "EndMeasurementDate":  "\/Date(1797030000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797022800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797022800000)\/",
+        "EndMeasurementDate":  "\/Date(1797026400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797019200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797019200000)\/",
+        "EndMeasurementDate":  "\/Date(1797022800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797015600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797015600000)\/",
+        "EndMeasurementDate":  "\/Date(1797019200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797012000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797012000000)\/",
+        "EndMeasurementDate":  "\/Date(1797015600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797008400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797008400000)\/",
+        "EndMeasurementDate":  "\/Date(1797012000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797004800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797004800000)\/",
+        "EndMeasurementDate":  "\/Date(1797008400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1797001200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1797001200000)\/",
+        "EndMeasurementDate":  "\/Date(1797004800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796997600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796997600000)\/",
+        "EndMeasurementDate":  "\/Date(1797001200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796994000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796994000000)\/",
+        "EndMeasurementDate":  "\/Date(1796997600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796990400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796990400000)\/",
+        "EndMeasurementDate":  "\/Date(1796994000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796986800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796986800000)\/",
+        "EndMeasurementDate":  "\/Date(1796990400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796983200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796983200000)\/",
+        "EndMeasurementDate":  "\/Date(1796986800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796979600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796979600000)\/",
+        "EndMeasurementDate":  "\/Date(1796983200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796976000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796976000000)\/",
+        "EndMeasurementDate":  "\/Date(1796979600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796972400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796972400000)\/",
+        "EndMeasurementDate":  "\/Date(1796976000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796968800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796968800000)\/",
+        "EndMeasurementDate":  "\/Date(1796972400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796965200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796965200000)\/",
+        "EndMeasurementDate":  "\/Date(1796968800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796961600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796961600000)\/",
+        "EndMeasurementDate":  "\/Date(1796965200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796958000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796958000000)\/",
+        "EndMeasurementDate":  "\/Date(1796961600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796954400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796954400000)\/",
+        "EndMeasurementDate":  "\/Date(1796958000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796950800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796950800000)\/",
+        "EndMeasurementDate":  "\/Date(1796954400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796947200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796947200000)\/",
+        "EndMeasurementDate":  "\/Date(1796950800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796943600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796943600000)\/",
+        "EndMeasurementDate":  "\/Date(1796947200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796940000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796940000000)\/",
+        "EndMeasurementDate":  "\/Date(1796943600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796936400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796936400000)\/",
+        "EndMeasurementDate":  "\/Date(1796940000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796932800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796932800000)\/",
+        "EndMeasurementDate":  "\/Date(1796936400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796929200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796929200000)\/",
+        "EndMeasurementDate":  "\/Date(1796932800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796925600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796925600000)\/",
+        "EndMeasurementDate":  "\/Date(1796929200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796922000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796922000000)\/",
+        "EndMeasurementDate":  "\/Date(1796925600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796918400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796918400000)\/",
+        "EndMeasurementDate":  "\/Date(1796922000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796914800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796914800000)\/",
+        "EndMeasurementDate":  "\/Date(1796918400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796911200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796911200000)\/",
+        "EndMeasurementDate":  "\/Date(1796914800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796907600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796907600000)\/",
+        "EndMeasurementDate":  "\/Date(1796911200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796904000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796904000000)\/",
+        "EndMeasurementDate":  "\/Date(1796907600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796900400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796900400000)\/",
+        "EndMeasurementDate":  "\/Date(1796904000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796896800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796896800000)\/",
+        "EndMeasurementDate":  "\/Date(1796900400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796893200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796893200000)\/",
+        "EndMeasurementDate":  "\/Date(1796896800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796889600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796889600000)\/",
+        "EndMeasurementDate":  "\/Date(1796893200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796886000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796886000000)\/",
+        "EndMeasurementDate":  "\/Date(1796889600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796882400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796882400000)\/",
+        "EndMeasurementDate":  "\/Date(1796886000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796878800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796878800000)\/",
+        "EndMeasurementDate":  "\/Date(1796882400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796875200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796875200000)\/",
+        "EndMeasurementDate":  "\/Date(1796878800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796871600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796871600000)\/",
+        "EndMeasurementDate":  "\/Date(1796875200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796868000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796868000000)\/",
+        "EndMeasurementDate":  "\/Date(1796871600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796864400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796864400000)\/",
+        "EndMeasurementDate":  "\/Date(1796868000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796860800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796860800000)\/",
+        "EndMeasurementDate":  "\/Date(1796864400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796857200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796857200000)\/",
+        "EndMeasurementDate":  "\/Date(1796860800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796853600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796853600000)\/",
+        "EndMeasurementDate":  "\/Date(1796857200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796850000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796850000000)\/",
+        "EndMeasurementDate":  "\/Date(1796853600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796846400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796846400000)\/",
+        "EndMeasurementDate":  "\/Date(1796850000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796842800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796842800000)\/",
+        "EndMeasurementDate":  "\/Date(1796846400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796839200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796839200000)\/",
+        "EndMeasurementDate":  "\/Date(1796842800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796835600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796835600000)\/",
+        "EndMeasurementDate":  "\/Date(1796839200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796832000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796832000000)\/",
+        "EndMeasurementDate":  "\/Date(1796835600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796828400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796828400000)\/",
+        "EndMeasurementDate":  "\/Date(1796832000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796824800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796824800000)\/",
+        "EndMeasurementDate":  "\/Date(1796828400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796821200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796821200000)\/",
+        "EndMeasurementDate":  "\/Date(1796824800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796817600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796817600000)\/",
+        "EndMeasurementDate":  "\/Date(1796821200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796814000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796814000000)\/",
+        "EndMeasurementDate":  "\/Date(1796817600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796810400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796810400000)\/",
+        "EndMeasurementDate":  "\/Date(1796814000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796806800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796806800000)\/",
+        "EndMeasurementDate":  "\/Date(1796810400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796803200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796803200000)\/",
+        "EndMeasurementDate":  "\/Date(1796806800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796799600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796799600000)\/",
+        "EndMeasurementDate":  "\/Date(1796803200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796796000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796796000000)\/",
+        "EndMeasurementDate":  "\/Date(1796799600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796792400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796792400000)\/",
+        "EndMeasurementDate":  "\/Date(1796796000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796788800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796788800000)\/",
+        "EndMeasurementDate":  "\/Date(1796792400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796785200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796785200000)\/",
+        "EndMeasurementDate":  "\/Date(1796788800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796781600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796781600000)\/",
+        "EndMeasurementDate":  "\/Date(1796785200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796778000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796778000000)\/",
+        "EndMeasurementDate":  "\/Date(1796781600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796774400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796774400000)\/",
+        "EndMeasurementDate":  "\/Date(1796778000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796770800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796770800000)\/",
+        "EndMeasurementDate":  "\/Date(1796774400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796767200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796767200000)\/",
+        "EndMeasurementDate":  "\/Date(1796770800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796763600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796763600000)\/",
+        "EndMeasurementDate":  "\/Date(1796767200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796760000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796760000000)\/",
+        "EndMeasurementDate":  "\/Date(1796763600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796756400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796756400000)\/",
+        "EndMeasurementDate":  "\/Date(1796760000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796752800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796752800000)\/",
+        "EndMeasurementDate":  "\/Date(1796756400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796749200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796749200000)\/",
+        "EndMeasurementDate":  "\/Date(1796752800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796745600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796745600000)\/",
+        "EndMeasurementDate":  "\/Date(1796749200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796742000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796742000000)\/",
+        "EndMeasurementDate":  "\/Date(1796745600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796738400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796738400000)\/",
+        "EndMeasurementDate":  "\/Date(1796742000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796734800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796734800000)\/",
+        "EndMeasurementDate":  "\/Date(1796738400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796731200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796731200000)\/",
+        "EndMeasurementDate":  "\/Date(1796734800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796727600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796727600000)\/",
+        "EndMeasurementDate":  "\/Date(1796731200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796724000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796724000000)\/",
+        "EndMeasurementDate":  "\/Date(1796727600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796720400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796720400000)\/",
+        "EndMeasurementDate":  "\/Date(1796724000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796716800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796716800000)\/",
+        "EndMeasurementDate":  "\/Date(1796720400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796713200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796713200000)\/",
+        "EndMeasurementDate":  "\/Date(1796716800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796709600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796709600000)\/",
+        "EndMeasurementDate":  "\/Date(1796713200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796706000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796706000000)\/",
+        "EndMeasurementDate":  "\/Date(1796709600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796702400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796702400000)\/",
+        "EndMeasurementDate":  "\/Date(1796706000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796698800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796698800000)\/",
+        "EndMeasurementDate":  "\/Date(1796702400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796695200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796695200000)\/",
+        "EndMeasurementDate":  "\/Date(1796698800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796691600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796691600000)\/",
+        "EndMeasurementDate":  "\/Date(1796695200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796688000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796688000000)\/",
+        "EndMeasurementDate":  "\/Date(1796691600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796684400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796684400000)\/",
+        "EndMeasurementDate":  "\/Date(1796688000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796680800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796680800000)\/",
+        "EndMeasurementDate":  "\/Date(1796684400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796677200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796677200000)\/",
+        "EndMeasurementDate":  "\/Date(1796680800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796673600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796673600000)\/",
+        "EndMeasurementDate":  "\/Date(1796677200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796670000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796670000000)\/",
+        "EndMeasurementDate":  "\/Date(1796673600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796666400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796666400000)\/",
+        "EndMeasurementDate":  "\/Date(1796670000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796662800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796662800000)\/",
+        "EndMeasurementDate":  "\/Date(1796666400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796659200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796659200000)\/",
+        "EndMeasurementDate":  "\/Date(1796662800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796655600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796655600000)\/",
+        "EndMeasurementDate":  "\/Date(1796659200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796652000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796652000000)\/",
+        "EndMeasurementDate":  "\/Date(1796655600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796648400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796648400000)\/",
+        "EndMeasurementDate":  "\/Date(1796652000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796644800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796644800000)\/",
+        "EndMeasurementDate":  "\/Date(1796648400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796641200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796641200000)\/",
+        "EndMeasurementDate":  "\/Date(1796644800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796637600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796637600000)\/",
+        "EndMeasurementDate":  "\/Date(1796641200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796634000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796634000000)\/",
+        "EndMeasurementDate":  "\/Date(1796637600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796630400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796630400000)\/",
+        "EndMeasurementDate":  "\/Date(1796634000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796626800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796626800000)\/",
+        "EndMeasurementDate":  "\/Date(1796630400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796623200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796623200000)\/",
+        "EndMeasurementDate":  "\/Date(1796626800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796619600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796619600000)\/",
+        "EndMeasurementDate":  "\/Date(1796623200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796616000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796616000000)\/",
+        "EndMeasurementDate":  "\/Date(1796619600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796612400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796612400000)\/",
+        "EndMeasurementDate":  "\/Date(1796616000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796608800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796608800000)\/",
+        "EndMeasurementDate":  "\/Date(1796612400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796605200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796605200000)\/",
+        "EndMeasurementDate":  "\/Date(1796608800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796601600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796601600000)\/",
+        "EndMeasurementDate":  "\/Date(1796605200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796598000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796598000000)\/",
+        "EndMeasurementDate":  "\/Date(1796601600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796594400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796594400000)\/",
+        "EndMeasurementDate":  "\/Date(1796598000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796590800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796590800000)\/",
+        "EndMeasurementDate":  "\/Date(1796594400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796587200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796587200000)\/",
+        "EndMeasurementDate":  "\/Date(1796590800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796583600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796583600000)\/",
+        "EndMeasurementDate":  "\/Date(1796587200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796580000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796580000000)\/",
+        "EndMeasurementDate":  "\/Date(1796583600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796576400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796576400000)\/",
+        "EndMeasurementDate":  "\/Date(1796580000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796572800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796572800000)\/",
+        "EndMeasurementDate":  "\/Date(1796576400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796569200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796569200000)\/",
+        "EndMeasurementDate":  "\/Date(1796572800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796565600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796565600000)\/",
+        "EndMeasurementDate":  "\/Date(1796569200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796562000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796562000000)\/",
+        "EndMeasurementDate":  "\/Date(1796565600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796558400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796558400000)\/",
+        "EndMeasurementDate":  "\/Date(1796562000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796554800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796554800000)\/",
+        "EndMeasurementDate":  "\/Date(1796558400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796551200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796551200000)\/",
+        "EndMeasurementDate":  "\/Date(1796554800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796547600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796547600000)\/",
+        "EndMeasurementDate":  "\/Date(1796551200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796544000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796544000000)\/",
+        "EndMeasurementDate":  "\/Date(1796547600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796540400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796540400000)\/",
+        "EndMeasurementDate":  "\/Date(1796544000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796536800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796536800000)\/",
+        "EndMeasurementDate":  "\/Date(1796540400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796533200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796533200000)\/",
+        "EndMeasurementDate":  "\/Date(1796536800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796529600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796529600000)\/",
+        "EndMeasurementDate":  "\/Date(1796533200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796526000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796526000000)\/",
+        "EndMeasurementDate":  "\/Date(1796529600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796522400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796522400000)\/",
+        "EndMeasurementDate":  "\/Date(1796526000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796518800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796518800000)\/",
+        "EndMeasurementDate":  "\/Date(1796522400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796515200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796515200000)\/",
+        "EndMeasurementDate":  "\/Date(1796518800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796511600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796511600000)\/",
+        "EndMeasurementDate":  "\/Date(1796515200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796508000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796508000000)\/",
+        "EndMeasurementDate":  "\/Date(1796511600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796504400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796504400000)\/",
+        "EndMeasurementDate":  "\/Date(1796508000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796500800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796500800000)\/",
+        "EndMeasurementDate":  "\/Date(1796504400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796497200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796497200000)\/",
+        "EndMeasurementDate":  "\/Date(1796500800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796493600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796493600000)\/",
+        "EndMeasurementDate":  "\/Date(1796497200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796490000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796490000000)\/",
+        "EndMeasurementDate":  "\/Date(1796493600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796486400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796486400000)\/",
+        "EndMeasurementDate":  "\/Date(1796490000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796482800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796482800000)\/",
+        "EndMeasurementDate":  "\/Date(1796486400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796479200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796479200000)\/",
+        "EndMeasurementDate":  "\/Date(1796482800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796475600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796475600000)\/",
+        "EndMeasurementDate":  "\/Date(1796479200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796472000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796472000000)\/",
+        "EndMeasurementDate":  "\/Date(1796475600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796468400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796468400000)\/",
+        "EndMeasurementDate":  "\/Date(1796472000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796464800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796464800000)\/",
+        "EndMeasurementDate":  "\/Date(1796468400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796461200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796461200000)\/",
+        "EndMeasurementDate":  "\/Date(1796464800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796457600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796457600000)\/",
+        "EndMeasurementDate":  "\/Date(1796461200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796454000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796454000000)\/",
+        "EndMeasurementDate":  "\/Date(1796457600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796450400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796450400000)\/",
+        "EndMeasurementDate":  "\/Date(1796454000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796446800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796446800000)\/",
+        "EndMeasurementDate":  "\/Date(1796450400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796443200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796443200000)\/",
+        "EndMeasurementDate":  "\/Date(1796446800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796439600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796439600000)\/",
+        "EndMeasurementDate":  "\/Date(1796443200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796436000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796436000000)\/",
+        "EndMeasurementDate":  "\/Date(1796439600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796432400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796432400000)\/",
+        "EndMeasurementDate":  "\/Date(1796436000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796428800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796428800000)\/",
+        "EndMeasurementDate":  "\/Date(1796432400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796425200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796425200000)\/",
+        "EndMeasurementDate":  "\/Date(1796428800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796421600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796421600000)\/",
+        "EndMeasurementDate":  "\/Date(1796425200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796418000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796418000000)\/",
+        "EndMeasurementDate":  "\/Date(1796421600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796414400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796414400000)\/",
+        "EndMeasurementDate":  "\/Date(1796418000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796410800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796410800000)\/",
+        "EndMeasurementDate":  "\/Date(1796414400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796407200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796407200000)\/",
+        "EndMeasurementDate":  "\/Date(1796410800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796403600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796403600000)\/",
+        "EndMeasurementDate":  "\/Date(1796407200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796400000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796400000000)\/",
+        "EndMeasurementDate":  "\/Date(1796403600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796396400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796396400000)\/",
+        "EndMeasurementDate":  "\/Date(1796400000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796392800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796392800000)\/",
+        "EndMeasurementDate":  "\/Date(1796396400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796389200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796389200000)\/",
+        "EndMeasurementDate":  "\/Date(1796392800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796385600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796385600000)\/",
+        "EndMeasurementDate":  "\/Date(1796389200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796382000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796382000000)\/",
+        "EndMeasurementDate":  "\/Date(1796385600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796378400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796378400000)\/",
+        "EndMeasurementDate":  "\/Date(1796382000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796374800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796374800000)\/",
+        "EndMeasurementDate":  "\/Date(1796378400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796371200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796371200000)\/",
+        "EndMeasurementDate":  "\/Date(1796374800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796367600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796367600000)\/",
+        "EndMeasurementDate":  "\/Date(1796371200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796364000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796364000000)\/",
+        "EndMeasurementDate":  "\/Date(1796367600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796360400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796360400000)\/",
+        "EndMeasurementDate":  "\/Date(1796364000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796356800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796356800000)\/",
+        "EndMeasurementDate":  "\/Date(1796360400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796353200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796353200000)\/",
+        "EndMeasurementDate":  "\/Date(1796356800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796349600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796349600000)\/",
+        "EndMeasurementDate":  "\/Date(1796353200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796346000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796346000000)\/",
+        "EndMeasurementDate":  "\/Date(1796349600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796342400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796342400000)\/",
+        "EndMeasurementDate":  "\/Date(1796346000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796338800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796338800000)\/",
+        "EndMeasurementDate":  "\/Date(1796342400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796335200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796335200000)\/",
+        "EndMeasurementDate":  "\/Date(1796338800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796331600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796331600000)\/",
+        "EndMeasurementDate":  "\/Date(1796335200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796328000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796328000000)\/",
+        "EndMeasurementDate":  "\/Date(1796331600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796324400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796324400000)\/",
+        "EndMeasurementDate":  "\/Date(1796328000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796320800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796320800000)\/",
+        "EndMeasurementDate":  "\/Date(1796324400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796317200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796317200000)\/",
+        "EndMeasurementDate":  "\/Date(1796320800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796313600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796313600000)\/",
+        "EndMeasurementDate":  "\/Date(1796317200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796310000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796310000000)\/",
+        "EndMeasurementDate":  "\/Date(1796313600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796306400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796306400000)\/",
+        "EndMeasurementDate":  "\/Date(1796310000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796302800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796302800000)\/",
+        "EndMeasurementDate":  "\/Date(1796306400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796299200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796299200000)\/",
+        "EndMeasurementDate":  "\/Date(1796302800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796295600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796295600000)\/",
+        "EndMeasurementDate":  "\/Date(1796299200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796292000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796292000000)\/",
+        "EndMeasurementDate":  "\/Date(1796295600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796288400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796288400000)\/",
+        "EndMeasurementDate":  "\/Date(1796292000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796284800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796284800000)\/",
+        "EndMeasurementDate":  "\/Date(1796288400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796281200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796281200000)\/",
+        "EndMeasurementDate":  "\/Date(1796284800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796277600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796277600000)\/",
+        "EndMeasurementDate":  "\/Date(1796281200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796274000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796274000000)\/",
+        "EndMeasurementDate":  "\/Date(1796277600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796270400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796270400000)\/",
+        "EndMeasurementDate":  "\/Date(1796274000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796266800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796266800000)\/",
+        "EndMeasurementDate":  "\/Date(1796270400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796263200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796263200000)\/",
+        "EndMeasurementDate":  "\/Date(1796266800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796259600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796259600000)\/",
+        "EndMeasurementDate":  "\/Date(1796263200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796256000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796256000000)\/",
+        "EndMeasurementDate":  "\/Date(1796259600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796252400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796252400000)\/",
+        "EndMeasurementDate":  "\/Date(1796256000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796248800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796248800000)\/",
+        "EndMeasurementDate":  "\/Date(1796252400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796245200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796245200000)\/",
+        "EndMeasurementDate":  "\/Date(1796248800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796241600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796241600000)\/",
+        "EndMeasurementDate":  "\/Date(1796245200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796238000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796238000000)\/",
+        "EndMeasurementDate":  "\/Date(1796241600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796234400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796234400000)\/",
+        "EndMeasurementDate":  "\/Date(1796238000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796230800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796230800000)\/",
+        "EndMeasurementDate":  "\/Date(1796234400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796227200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796227200000)\/",
+        "EndMeasurementDate":  "\/Date(1796230800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796223600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796223600000)\/",
+        "EndMeasurementDate":  "\/Date(1796227200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796220000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796220000000)\/",
+        "EndMeasurementDate":  "\/Date(1796223600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796216400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796216400000)\/",
+        "EndMeasurementDate":  "\/Date(1796220000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796212800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796212800000)\/",
+        "EndMeasurementDate":  "\/Date(1796216400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796209200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796209200000)\/",
+        "EndMeasurementDate":  "\/Date(1796212800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796205600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796205600000)\/",
+        "EndMeasurementDate":  "\/Date(1796209200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796202000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796202000000)\/",
+        "EndMeasurementDate":  "\/Date(1796205600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796198400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796198400000)\/",
+        "EndMeasurementDate":  "\/Date(1796202000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796194800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796194800000)\/",
+        "EndMeasurementDate":  "\/Date(1796198400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796191200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796191200000)\/",
+        "EndMeasurementDate":  "\/Date(1796194800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796187600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796187600000)\/",
+        "EndMeasurementDate":  "\/Date(1796191200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796184000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796184000000)\/",
+        "EndMeasurementDate":  "\/Date(1796187600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796180400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796180400000)\/",
+        "EndMeasurementDate":  "\/Date(1796184000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796176800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796176800000)\/",
+        "EndMeasurementDate":  "\/Date(1796180400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796173200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796173200000)\/",
+        "EndMeasurementDate":  "\/Date(1796176800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796169600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796169600000)\/",
+        "EndMeasurementDate":  "\/Date(1796173200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796166000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796166000000)\/",
+        "EndMeasurementDate":  "\/Date(1796169600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796162400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796162400000)\/",
+        "EndMeasurementDate":  "\/Date(1796166000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796158800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796158800000)\/",
+        "EndMeasurementDate":  "\/Date(1796162400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796155200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796155200000)\/",
+        "EndMeasurementDate":  "\/Date(1796158800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796151600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796151600000)\/",
+        "EndMeasurementDate":  "\/Date(1796155200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796148000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796148000000)\/",
+        "EndMeasurementDate":  "\/Date(1796151600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796144400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796144400000)\/",
+        "EndMeasurementDate":  "\/Date(1796148000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796140800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796140800000)\/",
+        "EndMeasurementDate":  "\/Date(1796144400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796137200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796137200000)\/",
+        "EndMeasurementDate":  "\/Date(1796140800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796133600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796133600000)\/",
+        "EndMeasurementDate":  "\/Date(1796137200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796130000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796130000000)\/",
+        "EndMeasurementDate":  "\/Date(1796133600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796126400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796126400000)\/",
+        "EndMeasurementDate":  "\/Date(1796130000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796122800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796122800000)\/",
+        "EndMeasurementDate":  "\/Date(1796126400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796119200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796119200000)\/",
+        "EndMeasurementDate":  "\/Date(1796122800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796115600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796115600000)\/",
+        "EndMeasurementDate":  "\/Date(1796119200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796112000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796112000000)\/",
+        "EndMeasurementDate":  "\/Date(1796115600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796108400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796108400000)\/",
+        "EndMeasurementDate":  "\/Date(1796112000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796104800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796104800000)\/",
+        "EndMeasurementDate":  "\/Date(1796108400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796101200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796101200000)\/",
+        "EndMeasurementDate":  "\/Date(1796104800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796097600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796097600000)\/",
+        "EndMeasurementDate":  "\/Date(1796101200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796094000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796094000000)\/",
+        "EndMeasurementDate":  "\/Date(1796097600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796090400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796090400000)\/",
+        "EndMeasurementDate":  "\/Date(1796094000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796086800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796086800000)\/",
+        "EndMeasurementDate":  "\/Date(1796090400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796083200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796083200000)\/",
+        "EndMeasurementDate":  "\/Date(1796086800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796079600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796079600000)\/",
+        "EndMeasurementDate":  "\/Date(1796083200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796076000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796076000000)\/",
+        "EndMeasurementDate":  "\/Date(1796079600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796072400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796072400000)\/",
+        "EndMeasurementDate":  "\/Date(1796076000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796068800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796068800000)\/",
+        "EndMeasurementDate":  "\/Date(1796072400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796065200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796065200000)\/",
+        "EndMeasurementDate":  "\/Date(1796068800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796061600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796061600000)\/",
+        "EndMeasurementDate":  "\/Date(1796065200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796058000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796058000000)\/",
+        "EndMeasurementDate":  "\/Date(1796061600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796054400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796054400000)\/",
+        "EndMeasurementDate":  "\/Date(1796058000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796050800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796050800000)\/",
+        "EndMeasurementDate":  "\/Date(1796054400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796047200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796047200000)\/",
+        "EndMeasurementDate":  "\/Date(1796050800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796043600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796043600000)\/",
+        "EndMeasurementDate":  "\/Date(1796047200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796040000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796040000000)\/",
+        "EndMeasurementDate":  "\/Date(1796043600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796036400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796036400000)\/",
+        "EndMeasurementDate":  "\/Date(1796040000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796032800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796032800000)\/",
+        "EndMeasurementDate":  "\/Date(1796036400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796029200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796029200000)\/",
+        "EndMeasurementDate":  "\/Date(1796032800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796025600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796025600000)\/",
+        "EndMeasurementDate":  "\/Date(1796029200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796022000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796022000000)\/",
+        "EndMeasurementDate":  "\/Date(1796025600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796018400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796018400000)\/",
+        "EndMeasurementDate":  "\/Date(1796022000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796014800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796014800000)\/",
+        "EndMeasurementDate":  "\/Date(1796018400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796011200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796011200000)\/",
+        "EndMeasurementDate":  "\/Date(1796014800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796007600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796007600000)\/",
+        "EndMeasurementDate":  "\/Date(1796011200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796004000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796004000000)\/",
+        "EndMeasurementDate":  "\/Date(1796007600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1796000400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1796000400000)\/",
+        "EndMeasurementDate":  "\/Date(1796004000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795996800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795996800000)\/",
+        "EndMeasurementDate":  "\/Date(1796000400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795993200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795993200000)\/",
+        "EndMeasurementDate":  "\/Date(1795996800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795989600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795989600000)\/",
+        "EndMeasurementDate":  "\/Date(1795993200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795986000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795986000000)\/",
+        "EndMeasurementDate":  "\/Date(1795989600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795982400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795982400000)\/",
+        "EndMeasurementDate":  "\/Date(1795986000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795978800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795978800000)\/",
+        "EndMeasurementDate":  "\/Date(1795982400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795975200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795975200000)\/",
+        "EndMeasurementDate":  "\/Date(1795978800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795971600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795971600000)\/",
+        "EndMeasurementDate":  "\/Date(1795975200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795968000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795968000000)\/",
+        "EndMeasurementDate":  "\/Date(1795971600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795964400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795964400000)\/",
+        "EndMeasurementDate":  "\/Date(1795968000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795960800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795960800000)\/",
+        "EndMeasurementDate":  "\/Date(1795964400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795957200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795957200000)\/",
+        "EndMeasurementDate":  "\/Date(1795960800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795953600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795953600000)\/",
+        "EndMeasurementDate":  "\/Date(1795957200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795950000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795950000000)\/",
+        "EndMeasurementDate":  "\/Date(1795953600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795946400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795946400000)\/",
+        "EndMeasurementDate":  "\/Date(1795950000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795942800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795942800000)\/",
+        "EndMeasurementDate":  "\/Date(1795946400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795939200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795939200000)\/",
+        "EndMeasurementDate":  "\/Date(1795942800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795935600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795935600000)\/",
+        "EndMeasurementDate":  "\/Date(1795939200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795932000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795932000000)\/",
+        "EndMeasurementDate":  "\/Date(1795935600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795928400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795928400000)\/",
+        "EndMeasurementDate":  "\/Date(1795932000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795924800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795924800000)\/",
+        "EndMeasurementDate":  "\/Date(1795928400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795921200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795921200000)\/",
+        "EndMeasurementDate":  "\/Date(1795924800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795917600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795917600000)\/",
+        "EndMeasurementDate":  "\/Date(1795921200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795914000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795914000000)\/",
+        "EndMeasurementDate":  "\/Date(1795917600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795910400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795910400000)\/",
+        "EndMeasurementDate":  "\/Date(1795914000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795906800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795906800000)\/",
+        "EndMeasurementDate":  "\/Date(1795910400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795903200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795903200000)\/",
+        "EndMeasurementDate":  "\/Date(1795906800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795899600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795899600000)\/",
+        "EndMeasurementDate":  "\/Date(1795903200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795896000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795896000000)\/",
+        "EndMeasurementDate":  "\/Date(1795899600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795892400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795892400000)\/",
+        "EndMeasurementDate":  "\/Date(1795896000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795888800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795888800000)\/",
+        "EndMeasurementDate":  "\/Date(1795892400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795885200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795885200000)\/",
+        "EndMeasurementDate":  "\/Date(1795888800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795881600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795881600000)\/",
+        "EndMeasurementDate":  "\/Date(1795885200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795878000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795878000000)\/",
+        "EndMeasurementDate":  "\/Date(1795881600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795874400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795874400000)\/",
+        "EndMeasurementDate":  "\/Date(1795878000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795870800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795870800000)\/",
+        "EndMeasurementDate":  "\/Date(1795874400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795867200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795867200000)\/",
+        "EndMeasurementDate":  "\/Date(1795870800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795863600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795863600000)\/",
+        "EndMeasurementDate":  "\/Date(1795867200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795860000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795860000000)\/",
+        "EndMeasurementDate":  "\/Date(1795863600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795856400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795856400000)\/",
+        "EndMeasurementDate":  "\/Date(1795860000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795852800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795852800000)\/",
+        "EndMeasurementDate":  "\/Date(1795856400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795849200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795849200000)\/",
+        "EndMeasurementDate":  "\/Date(1795852800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795845600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795845600000)\/",
+        "EndMeasurementDate":  "\/Date(1795849200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795842000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795842000000)\/",
+        "EndMeasurementDate":  "\/Date(1795845600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795838400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795838400000)\/",
+        "EndMeasurementDate":  "\/Date(1795842000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795834800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795834800000)\/",
+        "EndMeasurementDate":  "\/Date(1795838400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795831200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795831200000)\/",
+        "EndMeasurementDate":  "\/Date(1795834800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795827600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795827600000)\/",
+        "EndMeasurementDate":  "\/Date(1795831200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795824000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795824000000)\/",
+        "EndMeasurementDate":  "\/Date(1795827600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795820400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795820400000)\/",
+        "EndMeasurementDate":  "\/Date(1795824000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795816800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795816800000)\/",
+        "EndMeasurementDate":  "\/Date(1795820400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795813200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795813200000)\/",
+        "EndMeasurementDate":  "\/Date(1795816800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795809600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795809600000)\/",
+        "EndMeasurementDate":  "\/Date(1795813200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795806000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795806000000)\/",
+        "EndMeasurementDate":  "\/Date(1795809600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795802400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795802400000)\/",
+        "EndMeasurementDate":  "\/Date(1795806000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795798800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795798800000)\/",
+        "EndMeasurementDate":  "\/Date(1795802400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795795200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795795200000)\/",
+        "EndMeasurementDate":  "\/Date(1795798800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795791600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795791600000)\/",
+        "EndMeasurementDate":  "\/Date(1795795200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795788000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795788000000)\/",
+        "EndMeasurementDate":  "\/Date(1795791600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795784400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795784400000)\/",
+        "EndMeasurementDate":  "\/Date(1795788000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795780800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795780800000)\/",
+        "EndMeasurementDate":  "\/Date(1795784400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795777200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795777200000)\/",
+        "EndMeasurementDate":  "\/Date(1795780800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795773600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795773600000)\/",
+        "EndMeasurementDate":  "\/Date(1795777200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795770000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795770000000)\/",
+        "EndMeasurementDate":  "\/Date(1795773600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795766400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795766400000)\/",
+        "EndMeasurementDate":  "\/Date(1795770000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795762800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795762800000)\/",
+        "EndMeasurementDate":  "\/Date(1795766400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795759200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795759200000)\/",
+        "EndMeasurementDate":  "\/Date(1795762800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795755600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795755600000)\/",
+        "EndMeasurementDate":  "\/Date(1795759200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795752000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795752000000)\/",
+        "EndMeasurementDate":  "\/Date(1795755600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795748400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795748400000)\/",
+        "EndMeasurementDate":  "\/Date(1795752000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795744800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795744800000)\/",
+        "EndMeasurementDate":  "\/Date(1795748400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795741200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795741200000)\/",
+        "EndMeasurementDate":  "\/Date(1795744800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795737600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795737600000)\/",
+        "EndMeasurementDate":  "\/Date(1795741200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795734000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795734000000)\/",
+        "EndMeasurementDate":  "\/Date(1795737600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795730400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795730400000)\/",
+        "EndMeasurementDate":  "\/Date(1795734000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795726800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795726800000)\/",
+        "EndMeasurementDate":  "\/Date(1795730400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795723200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795723200000)\/",
+        "EndMeasurementDate":  "\/Date(1795726800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795719600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795719600000)\/",
+        "EndMeasurementDate":  "\/Date(1795723200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795716000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795716000000)\/",
+        "EndMeasurementDate":  "\/Date(1795719600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795712400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795712400000)\/",
+        "EndMeasurementDate":  "\/Date(1795716000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795708800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795708800000)\/",
+        "EndMeasurementDate":  "\/Date(1795712400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795705200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795705200000)\/",
+        "EndMeasurementDate":  "\/Date(1795708800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795701600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795701600000)\/",
+        "EndMeasurementDate":  "\/Date(1795705200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795698000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795698000000)\/",
+        "EndMeasurementDate":  "\/Date(1795701600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795694400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795694400000)\/",
+        "EndMeasurementDate":  "\/Date(1795698000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795690800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795690800000)\/",
+        "EndMeasurementDate":  "\/Date(1795694400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795687200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795687200000)\/",
+        "EndMeasurementDate":  "\/Date(1795690800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795683600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795683600000)\/",
+        "EndMeasurementDate":  "\/Date(1795687200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795680000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795680000000)\/",
+        "EndMeasurementDate":  "\/Date(1795683600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795676400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795676400000)\/",
+        "EndMeasurementDate":  "\/Date(1795680000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795672800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795672800000)\/",
+        "EndMeasurementDate":  "\/Date(1795676400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795669200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795669200000)\/",
+        "EndMeasurementDate":  "\/Date(1795672800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795665600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795665600000)\/",
+        "EndMeasurementDate":  "\/Date(1795669200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795662000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795662000000)\/",
+        "EndMeasurementDate":  "\/Date(1795665600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795658400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795658400000)\/",
+        "EndMeasurementDate":  "\/Date(1795662000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795654800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795654800000)\/",
+        "EndMeasurementDate":  "\/Date(1795658400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795651200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795651200000)\/",
+        "EndMeasurementDate":  "\/Date(1795654800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795647600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795647600000)\/",
+        "EndMeasurementDate":  "\/Date(1795651200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795644000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795644000000)\/",
+        "EndMeasurementDate":  "\/Date(1795647600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795640400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795640400000)\/",
+        "EndMeasurementDate":  "\/Date(1795644000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795636800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795636800000)\/",
+        "EndMeasurementDate":  "\/Date(1795640400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795633200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795633200000)\/",
+        "EndMeasurementDate":  "\/Date(1795636800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795629600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795629600000)\/",
+        "EndMeasurementDate":  "\/Date(1795633200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795626000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795626000000)\/",
+        "EndMeasurementDate":  "\/Date(1795629600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795622400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795622400000)\/",
+        "EndMeasurementDate":  "\/Date(1795626000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795618800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795618800000)\/",
+        "EndMeasurementDate":  "\/Date(1795622400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795615200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795615200000)\/",
+        "EndMeasurementDate":  "\/Date(1795618800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795611600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795611600000)\/",
+        "EndMeasurementDate":  "\/Date(1795615200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795608000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795608000000)\/",
+        "EndMeasurementDate":  "\/Date(1795611600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795604400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795604400000)\/",
+        "EndMeasurementDate":  "\/Date(1795608000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795600800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795600800000)\/",
+        "EndMeasurementDate":  "\/Date(1795604400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795597200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795597200000)\/",
+        "EndMeasurementDate":  "\/Date(1795600800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795593600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795593600000)\/",
+        "EndMeasurementDate":  "\/Date(1795597200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795590000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795590000000)\/",
+        "EndMeasurementDate":  "\/Date(1795593600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795586400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795586400000)\/",
+        "EndMeasurementDate":  "\/Date(1795590000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795582800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795582800000)\/",
+        "EndMeasurementDate":  "\/Date(1795586400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795579200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795579200000)\/",
+        "EndMeasurementDate":  "\/Date(1795582800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795575600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795575600000)\/",
+        "EndMeasurementDate":  "\/Date(1795579200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795572000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795572000000)\/",
+        "EndMeasurementDate":  "\/Date(1795575600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795568400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795568400000)\/",
+        "EndMeasurementDate":  "\/Date(1795572000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795564800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795564800000)\/",
+        "EndMeasurementDate":  "\/Date(1795568400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795561200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795561200000)\/",
+        "EndMeasurementDate":  "\/Date(1795564800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795557600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795557600000)\/",
+        "EndMeasurementDate":  "\/Date(1795561200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795554000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795554000000)\/",
+        "EndMeasurementDate":  "\/Date(1795557600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795550400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795550400000)\/",
+        "EndMeasurementDate":  "\/Date(1795554000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795546800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795546800000)\/",
+        "EndMeasurementDate":  "\/Date(1795550400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795543200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795543200000)\/",
+        "EndMeasurementDate":  "\/Date(1795546800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795539600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795539600000)\/",
+        "EndMeasurementDate":  "\/Date(1795543200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795536000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795536000000)\/",
+        "EndMeasurementDate":  "\/Date(1795539600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795532400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795532400000)\/",
+        "EndMeasurementDate":  "\/Date(1795536000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795528800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795528800000)\/",
+        "EndMeasurementDate":  "\/Date(1795532400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795525200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795525200000)\/",
+        "EndMeasurementDate":  "\/Date(1795528800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795521600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795521600000)\/",
+        "EndMeasurementDate":  "\/Date(1795525200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795518000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795518000000)\/",
+        "EndMeasurementDate":  "\/Date(1795521600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795514400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795514400000)\/",
+        "EndMeasurementDate":  "\/Date(1795518000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795510800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795510800000)\/",
+        "EndMeasurementDate":  "\/Date(1795514400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795507200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795507200000)\/",
+        "EndMeasurementDate":  "\/Date(1795510800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795503600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795503600000)\/",
+        "EndMeasurementDate":  "\/Date(1795507200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795500000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795500000000)\/",
+        "EndMeasurementDate":  "\/Date(1795503600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795496400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795496400000)\/",
+        "EndMeasurementDate":  "\/Date(1795500000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795492800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795492800000)\/",
+        "EndMeasurementDate":  "\/Date(1795496400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795489200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795489200000)\/",
+        "EndMeasurementDate":  "\/Date(1795492800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795485600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795485600000)\/",
+        "EndMeasurementDate":  "\/Date(1795489200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795482000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795482000000)\/",
+        "EndMeasurementDate":  "\/Date(1795485600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795478400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795478400000)\/",
+        "EndMeasurementDate":  "\/Date(1795482000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795474800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795474800000)\/",
+        "EndMeasurementDate":  "\/Date(1795478400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795471200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795471200000)\/",
+        "EndMeasurementDate":  "\/Date(1795474800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795467600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795467600000)\/",
+        "EndMeasurementDate":  "\/Date(1795471200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795464000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795464000000)\/",
+        "EndMeasurementDate":  "\/Date(1795467600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795460400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795460400000)\/",
+        "EndMeasurementDate":  "\/Date(1795464000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795456800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795456800000)\/",
+        "EndMeasurementDate":  "\/Date(1795460400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795453200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795453200000)\/",
+        "EndMeasurementDate":  "\/Date(1795456800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795449600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795449600000)\/",
+        "EndMeasurementDate":  "\/Date(1795453200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795446000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795446000000)\/",
+        "EndMeasurementDate":  "\/Date(1795449600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795442400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795442400000)\/",
+        "EndMeasurementDate":  "\/Date(1795446000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795438800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795438800000)\/",
+        "EndMeasurementDate":  "\/Date(1795442400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795435200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795435200000)\/",
+        "EndMeasurementDate":  "\/Date(1795438800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795431600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795431600000)\/",
+        "EndMeasurementDate":  "\/Date(1795435200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795428000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795428000000)\/",
+        "EndMeasurementDate":  "\/Date(1795431600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795424400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795424400000)\/",
+        "EndMeasurementDate":  "\/Date(1795428000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795420800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795420800000)\/",
+        "EndMeasurementDate":  "\/Date(1795424400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795417200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795417200000)\/",
+        "EndMeasurementDate":  "\/Date(1795420800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795413600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795413600000)\/",
+        "EndMeasurementDate":  "\/Date(1795417200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795410000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795410000000)\/",
+        "EndMeasurementDate":  "\/Date(1795413600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795406400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795406400000)\/",
+        "EndMeasurementDate":  "\/Date(1795410000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795402800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795402800000)\/",
+        "EndMeasurementDate":  "\/Date(1795406400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795399200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795399200000)\/",
+        "EndMeasurementDate":  "\/Date(1795402800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795395600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795395600000)\/",
+        "EndMeasurementDate":  "\/Date(1795399200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795392000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795392000000)\/",
+        "EndMeasurementDate":  "\/Date(1795395600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795388400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795388400000)\/",
+        "EndMeasurementDate":  "\/Date(1795392000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795384800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795384800000)\/",
+        "EndMeasurementDate":  "\/Date(1795388400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795381200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795381200000)\/",
+        "EndMeasurementDate":  "\/Date(1795384800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795377600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795377600000)\/",
+        "EndMeasurementDate":  "\/Date(1795381200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795374000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795374000000)\/",
+        "EndMeasurementDate":  "\/Date(1795377600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795370400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795370400000)\/",
+        "EndMeasurementDate":  "\/Date(1795374000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795366800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795366800000)\/",
+        "EndMeasurementDate":  "\/Date(1795370400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795363200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795363200000)\/",
+        "EndMeasurementDate":  "\/Date(1795366800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795359600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795359600000)\/",
+        "EndMeasurementDate":  "\/Date(1795363200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795356000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795356000000)\/",
+        "EndMeasurementDate":  "\/Date(1795359600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795352400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795352400000)\/",
+        "EndMeasurementDate":  "\/Date(1795356000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795348800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795348800000)\/",
+        "EndMeasurementDate":  "\/Date(1795352400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795345200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795345200000)\/",
+        "EndMeasurementDate":  "\/Date(1795348800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795341600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795341600000)\/",
+        "EndMeasurementDate":  "\/Date(1795345200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795338000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795338000000)\/",
+        "EndMeasurementDate":  "\/Date(1795341600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795334400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795334400000)\/",
+        "EndMeasurementDate":  "\/Date(1795338000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795330800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795330800000)\/",
+        "EndMeasurementDate":  "\/Date(1795334400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795327200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795327200000)\/",
+        "EndMeasurementDate":  "\/Date(1795330800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795323600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795323600000)\/",
+        "EndMeasurementDate":  "\/Date(1795327200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795320000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795320000000)\/",
+        "EndMeasurementDate":  "\/Date(1795323600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795316400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795316400000)\/",
+        "EndMeasurementDate":  "\/Date(1795320000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795312800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795312800000)\/",
+        "EndMeasurementDate":  "\/Date(1795316400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795309200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795309200000)\/",
+        "EndMeasurementDate":  "\/Date(1795312800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795305600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795305600000)\/",
+        "EndMeasurementDate":  "\/Date(1795309200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795302000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795302000000)\/",
+        "EndMeasurementDate":  "\/Date(1795305600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795298400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795298400000)\/",
+        "EndMeasurementDate":  "\/Date(1795302000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795294800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795294800000)\/",
+        "EndMeasurementDate":  "\/Date(1795298400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795291200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795291200000)\/",
+        "EndMeasurementDate":  "\/Date(1795294800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795287600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795287600000)\/",
+        "EndMeasurementDate":  "\/Date(1795291200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795284000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795284000000)\/",
+        "EndMeasurementDate":  "\/Date(1795287600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795280400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795280400000)\/",
+        "EndMeasurementDate":  "\/Date(1795284000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795276800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795276800000)\/",
+        "EndMeasurementDate":  "\/Date(1795280400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795273200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795273200000)\/",
+        "EndMeasurementDate":  "\/Date(1795276800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795269600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795269600000)\/",
+        "EndMeasurementDate":  "\/Date(1795273200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795266000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795266000000)\/",
+        "EndMeasurementDate":  "\/Date(1795269600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795262400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795262400000)\/",
+        "EndMeasurementDate":  "\/Date(1795266000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795258800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795258800000)\/",
+        "EndMeasurementDate":  "\/Date(1795262400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795255200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795255200000)\/",
+        "EndMeasurementDate":  "\/Date(1795258800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795251600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795251600000)\/",
+        "EndMeasurementDate":  "\/Date(1795255200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795248000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795248000000)\/",
+        "EndMeasurementDate":  "\/Date(1795251600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795244400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795244400000)\/",
+        "EndMeasurementDate":  "\/Date(1795248000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795240800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795240800000)\/",
+        "EndMeasurementDate":  "\/Date(1795244400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795237200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795237200000)\/",
+        "EndMeasurementDate":  "\/Date(1795240800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795233600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795233600000)\/",
+        "EndMeasurementDate":  "\/Date(1795237200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795230000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795230000000)\/",
+        "EndMeasurementDate":  "\/Date(1795233600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795226400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795226400000)\/",
+        "EndMeasurementDate":  "\/Date(1795230000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795222800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795222800000)\/",
+        "EndMeasurementDate":  "\/Date(1795226400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795219200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795219200000)\/",
+        "EndMeasurementDate":  "\/Date(1795222800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795215600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795215600000)\/",
+        "EndMeasurementDate":  "\/Date(1795219200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795212000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795212000000)\/",
+        "EndMeasurementDate":  "\/Date(1795215600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795208400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795208400000)\/",
+        "EndMeasurementDate":  "\/Date(1795212000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795204800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795204800000)\/",
+        "EndMeasurementDate":  "\/Date(1795208400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795201200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795201200000)\/",
+        "EndMeasurementDate":  "\/Date(1795204800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795197600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795197600000)\/",
+        "EndMeasurementDate":  "\/Date(1795201200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795194000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795194000000)\/",
+        "EndMeasurementDate":  "\/Date(1795197600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795190400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795190400000)\/",
+        "EndMeasurementDate":  "\/Date(1795194000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795186800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795186800000)\/",
+        "EndMeasurementDate":  "\/Date(1795190400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795183200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795183200000)\/",
+        "EndMeasurementDate":  "\/Date(1795186800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795179600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795179600000)\/",
+        "EndMeasurementDate":  "\/Date(1795183200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795176000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795176000000)\/",
+        "EndMeasurementDate":  "\/Date(1795179600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795172400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795172400000)\/",
+        "EndMeasurementDate":  "\/Date(1795176000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795168800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795168800000)\/",
+        "EndMeasurementDate":  "\/Date(1795172400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795165200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795165200000)\/",
+        "EndMeasurementDate":  "\/Date(1795168800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795161600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795161600000)\/",
+        "EndMeasurementDate":  "\/Date(1795165200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795158000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795158000000)\/",
+        "EndMeasurementDate":  "\/Date(1795161600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795154400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795154400000)\/",
+        "EndMeasurementDate":  "\/Date(1795158000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795150800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795150800000)\/",
+        "EndMeasurementDate":  "\/Date(1795154400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795147200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795147200000)\/",
+        "EndMeasurementDate":  "\/Date(1795150800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795143600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795143600000)\/",
+        "EndMeasurementDate":  "\/Date(1795147200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795140000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795140000000)\/",
+        "EndMeasurementDate":  "\/Date(1795143600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795136400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795136400000)\/",
+        "EndMeasurementDate":  "\/Date(1795140000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795132800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795132800000)\/",
+        "EndMeasurementDate":  "\/Date(1795136400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795129200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795129200000)\/",
+        "EndMeasurementDate":  "\/Date(1795132800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795125600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795125600000)\/",
+        "EndMeasurementDate":  "\/Date(1795129200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795122000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795122000000)\/",
+        "EndMeasurementDate":  "\/Date(1795125600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795118400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795118400000)\/",
+        "EndMeasurementDate":  "\/Date(1795122000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795114800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795114800000)\/",
+        "EndMeasurementDate":  "\/Date(1795118400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795111200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795111200000)\/",
+        "EndMeasurementDate":  "\/Date(1795114800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795107600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795107600000)\/",
+        "EndMeasurementDate":  "\/Date(1795111200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795104000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795104000000)\/",
+        "EndMeasurementDate":  "\/Date(1795107600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795100400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795100400000)\/",
+        "EndMeasurementDate":  "\/Date(1795104000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795096800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795096800000)\/",
+        "EndMeasurementDate":  "\/Date(1795100400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795093200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795093200000)\/",
+        "EndMeasurementDate":  "\/Date(1795096800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795089600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795089600000)\/",
+        "EndMeasurementDate":  "\/Date(1795093200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795086000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795086000000)\/",
+        "EndMeasurementDate":  "\/Date(1795089600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795082400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795082400000)\/",
+        "EndMeasurementDate":  "\/Date(1795086000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795078800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795078800000)\/",
+        "EndMeasurementDate":  "\/Date(1795082400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795075200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795075200000)\/",
+        "EndMeasurementDate":  "\/Date(1795078800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795071600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795071600000)\/",
+        "EndMeasurementDate":  "\/Date(1795075200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795068000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795068000000)\/",
+        "EndMeasurementDate":  "\/Date(1795071600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795064400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795064400000)\/",
+        "EndMeasurementDate":  "\/Date(1795068000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795060800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795060800000)\/",
+        "EndMeasurementDate":  "\/Date(1795064400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795057200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795057200000)\/",
+        "EndMeasurementDate":  "\/Date(1795060800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795053600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795053600000)\/",
+        "EndMeasurementDate":  "\/Date(1795057200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795050000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795050000000)\/",
+        "EndMeasurementDate":  "\/Date(1795053600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795046400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795046400000)\/",
+        "EndMeasurementDate":  "\/Date(1795050000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795042800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795042800000)\/",
+        "EndMeasurementDate":  "\/Date(1795046400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795039200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795039200000)\/",
+        "EndMeasurementDate":  "\/Date(1795042800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795035600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795035600000)\/",
+        "EndMeasurementDate":  "\/Date(1795039200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795032000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795032000000)\/",
+        "EndMeasurementDate":  "\/Date(1795035600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795028400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795028400000)\/",
+        "EndMeasurementDate":  "\/Date(1795032000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795024800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795024800000)\/",
+        "EndMeasurementDate":  "\/Date(1795028400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795021200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795021200000)\/",
+        "EndMeasurementDate":  "\/Date(1795024800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795017600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795017600000)\/",
+        "EndMeasurementDate":  "\/Date(1795021200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795014000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795014000000)\/",
+        "EndMeasurementDate":  "\/Date(1795017600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795010400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795010400000)\/",
+        "EndMeasurementDate":  "\/Date(1795014000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795006800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795006800000)\/",
+        "EndMeasurementDate":  "\/Date(1795010400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1795003200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1795003200000)\/",
+        "EndMeasurementDate":  "\/Date(1795006800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1794999600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1794999600000)\/",
+        "EndMeasurementDate":  "\/Date(1795003200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1794996000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1794996000000)\/",
+        "EndMeasurementDate":  "\/Date(1794999600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1794992400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1794992400000)\/",
+        "EndMeasurementDate":  "\/Date(1794996000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1794988800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1794988800000)\/",
+        "EndMeasurementDate":  "\/Date(1794992400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1794985200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1794985200000)\/",
+        "EndMeasurementDate":  "\/Date(1794988800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1794981600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1794981600000)\/",
+        "EndMeasurementDate":  "\/Date(1794985200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1794978000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1794978000000)\/",
+        "EndMeasurementDate":  "\/Date(1794981600000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1794974400000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1794974400000)\/",
+        "EndMeasurementDate":  "\/Date(1794978000000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1794970800000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1794970800000)\/",
+        "EndMeasurementDate":  "\/Date(1794974400000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1794967200000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1794967200000)\/",
+        "EndMeasurementDate":  "\/Date(1794970800000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1794963600000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1794963600000)\/",
+        "EndMeasurementDate":  "\/Date(1794967200000)\/"
+    },
+    {
+        "TimeGenerated":  "\/Date(1794960000000)\/",
+        "SystemStabilityIndex":  10,
+        "StartMeasurementDate":  "\/Date(1794960000000)\/",
+        "EndMeasurementDate":  "\/Date(1794963600000)\/"
+    }
+]
