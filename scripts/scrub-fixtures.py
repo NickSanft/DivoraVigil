@@ -62,12 +62,20 @@ def build_rules(ids):
     for i, m in enumerate(ids.get('macs') or [], 1):
         add(str(m).replace(':', '').replace('-', ''), f'02000000{i:04X}')
     lit.sort(key=lambda x: -len(x[0]))  # longest first
-    return lit
+    # Leftovers a human or agent review found in the scrubbed output (crash-report IDs, NVMe EUI64,
+    # volume GUIDs, other account names): [["exact text", "placeholder"], ...] in the ids file, kept
+    # with it in fixtures/raw/. They are matched against the output of the rules above, so they run
+    # last: a version-1 GUID, for example, embeds the MAC address and only looks like this after the
+    # MAC rule has run.
+    extra = [(str(v), str(ph)) for v, ph in ids.get('extra') or [] if len(str(v).strip()) >= 8]
+    return lit + sorted(extra, key=lambda x: -len(x[0]))
 
 
 MAC_RX = re.compile(r'\b(?:[0-9A-Fa-f]{2}([:-])){5}[0-9A-Fa-f]{2}\b')
 SID_RX = re.compile(r'S-1-5-21-\d+-\d+-\d+(?=-\d+|\b)')
 EMAIL_RX = re.compile(r'[\w.+-]+@[\w-]+\.[A-Za-z][\w.-]*')
+# Browser auto-start entries carry a hash of the profile path, which contains the user name.
+AUTOLAUNCH_RX = re.compile(r'(AutoLaunch_)[0-9A-Fa-f]{32}')
 
 
 def scrub(text, lit, macmap):
@@ -79,8 +87,9 @@ def scrub(text, lit, macmap):
     text = MAC_RX.sub(mac, text)
     text = SID_RX.sub('S-1-5-21-0-0-0', text)
     text = EMAIL_RX.sub('owner@example.com', text)
+    text = AUTOLAUNCH_RX.sub(r'\1PROFILE-HASH', text)
     for v, ph in lit:
-        text = re.sub(re.escape(v), ph, text, flags=re.I)
+        text = re.sub(re.escape(v), lambda _m, ph=ph: ph, text, flags=re.I)  # placeholder used literally
     return text
 
 

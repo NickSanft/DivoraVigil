@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Continue'
-$d = 'C:\Users\USER\AppData\Local\Temp\claude\s\SESSION\scratchpad\survey'
+$d = 'C:\Users\USER\AppData\Local\Temp\claude\s\SESSION-ID\scratchpad\survey'
 $out = Join-Path $d 'cpu-memory-live_counters.txt'
 $csv = Join-Path $d 'cpu-memory-live_counters.csv'
 $paths = @(

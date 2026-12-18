@@ -1,4 +1,4 @@
-param([string]$Out = "C:\Users\USER\AppData\Local\Temp\claude\s\SESSION\scratchpad\survey\storage-memory.txt")
+param([string]$Out = "C:\Users\USER\AppData\Local\Temp\claude\s\SESSION-ID\scratchpad\survey\storage-memory.txt")
 
 function Write-Section {
     param([string]$Title, [scriptblock]$Block)

@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Continue'
-$d = 'C:\Users\USER\AppData\Local\Temp\claude\s\SESSION\scratchpad\survey'
+$d = 'C:\Users\USER\AppData\Local\Temp\claude\s\SESSION-ID\scratchpad\survey'
 $out = Join-Path $d 'cpu-memory-live_procs.txt'
 function Sec($t) { "`n==================== $t ====================" | Out-File $out -Append -Encoding utf8 }
 function W($o) { $o | Out-String -Width 300 | Out-File $out -Append -Encoding utf8 }

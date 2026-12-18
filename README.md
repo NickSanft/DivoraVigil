@@ -8,6 +8,7 @@ Status: **planning**. Nothing is built yet.
 - [plans/02-this-pc-survey.md](plans/02-this-pc-survey.md) — what a read-only survey found on the owner's PC, and the safe order to fix it.
 - [plans/DECISIONS.md](plans/DECISIONS.md) — decisions so far.
 - [BASELINE.md](BASELINE.md) — the owner's PC on 18 December 2026: hardware, readings, diagnosis, and how to measure it again after the fix.
+- [docs/case-studies/2026-12-18-failed-cpu-cooler/](docs/case-studies/2026-12-18-failed-cpu-cooler/README.md) — a worked example of the method Vigil automates: a slow, hot PC traced to a failed CPU cooler, with the evidence and the fix.
 
 Stack (following MisterFritz):
 - a Rust LocalSystem service;

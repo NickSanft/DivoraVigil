@@ -1,4 +1,4 @@
-$out = "C:\Users\USER\AppData\Local\Temp\claude\s\SESSION\scratchpad\survey\software-config.txt"
+$out = "C:\Users\USER\AppData\Local\Temp\claude\s\SESSION-ID\scratchpad\survey\software-config.txt"
 Add-Type -TypeDefinition @"
 using System;
 using System.Text;

@@ -12,3 +12,7 @@ sensors/obj/
 *.log
 .env
 tools/
+
+# Python
+__pycache__/
+*.pyc

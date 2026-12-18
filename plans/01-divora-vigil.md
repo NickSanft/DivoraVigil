@@ -457,7 +457,7 @@ The main window lifts MisterFritz's DivoraVoice-style Settings shell (`layout.ts
 - **What the service runs:**
   - It never runs or loads anything from a user-writable path (`%TEMP%`, `%LOCALAPPDATA%`, Downloads): not updates, downloaded tools or sidecars.
   - Its binaries live under Program Files with ACLs that only admins can write.
-  - DLLs load only from System32 or the install folder, by absolute path. The first thing the service does is call `SetDefaultDllDirectories(LOAD_LIBRARY_SEARCH_SYSTEM32 | LOAD_LIBRARY_SEARCH_APPLICATION_DIR)` and set the image-load mitigation policy (no remote images, no low-label images, prefer System32). NVML is loaded as `<System32>\nvml.dll` through `Nvml::builder().lib_path(...)` after its NVIDIA signature is checked, never by bare name: on this PC the machine PATH holds folders any signed-in user can write (`C:\Python311\`, `C:\msys64\mingw64\bin`). vigil-sensors sets `DefaultDllImportSearchPaths(System32 | AssemblyDirectory)`. A CI grep fails on any `LoadLibrary` or libloading call with a relative path.
+  - DLLs load only from System32 or the install folder, by absolute path. The first thing the service does is call `SetDefaultDllDirectories(LOAD_LIBRARY_SEARCH_SYSTEM32 | LOAD_LIBRARY_SEARCH_APPLICATION_DIR)` and set the image-load mitigation policy (no remote images, no low-label images, prefer System32). NVML is loaded as `<System32>\nvml.dll` through `Nvml::builder().lib_path(...)` after its NVIDIA signature is checked, never by bare name: on many PCs the machine PATH holds folders any signed-in user can write (for example Python or MSYS2 install folders). vigil-sensors sets `DefaultDllImportSearchPaths(System32 | AssemblyDirectory)`. A CI grep fails on any `LoadLibrary` or libloading call with a relative path.
   - Downloads and test runners run as the user, in the UI (decision 22).
 - **Untrusted input.** Every parser of outside data (EventData XML, dump files, sidecar JSON, pipe frames) is bounds-checked and fuzzed with cargo-fuzz. The service never takes a filesystem path from a pipe client and never writes to one: support bundles stream over the pipe and the UI writes the file, and the UI, not the service, parses the Memtest86+ USB report.
 - **Rendering.** Evidence and advice templates render as text (Solid text nodes, never `innerHTML`), and a build gate in the style of MisterFritz's `check-*.mjs` fails on `innerHTML`, `outerHTML` and `insertAdjacentHTML`. `tauri.conf.json` sets a strict CSP (`default-src 'self'; script-src 'self'`). The test runner takes a tool id from the pinned catalogue, never a URL or path. The static HTML report escapes every field and carries a script-free CSP (`default-src 'none'; style-src 'unsafe-inline'; img-src data:`). V16 adds a hostile-string event fixture.
@@ -512,7 +512,8 @@ S4 measures the real costs before these targets are relied on.
   - **R18c.** pump RPM 0 or falling;
   - **R18d.** fans hunting (a large RPM swing period);
   - **R18e.** GDDR6X junction warning and critical bands (verify the throttle point before hard-coding);
-  - **R18f.** VRM temperature where the board exposes it.
+  - **R18f.** VRM temperature where the board exposes it;
+  - **R18g.** heat per watt: package ≥ 90 °C at ≤ 30 W package power for ≥ 60 s → critical, "the cooler is not moving heat". A pump tach far above its usual reading (for example more than 1.5 × its first-week median) adds "pump running dry or failing". Learned from the 2026-12-18 case (`docs/case-studies/2026-12-18-failed-cpu-cooler/`), where the pump read about twice its rating, so R18c's "0 or falling" test would have stayed quiet.
 - **HAWK.** Re-evaluate HAWK (MPL-2.0, attestation-signed, merged into LHM master 2026-12-09) once it ships in a stable LHM release and has been tested with Memory Integrity on. It could remove the separate PawnIO step.
 
 ### Game stutter capture (Phase 2)
@@ -680,7 +681,7 @@ Sizes: XS under an hour, S a couple of hours, M half a day, L one to three days,
   - Leave out MisterFritz's WebView2 arguments (`BROWSER_ARGS`), and add the source-grep test from § The UI.
   - A Rust pipe client exposing Tauri commands and events.
   - Identifier `com.divora.vigil`; dev port 1432.
-  - `desktop/docs/LIFTED.md` names both hops for every file: MisterFritz `ded4a7c`, and where MisterFritz got it. That is DivoraVoiceMod (MIT, at `62ed6a5`, with `LICENSES/DivoraVoiceMod.txt` copied) or LorraineAtelier (private, plumbing only). `lifted.test.ts` gains a MisterFritz section.
+  - `desktop/docs/LIFTED.md` names both hops for every file: MisterFritz `ded4a7c`, and where MisterFritz got it. That is DivoraVoiceMod (MIT, at `62ed6a5`, with `LICENSES/DivoraVoiceMod.txt` copied) or another of the owner's private projects (private, plumbing only). `lifted.test.ts` gains a MisterFritz section.
 - **V13. UI pages (ui, XL).**
   - Pulse, Timeline, Sensors, CPU, GPU, Memory, Storage, Reliability, Snapshots, Suggestions (advice only), Settings, About.
   - uPlot charts, paced and with table alternatives.
@@ -704,7 +705,7 @@ Sizes: XS under an hour, S a couple of hours, M half a day, L one to three days,
 - **S8. Board and cooler mapping (sensors, XS).** Check LHM's NCT6687D labels (fans, pump, voltages) against the BIOS Hardware Monitor. Find out whether the cooler (Thermaltake AIO?) is readable while TT RGB Plus holds it. LHM has no Thermaltake controller group. If the cooler is a Thermaltake AIO, pump RPM is visible only when the pump is on a board header; otherwise the hardware profile records it as unreadable (H8).
 - **H1. Sensor sidecar (sensors, L).** `Vigil.Sensors` (net10.0, LHM 0.9.6 pinned), JSONL protocol, Job Object supervision, restart with backoff, licence notices (MPL-2.0 + LGPL-2.1 PawnIO.Modules), with the licence gate extended to the NuGet tree before the sidecar lands.
 - **H2. Deep-sensor opt-in (ui + svc, M).** The consent screen, the PawnIO install through the UI and UAC, reboot handling, detection, and pause-for-anti-cheat.
-- **H3. Thermal and fan rules (core, M).** R18a–f as listed under Deep sensors, plus the R01 cause named from throttle bits.
+- **H3. Thermal and fan rules (core, M).** R18a–g as listed under Deep sensors, plus the R01 cause named from throttle bits.
 - **H4. Frame-time capture (svc + ui, L).** Auto-capture while a game runs (with an off switch), summaries, incident frames, PresentMode, and a Stutter view on the GPU page.
 - **H5. Latency scan (svc, L).** A private system-logger ETW session, DPC/ISR/hard faults, driver → device mapping, handling of `ERROR_NO_SYSTEM_RESOURCES`. ETW sessions outlive the process that starts them, so:
   - the session has one fixed name (`DivoraVigil-Latency`);

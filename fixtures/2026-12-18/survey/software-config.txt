@@ -14,8 +14,8 @@ GLOW2                                                    HKU\S-1-5-21-0-0-0-1002
 f.lux                                                    HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       "C:\Users\USER\AppData\Local\FluxSoftware\Flux\flux.exe" /noshow                                                   
 Synapse3                                                 HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       C:\Program Files (x86)\Razer\Synapse3\WPFUI\Framework\Razer Synapse 3 Host\Razer Synapse 3.exe /StartMinimized      
 JetBrains Toolbox                                        HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       "C:\Users\USER\AppData\Local\JetBrains\Toolbox\bin\jetbrains-toolbox.exe" --minimize                               
-GoogleChromeAutoLaunch_CHROME-AUTOLAUNCH-HASH  HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       "C:\Program Files\Google\Chrome\Application\chrome.exe" --no-startup-window /prefetch:5                             
-MicrosoftEdgeAutoLaunch_EDGE-AUTOLAUNCH-HASH HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start              
+GoogleChromeAutoLaunch_PROFILE-HASH  HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       "C:\Program Files\Google\Chrome\Application\chrome.exe" --no-startup-window /prefetch:5                             
+MicrosoftEdgeAutoLaunch_PROFILE-HASH HKU\S-1-5-21-0-0-0-1002\SOFTWARE\Microsoft\Windows\CurrentVersion\Run THISPC\USER       "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start              
 Synapse3                                                 HKU\.DEFAULT\SOFTWARE\Microsoft\Windows\CurrentVersion\Run                                     .DEFAULT            C:\Program Files (x86)\Razer\Synapse3\WPFUI\Framework\Razer Synapse 3 Host\Razer Synapse 3.exe /StartMinimized      
 SecurityHealth                                           HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run                                             Public              %windir%\system32\SecurityHealthSystray.exe                                                                         
 RTHDVCPL                                                 HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run                                             Public              "C:\Program Files\Realtek\Audio\HDA\RtkNGUI64.exe" -s                                                               
@@ -43,9 +43,9 @@ Focusrite Notifier                                       HKLM\SOFTWARE\Microsoft
 
   JetBrains Toolbox = "C:\Users\USER\AppData\Local\JetBrains\Toolbox\bin\jetbrains-toolbox.exe" --minimize
 
-  GoogleChromeAutoLaunch_CHROME-AUTOLAUNCH-HASH = "C:\Program Files\Google\Chrome\Application\chrome.exe" --no-startup-window /prefetch:5
+  GoogleChromeAutoLaunch_PROFILE-HASH = "C:\Program Files\Google\Chrome\Application\chrome.exe" --no-startup-window /prefetch:5
 
-  MicrosoftEdgeAutoLaunch_EDGE-AUTOLAUNCH-HASH = "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start
+  MicrosoftEdgeAutoLaunch_PROFILE-HASH = "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start
 
 --- HKCU:\Software\Microsoft\Windows\CurrentVersion\RunOnce
 
@@ -73,7 +73,7 @@ Focusrite Notifier                                       HKLM\SOFTWARE\Microsoft
 ==================== STARTUP: StartupApproved (enabled/disabled state; first byte 02/06=enabled, 03/07=disabled) ====================
 --- HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run
 
-  [ENABLED] GoogleChromeAutoLaunch_CHROME-AUTOLAUNCH-HASH 
+  [ENABLED] GoogleChromeAutoLaunch_PROFILE-HASH 
 
   [DISABLED] OneDrive 2021-03-31
 
@@ -89,7 +89,7 @@ Focusrite Notifier                                       HKLM\SOFTWARE\Microsoft
 
   [ENABLED] Synapse3 
 
-  [ENABLED] MicrosoftEdgeAutoLaunch_EDGE-AUTOLAUNCH-HASH 
+  [ENABLED] MicrosoftEdgeAutoLaunch_PROFILE-HASH 
 
   [DISABLED] Docker Desktop 
 

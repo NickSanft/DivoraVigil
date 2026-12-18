@@ -1,4 +1,4 @@
-$out = "C:\Users\USER\AppData\Local\Temp\claude\s\SESSION\scratchpad\survey\software-config.txt"
+$out = "C:\Users\USER\AppData\Local\Temp\claude\s\SESSION-ID\scratchpad\survey\software-config.txt"
 function Write-Sec($t) { "`r`n==================== $t ====================" | Out-File -FilePath $out -Append -Encoding utf8 }
 function Write-Out($o) { $o | Out-String -Width 400 | Out-File -FilePath $out -Append -Encoding utf8 }
 function Get-RegVal($k, $n) { try { (Get-ItemProperty -Path $k -Name $n -ErrorAction Stop).$n } catch { '<not set>' } }

@@ -2166,4 +2166,4 @@ Path                                                    CookedValue
 
 
 
-#################### NOTE: per-sample CSV of the 86 s counter run: C:\Users\USER\AppData\Local\Temp\claude\s\SESSION\scratchpad\survey\cpu-memory-live_counters.csv ; scripts in C:\Users\USER\AppData\Local\Temp\claude\s\SESSION\scratchpad\survey\scripts\cml_*.ps1 ####################
+#################### NOTE: per-sample CSV of the 86 s counter run: C:\Users\USER\AppData\Local\Temp\claude\s\SESSION-ID\scratchpad\survey\cpu-memory-live_counters.csv ; scripts in C:\Users\USER\AppData\Local\Temp\claude\s\SESSION-ID\scratchpad\survey\scripts\cml_*.ps1 ####################

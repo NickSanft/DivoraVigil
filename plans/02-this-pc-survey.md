@@ -11,7 +11,8 @@ _Written 18 December 2026 from a read-only, unelevated survey of the owner's PC:
 - **The CPU runs at about a third of its speed, or less.** In a 10-minute PDH trace at mostly light load the effective clock was about **1.6 GHz median and 2.1 GHz peak**, and an `imul` probe read 1.4–1.7 GHz (18 December, from 10:47). Earlier in the morning it was about 1.0–1.3 GHz. In the P0b capture (11:29–11:40, one thread kept busy) the busy cores ran at a median **1.3 GHz** while Windows requested a median 3.1 GHz for them. A stock i9-10900K boosts to 4.9–5.3 GHz. Windows asks for more (up to about 3 GHz requested) and reports **no limit**: `% Performance Limit` 100, `Performance Limit Flags` 0, Kernel-Processor-Power 37 count 0. Something below Windows holds the clock down, and **HWiNFO64 named it at 12:53: heat.**
   - The CPU package sat at 99–101 °C while drawing only about 13 W, with core and package thermal throttling flagged in every sample. PROCHOT and every power-limit flag stayed off, and the BIOS power limits are unlimited.
   - Everything else is cool (VRM 50 °C, chipset 33 °C, RAM 31–35 °C, GPU 26 °C), so the cooler is not taking heat away from the CPU: a stopped, dry or air-locked pump, a loose mount, or paste that dried out during the 10.5 months the PC was off. The cooler is a Thermaltake Water 3.0 360 ARGB Sync AIO from the original late-2020 build, about six years old (§ 3.1).
-  - The CPU fan header reads about 7,900 RPM, far above a normal fan. If the AIO pump is on that header, a pump spinning that fast can mean it is running dry.
+  - The pump is on the CPU fan header, which reads about 7,900 RPM: about twice the pump's 3,600 RPM rating. A pump with little to push, or a failing one reporting a wrong speed.
+  - **The fix is a new cooler.** The evidence trail, the replacement options and the steps are in the case study, [`docs/case-studies/2026-12-18-failed-cpu-cooler/`](../docs/case-studies/2026-12-18-failed-cpu-cooler/README.md).
 
   Every CPU-bound task, games included, runs several times slower than it should. That fits both "stutter" and "noisy or hot".
 - **The one serious crash is old, but it points the same way.** A fatal machine check in the January 2026 session: WHEA-Logger 18, bugcheck 0x124, MCA bank 4. On client Comet Lake, bank 4 is the power control unit (PCU), the same block that enforces clock limits. The dump write failed (volmgr 161).
@@ -29,7 +30,7 @@ _Written 18 December 2026 from a read-only, unelevated survey of the owner's PC:
 
 | # | Issue | Confidence | Impact | Needs the owner? |
 |---|---|---|---|---|
-| 1 | CPU clock capped at about 1–2 GHz, below the OS (1.3 GHz median on busy cores in P0b) | **High**, cause named: thermal throttling at 100 °C and 13 W (HWiNFO64) | Severe: everything CPU-bound is several times slower | Yes: check the cooler (pump, mount, paste) or replace it |
+| 1 | CPU clock capped at about 1–2 GHz, below the OS (1.3 GHz median on busy cores in P0b) | **High**, cause named: thermal throttling at 100 °C and 13 W (HWiNFO64) | Severe: everything CPU-bound is several times slower | Yes: replace the cooler ([case study](../docs/case-studies/2026-12-18-failed-cpu-cooler/README.md)) |
 | 2 | Fatal machine check 0x124 (PCU bank), with clustered unclean shutdowns, January 2026 | Medium | Crash and freeze risk | Yes: BIOS update, stock settings |
 | 3 | Dropbox Updater spinning one thread (`updater.exe`, 102% of one thread at 10:50, and 99% for 599 of 600 s with no I/O in P0b) | High | About 5% of total CPU, plus heat; may stop the PC counting as idle | A restart ends it; update or remove Dropbox |
 | 4 | Update, Store, Defender, indexer and Optimize Drives catch-up after ~10.5 months off (`defragsvc` at 82% of one thread from 10:11) | High; temporary | Heavy background load for hours or days, made longer by #1 | Leave it on and online, then restart |
@@ -58,10 +59,11 @@ _Written 18 December 2026 from a read-only, unelevated survey of the owner's PC:
   - **R01 as now written** (plan 01) holds for 589 of 600 s, with a longest run of 322 s against the 60 s it needs.
   - **Not captured here:** the HWiNFO64 log, taken next.
 - **HWiNFO64 8.60, 12:53** (sensors only, as administrator, 2 s; `prefix/hwinfo-run/hwinfo-sensors.csv`), near idle (total CPU use 19–39%):
-  - CPU package 99–101 °C (the board's own CPU sensor also 100 °C, CPU socket 76 °C) at 12.7–14.0 W package power;
-  - core and package thermal throttling, "IA: Thermal Event" and the ring limit set in every sample; PROCHOT, every power-limit flag and critical temperature never set; PL1 and PL2 at 4095.9 W (unlimited);
-  - average effective clock 247–383 MHz;
-  - VRM (MOS) 50 °C, power stage 51 °C, PCH 33 °C, system 28 °C, DIMMs 31–35 °C, GPU 26 °C, drives 31–37 °C;
+  - 84 samples over 2 min 46 s (12:53:07–12:55:53);
+  - CPU package 99–101 °C (the board's own CPU sensor 99.5–100 °C, CPU socket 76 °C) at 11.0–15.4 W package power (median 13.4 W);
+  - core and package thermal throttling, "IA: Thermal Event" and the ring domain's "Max VR Voltage, ICCmax, PL4" reason set in every sample (per core: cores 1 and 2 throttled in every sample, cores 5, 8 and 9 never); PROCHOT, every package and core power-limit flag and critical temperature never set; PL1 and PL2 at 4095.9 W (unlimited);
+  - average effective clock 233–502 MHz (median 276 MHz);
+  - VRM (MOS) 50 °C, power stage 50–52 °C, PCH 31–34 °C, system 28–29 °C, DIMMs 31–35 °C, GPU 25–28 °C, drives 31–37 °C;
   - CPU fan header 7,741–8,163 RPM, System 5 header about 1,075 RPM, no pump header reading.
 
   The staged load (`scripts/staged-load.ps1`) was not run, because the CPU was already at its 100 °C limit.
@@ -69,18 +71,19 @@ _Written 18 December 2026 from a read-only, unelevated survey of the owner's PC:
   - CPU 1 reads 7,792 RPM. That is the pump, on its 3-pin cable; the radiator fans top out at 1,500 RPM.
   - PUMP 1 reads 0 RPM, System 5 1,062 RPM, and System 1–4, System 6 and MOS 0 RPM.
   - CPU 1 is on Auto with CPU Core as its source, so at 100 °C it gets the full 12 V.
-- **The owner's touch check:** the pump block vibrates, it is firmly mounted, the cables are seated and the radiator fans spin, **but the tubes stay cool**. So the pump runs, yet the coolant is not carrying heat away. The AIO itself has failed: air or lost coolant in the pump, a broken impeller, or a clogged cold plate.
+- **The owner's touch check:** the pump block vibrates, it is firmly mounted, the cables are seated and the radiator fans spin, and the tubes feel cool. The cool tubes prove little: at about 13 W even a healthy cooler barely warms its coolant. The decisive fact is 100 °C at 13 W, even at the BIOS screen: heat is not getting from the CPU into the coolant. Most likely there is no coolant flow (air or lost coolant, a broken or seized impeller, or a cold plate clogged by deposits after 10.5 months of standing still). Less likely, with a firm mount, the plate isn't touching the CPU. The paste imprint, seen when the cooler comes off, tells which.
   - The radiator is mounted at the top of the case, with the tubes running down to the CPU block. That makes the radiator the highest point of the loop, so a little air should collect there and not in the pump. A trapped bubble in the pump is therefore unlikely unless a lot of coolant has been lost.
 - **The cooler and the build** (the owner's build sheet, 18 December): an iBUYPOWER system from about late 2020 (RTX 3080 pre-order, Windows 10 Pro, since upgraded).
   - CPU cooler: **Thermaltake Water 3.0 360 ARGB Sync**, an all-in-one liquid cooler with the pump in the CPU block and a 360 mm radiator with three Pure 12 ARGB fans (500–1,500 RPM). Paste: Thermaltake TG-7.
-  - No official pump speed was found for the 360. Thermaltake lists 3,600 RPM for the Water 3.0 240's pump, and owners of the 360 report motherboards showing about half (around 1,800 RPM). The CPU fan header's 7,741–8,163 RPM is about four times that, so either the pump is not on that header, or the reading is wrong, or the pump is spinning with nothing to push (dry or air-locked).
+  - Thermaltake rates the 360's pump at 3,600 RPM (CL-W234-PL12SW-A, now discontinued, sealed, with no refill port). An owner of the same cooler reports an MSI board showing about 1,820 RPM. The pump's header here reads 7,741–8,163 RPM: about twice the rating and four times that report. That means a pump with little to push (air or lost coolant), or a failing pump reporting a wrong speed.
+  - Warranty: Thermaltake's is non-transferable and three years at most; iBUYPOWER's for a 2020 build was 1 year parts and 3 years labour. Both have ended.
   - Also: Thermaltake Toughpower TPD-1000MPCGUS-1 (1000 W, 80 PLUS Gold); InWin 309 Lite case with three more Pure 12 ARGB fans and Thermaltake LUMI strips; Sound BlasterX AE-5, an Intel PRO/1000 NIC and the PCIe USB 3.0 card (the Renesas card in R15's finding).
 - **Lesson for the app.** A first probe using `x = x*3 + 1` read 2.6–3.5 GHz, because the JIT turned the multiply into an LEA. Probes must use an instruction sequence the compiler cannot rewrite (plan 01, "Measuring how fast the CPU really runs").
 - **What the cap is not:**
   - The rest of the system is cool: GPU 24 °C at idle, NVMe 34–36 °C, HDD about 28–31 °C.
   - No tuning tool is installed (no Intel XTU, ThrottleStop or MSI Center), so a software power limit is unlikely.
   - The real-time clock shows no jumps, so there was no CMOS reset.
-- **What Windows can't see.** Windows sees only legacy P-states (event 55, unchanged since 2025-06), so Speed Shift isn't exposed. The clock-cap reason (thermal, PROCHOT, PL1/PL2, current) can only be read with a kernel driver (MSRs 0x19C/0x1B1/0x64F) or in the BIOS.
+- **What Windows can't see.** The ACPI thermal zone (`\_TZ.TZ00`) read a constant 301 K (28 °C) for the whole 10:47 trace while the CPU sat near 100 °C, so it is no CPU thermometer. Windows sees only legacy P-states (event 55, unchanged since 2025-06), so Speed Shift isn't exposed. The clock-cap reason (thermal, PROCHOT, PL1/PL2, current) can only be read with a kernel driver (MSRs 0x19C/0x1B1/0x64F) or in the BIOS.
 
 ### 3.2 Crashes and shutdowns
 
@@ -147,6 +150,8 @@ _Written 18 December 2026 from a read-only, unelevated survey of the owner's PC:
 
 ## 5. What to do, safest first
 
+**Update, 18 December afternoon:** the cooler has failed, so steps 1 and 2 are settled and the fix is a new cooler. The case study, [`docs/case-studies/2026-12-18-failed-cpu-cooler/`](../docs/case-studies/2026-12-18-failed-cpu-cooler/README.md), has the replacement options, the swap and the checks. Steps 3 to 7 below still apply afterwards.
+
 0. **Before restarting, capture the capped state (read-only).** This cannot be redone once the PC is fixed, and S2 and R01's golden test depend on it.
    - **Done, 11:29–11:40:** the unelevated part (§ 3.1, P0b) in `fixtures/raw/2026-12-18/prefix/`: a 1 s typeperf log with per-CPU `% Processor Time`, `% Processor Performance` and `Processor Frequency` and per-process CPU and I/O; `CallNtPowerInformation` `CurrentMhz` and `MhzLimit` per CPU every 2 s; the `imul` probe in a loop on one thread; and the script that took them.
    - **Done at 12:53, and it named the cause** (§ 3.1): heat, with no PROCHOT or power limit. As planned: HWiNFO64 portable (named, with its source and size, as decision 9 asks), run as administrator, sensors only, logging to CSV every 2 s for 10 minutes while something keeps a core busy: core effective clocks, package temperature and power, the limit-reason and throttling flags (thermal, PROCHOT EXT, PL1/PL2, current/EDP), fan and pump RPM. Save the CSV in the same folder. It is the only reading that names the cause, and it decides whether step 2 starts with the cooler or the BIOS. At the very least, open the installed HWMonitor and note the CPU package temperature and the fan and pump speeds while the PC is busy.
@@ -160,7 +165,7 @@ _Written 18 December 2026 from a read-only, unelevated survey of the owner's PC:
    - turn off Fast Startup (Control Panel → Power Options → "Choose what the power buttons do");
    - update or remove Dropbox;
    - close TT RGB Plus/Thermaltake Tool when not needed, and trim the Razer modules;
-   - move the USB 3.0 card to a chipset slot;
+   - stop the USB 3.0 card splitting the GPU's lanes. A free chipset slot may not exist (the AE-5 and the Intel NIC already use them, and PCI_E2 is probably under the GPU), so the options are removing the Intel NIC (the board has onboard 2.5 GbE) and using its slot, or removing the USB card. A card in PCI_E5 drops M2_3 to x2;
    - let updates finish, restart once, then run Optimize Drives on C:.
 5. **Only once the PC has been stable for a while:** XMP (then a memory test), Resizable BAR (needs BIOS + VBIOS support), and Secure Boot.
 6. **Set crash dumps to "Automatic memory dump"** (System → Advanced → Startup and Recovery, admin), so the next crash leaves a dump.

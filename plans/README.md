@@ -2,7 +2,7 @@
 
 _Index of the plans for Divora Vigil, a Windows reliability and performance monitor. Plans follow MisterFritz's format: Goal, the owner's choices, what was verified, Design, Slices, What not to build, Risks, Open questions with defaults, Decisions to record, Sources. Decisions are numbered continuously in [DECISIONS.md](DECISIONS.md), and those override plan text. Sizes: XS under an hour, S a couple of hours, M half a day, L one to three days, XL more than three days._
 
-> 2026-12-18. Plans 01 and 02 written. P0 (the evidence pack) is done. P0b, the unelevated capture of the capped state, is done too. The HWiNFO64 log named the cause: the CPU is overheating at 13 W, so the cooler is failing. Next, the owner checks or replaces the cooler (plan 02 § 5). P1 (toolchain) is installed. The repository is started: [BASELINE.md](../BASELINE.md) and a scrubbed copy of the evidence are committed. Next come the rest of P2 and the spikes.
+> 2026-12-18. Plans 01 and 02 written. P0 (the evidence pack) is done. P0b, the unelevated capture of the capped state, is done too. The HWiNFO64 log named the cause: the CPU is overheating at 13 W, so the cooler is failing. Next, the owner checks or replaces the cooler (plan 02 § 5). P1 (toolchain) is installed. The repository is started: [BASELINE.md](../BASELINE.md), a scrubbed copy of the evidence, and the [failed-cooler case study](../docs/case-studies/2026-12-18-failed-cpu-cooler/README.md) are committed. Next come the rest of P2 and the spikes.
 
 ## Contents
 

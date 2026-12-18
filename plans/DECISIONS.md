@@ -12,7 +12,7 @@ The app is **Divora Vigil**. The folder is `DivoraVigil` (renamed from `DivoraWi
 - Service name: `DivoraVigil`
 - Pipe: `\\.\pipe\divora-vigil-v1`
 - Data: `%ProgramData%\Divora\Vigil`
-- Dev server port: 1432 (MisterFritz uses 1431, DivoraVoice 1420, Lorraine 1430)
+- Dev server port: 1432 (MisterFritz uses 1431, DivoraVoice 1420, a private project 1430)
 
 "The Pulse" is the home screen, not the product name.
 
